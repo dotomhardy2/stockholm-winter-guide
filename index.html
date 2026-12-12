@@ -119,7 +119,6 @@
 .hero-photo-link:focus-visible {z-index:1}
 .stop .photo-link {flex:1}
 .stop .photo-link img {display:block}
-.dayhead .day-theme {font-weight:600;color:var(--ink);margin-top:8px}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -238,13 +237,14 @@ const pictures = {
 };
 // Each stop records its incoming segment, not cumulative distance.
 const days=[
-['20','일','첫날은 감라스탄','입국 수속이 길어지면 마켓과 저녁만. 12:40은 비행기 도착 시각이에요.',[
+['20','일','감라스탄 마켓 · 헬스장','입국 수속이 길어지면 마켓과 저녁만. 12:40은 비행기 도착 시각이에요.',[
 ['12:40','알란다 공항 T5','Stockholm Arlanda Terminal 5','Arlanda Airport T5','입국 심사와 수하물 찾기. 급행열차는 Arlanda North 표지를 따라가세요.','','','https://www.arlandaexpress.com/plan-your-journey'],
 ['14:30~15:30 목표','스톡홀름 중앙역','Stockholm Centralstation','Centralplan 15','공항급행 하차 후 숙소로 이동.','급행 약 40 km · 열차 약 19분','transit'],
 ["16:00 체크인", "도심 숙소 체크인", "Stockholm Centralstation", "노르말름", "첫날 1박.", "중앙역 인근", "walking"],
 ['체크인 후','스토르토리에트 크리스마스 마켓','Stortorget Gamla Stan','Stortorget, Gamla Stan','조명 켜진 광장에서 글뢰그와 생강 쿠키. 2026년 마켓은 23일까지.','도심에서 감라스탄까지 도보','walking','https://www.visitstockholm.com/events/christmas-market-in-old-town/next/','market'],
-["저녁 후보", "트라디숀 · Tradition", "Restaurang Tradition Österlånggatan 1", "Österlånggatan 1", "스웨덴 가정식. 미트볼, 감자 퓌레, 링곤베리.", "감라스탄 마켓에서 도보", "walking", "https://www.restaurangtradition.se/en/", "tradition"]]],
-['21','월','스톡홀름의 옷과 일상','숙소 이동 → 노르말름 → 바사스탄 → 쇠데르말름',[
+["저녁 후보", "트라디숀 · Tradition", "Restaurang Tradition Österlånggatan 1", "Österlånggatan 1", "스웨덴 가정식. 미트볼, 감자 퓌레, 링곤베리.", "감라스탄 마켓에서 도보", "walking", "https://www.restaurangtradition.se/en/", "tradition"],
+["저녁 후 · 선택", "숙소 헬스장", "Stockholm Centralstation", "노르말름", "컨디션에 따라 30~45분 가볍게 운동.", "감라스탄에서 숙소까지 도보", "walking"]]],
+['21','월','쇼핑 · 피카 · 사우나','숙소 이동 → 노르말름 → 바사스탄 → 쇠데르말름',[
 ["아침", "조식 · 체크아웃", "Stockholm Centralstation", "노르말름", "조식 후 쇠데르말름 이동.", "", ""],
 ["오전", "쇠데르말름 숙소 이동", "Slussen Stockholm", "쇠데르말름", "체크인 또는 짐 두기.", "도심 → 쇠데르말름", "transit"],
 ['숙소 이동 후 · 시간 여유에 따라','베테카텐 본점','Vete-Katten Kungsgatan','Kungsgatan 55','시나몬 번과 카다멈 번.','쇠데르말름 → 노르말름','transit','https://vetekatten.se/en/','fika'],
@@ -262,14 +262,14 @@ const days=[
 ["사우나 전 · 시간 여유에 따라", "스베디안 바게리", "Svedjan Bageri Brännkyrkagatan 93", "Brännkyrkagatan 93", "커피와 시나몬 번. 월요일 정규 영업 18:00까지.", "비욘드 레트로와 같은 거리", "walking", "https://svedjanbageri.se/kontakt", "svedjan"],
 ['17:30 이후 예약 후보','혼스툴 수상 사우나','Hornstullsbastun','Bergsunds strand 26','혼성 회차. 150 SEK/인. 수영복과 수건 두 장.','진켄스담에서 혼스툴 물가까지 도보','walking','https://parker.stockholm/bastu','sauna'],
 ["사우나 후 저녁 후보", "펠리칸 · Pelikan", "Pelikan Blekingegatan 40 Stockholm", "Blekingegatan 40", "스웨덴 전통 식당. 미트볼, 감자 퓌레.", "혼스툴 → 쇠데르말름 동쪽", "transit", "https://pelikan.se/en/", "pelikan"]]],
-['22','화','물가와 스웨덴 디자인','유르고르덴 → 스트란드베겐 → 셉스홀멘',[
+['22','화','바사 박물관 · 디자인 전시','유르고르덴 → 스트란드베겐 → 셉스홀멘',[
 ['10:00','바사 박물관','Vasa Museum Stockholm','Galärvarvsvägen 14','17세기 군함의 실제 크기와 조각을 여러 층에서 관람. 도심에서는 7번 트램.','','','https://www.vasamuseet.se/en/visit/getting-here','vasa'],
 ['12:00','유르고르덴 다리와 해안','Djurgårdsbron Stockholm','Djurgårdsbron','박물관에서 도심 방향으로 걷는 해안 구간.','도보 약 0.5–0.7 km · 8–11분','walking'],
 ['13:00~14:00','스벤스크 텐','Svenskt Tenn Strandvägen 5','Strandvägen 5','요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.','도보 약 0.9–1.1 km · 14–17분','walking','https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/','design'],
 ["디자인 매장 관람 후", "카페 스벤스크 텐", "Café Svenskt Tenn Strandvägen 5", "Strandvägen 5", "스벤스크 텐 건물 안 카페.", "디자인 매장과 같은 주소", "walking", "https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/", "tencafe"],
 ["15:00 전후", "셉스홀멘 산책과 ArkDes", "ArkDes Exercisplan 4 Stockholm", "Exercisplan 4", "물가를 따라 셉스홀멘 다리를 건너요. 무료 건축 컬렉션과 진저브레드 집 전시. 화요일 10:00~20:00.", "스벤스크 텐 → 셉스홀멘 다리", "walking", "https://arkdes.se/en/exhibitions/gingerbread-house-2026/"],
 ['저녁','튀게 앤 세실','Tyge & Sessil Stockholm','Brahegatan 4','내추럴 와인과 작은 요리. 날짜별 영업과 좌석 확인.','셉스홀멘 → 외스테르말름','walking','https://tygesessil.se/','tyge']]],
-['23','수','노벨 만찬의 시청사와 아웃도어','시청사 → 쿵스가탄 → 감라스탄',[
+['23','수','시청사 투어 · 아웃도어 쇼핑','시청사 → 쿵스가탄 → 감라스탄',[
 ['10:00','시청사 영어 투어','Stockholm City Hall','Hantverkargatan 1','노벨상 만찬이 열리는 블루홀과 골든홀. 투어 표는 일주일 전 공개.','','','https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/','hall'],
 ['11:30~12:15','파타고니아','Patagonia Kungsgatan 1 Stockholm','Kungsgatan 1','다운 스웨터와 겨울 아우터 피팅.','도보 약 1.7–2.0 km · 25–30분','walking','https://www.patagonia.com/stores/se/stockholm/kungsgatan-1/store_stockholm.html'],
 ["12:00 전후", "하글뢰프스 플래그십", "Haglöfs Kungsgatan 10", "Kungsgatan 10", "겨울 셸과 레이어 비교.", "파타고니아에서 도보 약 0.2 km", "walking", "https://www.haglofs.com/de/stores/stockholm", "haglofs"],
@@ -278,16 +278,16 @@ const days=[
 ['14:30','감라스탄 마켓 마지막 날','Stortorget Gamla Stan','Stortorget, Gamla Stan','도착일 놓쳤다면 이날이 마지막. 와인 소매점 Systembolaget은 24~26일 휴점.','도보 약 1.5–1.8 km · 22–28분','walking','https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/','market'],
 ["마켓 후 · 시간 여유에 따라", "셉스브로 바게리", "Skeppsbro Bageri Stockholm", "Tullhus 1, Skeppsbron", "항구 앞 사워도우 빵집.", "스토르토리에트에서 도보 약 5–8분", "walking", "https://www.skeppsbrobageri.com/", "skeppsbro"],
 ["17:30 전후 · 한식 후보", "마담 · Madam", "Madam Tjärhovsgatan 5 Stockholm", "Tjärhovsgatan 5", "쇠데르말름 한식 비스트로. 수요일 정규 영업 17:00~23:00. 12/23 영업과 좌석은 예약 화면에서 확인.", "감라스탄 → Slussen → 쇠데르말름", "walking", "https://madamsthlm.se/", "madam"]]],
-['24','목','스웨덴의 크리스마스이브','스칸센 전통 가옥과 저녁 율보르드가 이날의 중심. 저녁은 예약 후보예요.',[
+['24','목','스칸센 · 크리스마스 조명 · 율보르드','스칸센 전통 가옥과 저녁 율보르드가 이날의 중심. 저녁은 예약 후보예요.',[
 ['10:00~13:00','스칸센 전통 가옥','Skansen Stockholm','Djurgårdsslätten 49–51','장식한 전통 가옥과 크리스마스 풍습. 공식 이브 운영 10:00~14:00. 도심에서는 7번 트램.','','','https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/','christmas'],
 ['15:00 전후','쿵스트레드고르덴과 도심 조명','Kungsträdgården Stockholm','Jussi Björlings allé','해가 진 뒤 조명 산책. 너무 추우면 파란 노선 지하철역 벽화 관람.','약 3–4 km · 트램+도보 약 20–30분','transit','https://stockholmsjul.se/english'],
 ['19:30 예약 후보','그랜드 호텔 베란단 율보르드','Grand Hôtel Verandan Stockholm','Södra Blasieholmshamnen 8','청어, 햄, 미트볼을 맛보는 전통 식사. 공식 회차 12:00·15:30·19:30, 성인 1,595 SEK.','도보 약 0.5–0.8 km · 8–12분','walking','https://grandhotel.se/en/christmas-buffet-veranda','verandan']]],
-['25','금','쇠데르말름의 크리스마스','결빙 시 포토그라피스카부터.',[
+['25','금','공원 산책 · 사진 전시','결빙 시 포토그라피스카부터.',[
 ["09:30", "이바르 로스 공원", "Ivar Los Park Stockholm", "Bastugatan, Södermalm", "시청사와 구시가지가 보이는 공원. 결빙 시 전망길 대신 포토그라피스카부터.", "", "", "https://www.visitstockholm.com/o/ivar-los-park/"],
 ['공원에서 이어서','몬텔리우스베겐 전망길','Monteliusvägen Stockholm','Monteliusvägen, Södermalm','시청사와 감라스탄이 보이는 전망길.','공원 바로 옆','walking','https://www.visitstockholm.com/o/monteliusvagen/','view'],
 ['11:00 이후','포토그라피스카','Fotografiska Stockholm','Stadsgårdshamnen 22','12/25 전시장 10:00~23:00. 스웨덴 여성 사진가들의 전시 《Women Behind the Camera, 1848–1968》.','도보 약 1.7–2.1 km · 25–35분','walking','https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026','photo'],
 ['17:00 이후','벨고바렌 저녁','Belgobaren Stockholm','Bryggargatan 12','중앙역 근처에서 따뜻한 저녁. 25일 운영 공지 17:00~22:00, 예약 권장.','약 3–4 km · 도보+지하철 약 25–35분','transit','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]],
-['26','토','스톡홀름에서 출발','오후 3시 비행기. 아침과 체크아웃을 하고 공항으로 이동해요.',[
+['26','토','체크아웃 · 공항 이동','오후 3시 비행기. 아침과 체크아웃을 하고 공항으로 이동해요.',[
 ["10:30 전후 · 출발 목표", "숙소 체크아웃", "Slussen Stockholm", "쇠데르말름", "공항 이동에 맞춰 오전 출발.", "", ""],
 ['11:10~11:35 열차 목표','중앙역에서 공항급행','Stockholm Centralstation','Centralplan 15','Arlanda Express 출발 시각 확인.','숙소 → Slussen → T-Centralen · 이후 공항급행 승강장','transit','https://www.arlandaexpress.com/plan-your-journey'],
 ['11:30~12:00 목표','알란다 공항 T5','Stockholm Arlanda Terminal 5','Arlanda Airport T5','15:00 EK158 두바이행. 공항 권고인 비유럽행 출발 3~3.5시간 전 도착을 기준으로 잡았어요.','급행 약 40 km · 열차 약 19분','transit','https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/']]]
@@ -333,15 +333,6 @@ const cultureOptions={
 function optionCards(options){
   return options?.map(([name,address,note,query,source])=>`<article class="stop no-photo"><div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`).join('');
 }
-const dayThemes={
-  "20": "도착 후 구시가지 골목과 크리스마스 마켓을 둘러봐.",
-  "21": "스웨덴 브랜드를 입어보고, 직장가에서 점심과 피카를 한 뒤 빈티지숍과 수상 사우나로.",
-  "22": "바사호를 보고 물가를 걸어 스벤스크 텐과 ArkDes에서 스웨덴 디자인을 살펴봐.",
-  "23": "시청사 투어로 시작해 쿵스가탄에서 겨울옷을 비교하고, 감라스탄 마켓 마지막 날을 봐.",
-  "24": "스칸센 전통 가옥, 해 진 뒤 도심 조명, 저녁 율보르드.",
-  "25": "공원과 전망길에서 물 건너 도심을 보고, 포토그라피스카에서 사진 전시를 봐.",
-  "26": "체크아웃하고 중앙역에서 공항급행을 타. 오후 비행기로 출발하는 날."
-};
 const dayCovers={'20':'market','21':'archive','22':'vasa','23':'outdoor','24':'christmas','25':'view'};
 const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
 function indexCard(day,name,address,query,source,image){
@@ -385,7 +376,7 @@ for(const [day,weekday,title,note,stops] of days){
     const leg=i?`<div class="route"><strong>↓ ${segment}</strong>${link(directions(stops[i-1][2],query,mode),'구간 길찾기')}</div>`:'';
     return `${leg}<article class="stop ${pic?'':'no-photo'}">${figure}<div class="body"><div class="facts"><p class="time">${time}</p>${facts}</div><h3>${i+1}. ${name}</h3><p class="muted">${address}</p><p>${why}</p><div class="links">${link(pin(query),'지도 열기')}${source?link(source,officialLabel):''}</div></div></article>`;
   }).join('');
-  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2>12/${day} (${weekday}) · ${title}</h2><p class="day-theme">${dayThemes[day]}</p><p class="muted">${note}</p></div>${whole}</header>${banner}${day==='22'?officePlan:''}${cards}${day==='21'?officePlan:''}${culturePlan}${alternatives?`<details class="alternatives"><summary>다른 식당 후보</summary>${alternatives}</details>`:''}</section>`);
+  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2>12/${day} (${weekday}) · ${title}</h2><p class="muted">${note}</p></div>${whole}</header>${banner}${day==='22'?officePlan:''}${cards}${day==='21'?officePlan:''}${culturePlan}${alternatives?`<details class="alternatives"><summary>다른 식당 후보</summary>${alternatives}</details>`:''}</section>`);
 }
 const buttons=[...nav.querySelectorAll('button')];
 let active='20';
