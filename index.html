@@ -113,6 +113,12 @@
 .alternatives {margin:10px 0 14px}
 .alternatives summary {cursor:pointer;font-weight:700;color:var(--green)}
 .alternatives .stop {margin-top:8px}
+.photo-link {display:block;min-width:0}
+.hero-photo-link {position:absolute;inset:0}
+.photo-link:focus-visible {outline:3px solid #d6a51d;outline-offset:-3px}
+.hero-photo-link:focus-visible {z-index:1}
+.stop .photo-link {flex:1}
+.stop .photo-link img {display:block}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -122,7 +128,7 @@
       <p class="hero-flights"><span>12/19 토 23:40 인천 출발</span><span class="hero-arrow" aria-hidden="true">→</span><span>12/27 일 16:55 인천 도착</span></p>
       <a class="action hero-jump" href="#trip-plan">일정 보기 ↓</a>
     </section>
-    <figure><img alt="스톡홀름 시청사와 겨울 물가" src="https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg" fetchpriority="high"><figcaption><a href="https://start.stockholm/">사진 · 스톡홀름시</a></figcaption></figure>
+    <figure><a class="photo-link hero-photo-link" href="#trip-plan"><img alt="스톡홀름 시청사와 겨울 물가 · 일정 보기" src="https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg" fetchpriority="high"></a><figcaption><a href="https://start.stockholm/">사진 · 스톡홀름시</a></figcaption></figure>
   </div>
 </header>
 <main class="wrap">
@@ -327,9 +333,9 @@ function optionCards(options){
   return options?.map(([name,address,note,query,source])=>`<article class="stop no-photo"><div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`).join('');
 }
 const dayCovers={'20':'market','21':'archive','22':'vasa','23':'outdoor','24':'christmas','25':'view'};
-const photoFigure=(photo,className='')=>photo?`<figure class="${className}"><img src="${photo[0]}" alt="${photo[2]}" loading="lazy"><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
+const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
 function indexCard(day,name,address,query,source,image){
-  return `<article class="stop">${photoFigure(pictures[image])}<div class="body"><p class="time">12/${day}</p><h3>${name}</h3><p class="muted">${address}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
+  return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p><h3>${name}</h3><p class="muted">${address}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
 }
 for(const card of document.querySelectorAll('[data-photo]')){
   card.insertAdjacentHTML('afterbegin',photoFigure(pictures[card.dataset.photo]));
@@ -348,8 +354,9 @@ for(const [day,weekday,title,note,stops] of days){
   }
   const whole=`<div class="links">${mapLinks.join('')}</div>`;
   const cover=pictures[dayCovers[day]];
-  const banner=cover?`<figure class="day-banner"><img src="${cover[0]}" alt="${cover[2]}" loading="lazy"><figcaption>${link(cover[1],cover[2])}</figcaption></figure>`:'';
-  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image])}<div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
+  const featuredStop=stops.find(stop=>stop[8]===dayCovers[day]);
+  const banner=photoFigure(cover,featuredStop&&(featuredStop[7]||pin(featuredStop[2])),'day-banner');
+  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
   const officeCards=optionCards(officeOptions[day]);
   const cultureCards=optionCards(cultureOptions[day]);
   const culturePlan=cultureCards?`<details class="alternatives"><summary>산책·전시·도서관 후보</summary>${cultureCards}</details>`:'';
@@ -364,7 +371,7 @@ for(const [day,weekday,title,note,stops] of days){
     const details=visitDetails[query];
     const facts=[details?.duration,details?.booking].filter(Boolean).map(value=>`<span class="fact">${value}</span>`).join('');
     const officialLabel=details?.booking?'운영시간 · 예약':'공식 안내';
-    const figure=photoFigure(pic);
+    const figure=photoFigure(pic,source||pin(query));
     const leg=i?`<div class="route"><strong>↓ ${segment}</strong>${link(directions(stops[i-1][2],query,mode),'구간 길찾기')}</div>`:'';
     return `${leg}<article class="stop ${pic?'':'no-photo'}">${figure}<div class="body"><div class="facts"><p class="time">${time}</p>${facts}</div><h3>${i+1}. ${name}</h3><p class="muted">${address}</p><p>${why}</p><div class="links">${link(pin(query),'지도 열기')}${source?link(source,officialLabel):''}</div></div></article>`;
   }).join('');
