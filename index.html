@@ -32,8 +32,8 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 @media(max-width:700px){.move:has(div) a{position:absolute;right:12px;top:7px;padding:3px 0}.move:has(div){position:relative}.move:has(div) strong{padding-right:76px}.move:has(div) div{margin-top:5px}.dayhead{gap:10px}.walks summary{padding:5px 10px}.move:not(:has(div)) a{float:none;margin-left:10px}}
 @media print{.walks{display:none}}
 @media screen{
-.tabs{display:grid;grid-template-columns:.75fr 1fr 1.15fr 1fr;position:sticky;top:0;z-index:6;background:#faf9f5;border-bottom:1px solid #ccd7d4}
-.tabs button{scroll-margin:0;font-size:clamp(12px,3.55vw,16px);padding:13px 0 11px;color:#506669;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:.63fr 1fr 1.16fr 1fr 1fr;position:sticky;top:0;z-index:6;background:#faf9f5;border-bottom:1px solid #ccd7d4}
+.tabs button{scroll-margin:0;font-size:clamp(11px,3.28vw,16px);padding:13px 0 11px;color:#506669;border-bottom:3px solid transparent;white-space:nowrap}
 .tabs button[aria-selected=true]{color:#104f48;font-weight:700;border-color:#155652}
 .bar{top:var(--tabs);padding-top:4px}
 #plan{padding-bottom:40px}
@@ -44,6 +44,11 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 @media print{.tabs,#print{display:none!important}}
 .dish{margin:9px 0;color:#204d47;background:#eef4ef;border-radius:7px;padding:8px 10px;font-size:14px}.move a+a{margin-left:12px}.stop figcaption{font-size:11px}.stop .body{min-width:0;flex:1}
 @media(max-width:700px){td.move:has(a+a) a{position:static;display:inline-block}td.move:has(a+a) strong{padding:0}}
+#talk .lookup{padding:10px 0;background:#faf9f5}
+#lookup{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #acc6c0;border-radius:10px}
+.topics{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.topics button{border-radius:9px;padding:9px 11px;font-size:14px;border:1px solid #c3d4ce}
+.phrasegroup h3{margin:20px 0 8px}.phrases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:10px}
+.phrase{background:white;padding:15px;border-radius:12px;border:1px solid #dae4df}.phrase h4{margin:0;font-size:15px}.phrase [lang=sv]{margin:9px 0 0;font-size:19px;color:#12504a;font-weight:600;word-break:normal}.phrase [lang=en]{border-top:1px solid #e2e9e7;margin-top:10px;padding-top:8px;font-size:16px;word-break:normal}.factbook h3{margin:18px 0 6px}.factbook a{font-size:13px}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -61,6 +66,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <button role="tab" id="t-plan" aria-controls="plan" aria-selected="true">일정</button>
 <button role="tab" id="t-flight" aria-controls="travel-overview" aria-selected="false">항공·지도</button>
 <button role="tab" id="t-stay" aria-controls="stay-guide" aria-selected="false">숙소·장보기</button>
+<button role="tab" id="t-talk" aria-controls="talk" aria-selected="false">회화표현</button>
 <button role="tab" id="t-archive" aria-controls="archive" aria-selected="false">아카이브</button>
 </nav>
 <div id="plan" role="tabpanel" aria-labelledby="t-plan">
@@ -84,7 +90,20 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <h2>쇠데르말름 숙소 근처 마트</h2><p class="muted">숙소에서 걷는 예상 시간이에요. 길찾기는 현재 위치에서 출발해요.</p><article class="stop"><div class="body"><p class="time">도보 약 3–6분</p><h3>Matöppet Mosebacke</h3><p class="muted">Östgötagatan 6</p><p>빵과 과일, 채소를 조금씩 사기 좋아요. 평일 07–22시, 주말 09–22시. 크리스마스 특별 영업 미확인.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://wwwprod.matoppet.se/butik/mosebacke/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 8–12분</p><h3>ICA Supermarket Medis</h3><p class="muted">Folkungagatan 56</p><p>23일 마담에서 저녁을 먹고 아침거리와 우유, 요거트를 한 번에 사기 좋아요. 매일 06:30–23:45. 24일도 같은 시간으로 공지됐어요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.ica.se/butiker/oppettider/stockholm/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 12–17분</p><h3>Coop Medborgarplatsen</h3><p class="muted">Fatburstrappan 18</p><p>24일 08–15시, 25·26일 08–18시. 평일은 보통 07–22시예요. 연휴에 장을 더 봐야 할 때 들러요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.coop.se/butiker-erbjudanden/coop/coop-medborgarplatsen/om-butiken/" target="_blank" rel="noopener">매장 안내</a></div></div></article><details><summary>도심에서 장볼 때</summary><h3>Hemköp Stockholm City · 헴셰프</h3><p>올렌스 시티 백화점 지하. 중앙역 쪽 숙소에 묵으면 23일에 빵, 요거트, 치즈, 간단한 식사를 한 번에 사 두기 좋은 곳이에요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hemkop+Stockholm+City">지도</a><a href="https://www.hemkop.se/butik/4297">매장 안내</a></div>
 <h3>Lidl Sveavägen · 리들 스베아베겐</h3><p>Sveavägen 59. 회토리에트 쪽이면 생수, 과일, 빵, 유제품 같은 기본 장보기에 좋아요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Lidl+Sveavagen+59+Stockholm">지도</a><a href="https://www.lidl.se/s/sv-SE/butiker/stockholm/sveavaegen-59/">매장 안내</a></div>
 </details></section>
-<section id="archive" role="tabpanel" hidden><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details><summary>쇼핑</summary>
+<section id="archive" role="tabpanel" hidden><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details class="factbook"><summary>스웨덴을 걷기 전에 · 역사와 생활</summary>
+<h3>왕궁이 있는 의회민주주의 국가</h3>
+<p>인구 약 1,060만 명의 입헌군주국이에요. 1523년 구스타브 바사가 왕으로 선출되면서 스웨덴은 덴마크·노르웨이와 맺은 칼마르 연합에서 벗어났어요. 1918~1921년 의회는 남녀의 보통·평등 선거권을 확립했고 1995년에는 EU에 가입했어요.</p>
+<a href="https://www.riksdagen.se/sv/aktuellt/fran-kungamakt-till-folkstyre/besluten-som-forandrade-sverige/">스웨덴 의회 연표 ↗</a> · <a href="https://european-union.europa.eu/principles-countries-history/eu-countries/sweden_en">EU 국가 소개 ↗</a>
+<h3>22일 바사호를 볼 때</h3><p>1628년 첫 항해에 나선 바사호는 스톡홀름 항구에서 침몰했어요. 1961년에 인양되기까지 333년 동안 물속에 있었어요. 높이 솟은 선미와 정교한 조각을 보면 당시 왕실이 무엇을 과시하고 싶었는지 짐작할 수 있어요.</p><a href="https://www.vasamuseet.se/en/explore/vasa-history/facts-about-vasa">바사 박물관 ↗</a>
+<h3>스톡홀름에서 산다면</h3>
+<p>스웨덴은 2025년 세계혁신지수에서 139개 경제권 중 2위였어요. 일과 육아를 병행하는 가정에는 자녀 한 명당 부모 합산 480일의 부모급여 제도가 있어요. 기간별 지급액은 달라요.</p>
+<p>집을 구하는 일은 쉽지 않아요. 스톡홀름 주택중개소가 2025년에 연결한 일반 임대주택의 평균 대기는 9년이었어요. 모든 임대 계약이 이 대기열을 거치는 건 아니에요.</p>
+<a href="https://www.wipo.int/edocs/gii-ranking/2025/se.pdf">WIPO ↗</a> · <a href="https://www.forsakringskassan.se/english/parents/when-the-child-is-born/parental-benefit">부모급여 ↗</a> · <a href="https://bostad.stockholm.se/statistik/hur-lang-tid-tar-det/">주택중개소 ↗</a>
+<h3>크리스마스 주간에 기억할 것</h3>
+<p>21일 일출은 08:43, 일몰은 14:48이에요. 왕립도서관 가는 길에 공원부터 찍어두세요. 스웨덴은 24일에 가족과 크리스마스를 기념하는 집이 많아요. 율보르드(julbord)는 청어, 햄, 미트볼 등을 차린 크리스마스 뷔페예요.</p>
+<p>통화는 스웨덴 크로나(SEK), 가격표의 kr도 같은 뜻이에요. 현금을 받지 않는 곳이 많아 결제 카드를 챙겨요.</p>
+<a href="https://www.timeanddate.com/sun/sweden/stockholm?month=12&year=2026">일출과 일몰 ↗</a> · <a href="https://visitsweden.com/what-to-do/culture-history-and-art/swedish-traditions/christmas/swedish-christmas-best-holiday-season/">크리스마스 ↗</a> · <a href="https://visitsweden.com/about-sweden/currency-prices/">결제 안내 ↗</a>
+</details><details><summary>쇼핑</summary>
 <article class="stop" data-photo="legacy"><div class="body">
 <h3>12/21 도심 · 아워레가시와 토템</h3>
 <p>아워레가시 본점(Jakobsbergsgatan 11)은 미르크비스트와 같은 거리. 토템 플래그십(Biblioteksgatan 5)은 아르켓과 필리파 K 사이예요. 바사스탄 아워레가시 WORK SHOP은 정규 월요일 휴무예요.</p>
@@ -104,7 +123,53 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <div class="place-index" id="fika-index"></div>
 </details><details><summary>점심과 저녁 식당</summary><p class="muted">대표 메뉴는 방문일에 달라질 수 있어요. 23일 한식은 마담, 한식 대안은 날짜별 식당 후보에서 확인하세요.</p>
 <div class="place-index" id="dining-index"></div>
-</details><details><summary>자동차 전시장 · 폴스타</summary><article class="stop"><div><h3>Polestar · 하마르뷔 회스타드</h3><p>도심 전시장은 이전했어요. 전기차를 더 보고 싶은 날 하마르뷔 회스타드나 키스타 중 한 곳을 골라요.</p><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Hammarby+Sjostad+Stockholm">하마르뷔 지도</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Kista">키스타 지도</a><a href="https://www.volvocarretail.se/anlaggningar/stockholm/polestar-stockholm">이전 안내</a></div></div></article></details><div id="options"></div></section></main>
+</details><details><summary>자동차 전시장 · 폴스타</summary><article class="stop"><div><h3>Polestar · 하마르뷔 회스타드</h3><p>도심 전시장은 이전했어요. 전기차를 더 보고 싶은 날 하마르뷔 회스타드나 키스타 중 한 곳을 골라요.</p><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Hammarby+Sjostad+Stockholm">하마르뷔 지도</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Kista">키스타 지도</a><a href="https://www.volvocarretail.se/anlaggningar/stockholm/polestar-stockholm">이전 안내</a></div></div></article></details><div id="options"></div></section><section id="talk" role="tabpanel" hidden><h2>둘이서 쓰는 여행 회화</h2>
+<p class="muted">두 명은 <b lang="sv">två</b> (트보), 우리는 <b lang="sv">vi</b> (비). 한글 발음은 따라 읽기 쉽게 적은 근사치예요.</p>
+<div class="lookup"><input type="search" id="lookup" aria-label="회화 검색" placeholder="커피, 계산, 촬영 등으로 검색"><div class="topics"><button aria-pressed="true">전체</button><button aria-pressed="false">인사·도움</button><button aria-pressed="false">카페·피카</button><button aria-pressed="false">식당·결제</button><button aria-pressed="false">교통·관람</button><button aria-pressed="false">숙소·쇼핑</button><button aria-pressed="false">브이로그·대화</button></div></div><p id="matches" class="muted" aria-live="polite"></p><div class="phrasegroup"><h3>카페·피카</h3><div class="phrases"><article class="phrase"><h4>필터 커피 두 잔 주세요</h4><p lang="sv">Två koppar bryggkaffe, tack.</p><small>트보 코파르 브뤼그카페, 탁</small><p lang="en">Two filter coffees, please.</p></article>
+<article class="phrase"><h4>라테 한 잔이랑 아메리카노 한 잔 주세요</h4><p lang="sv">En latte och en americano, tack.</p><small>엔 라테 오 엔 아메리카노, 탁</small><p lang="en">One latte and one Americano, please.</p></article>
+<article class="phrase"><h4>한 잔만 오트밀크로 해주세요</h4><p lang="sv">Kan vi få den ena med havremjölk?</p><small>칸 비 포 덴 에나 메 하브레묄크</small><p lang="en">Could we have one of those with oat milk?</p></article>
+<article class="phrase"><h4>시나몬 번 하나를 나눠 먹을게요</h4><p lang="sv">Vi delar på en kanelbulle.</p><small>비 델라르 포 엔 카넬불레</small><p lang="en">We’ll share a cinnamon bun.</p></article>
+<article class="phrase"><h4>반으로 잘라 주실 수 있나요?</h4><p lang="sv">Kan du dela den på mitten?</p><small>칸 두 델라 덴 포 미텐</small><p lang="en">Could you cut it in half?</p></article>
+<article class="phrase"><h4>여기서 먹을게요</h4><p lang="sv">Vi äter här.</p><small>비 에테르 헤르</small><p lang="en">We’ll have it here.</p></article>
+<article class="phrase"><h4>둘 다 포장해 주세요</h4><p lang="sv">Vi tar med oss båda.</p><small>비 타르 메 오스 보다</small><p lang="en">Both to go, please.</p></article>
+<article class="phrase"><h4>미숫가루 라테가 있나요?</h4><p lang="sv">Har ni misugaru-latte?</p><small>하르 니 미수가루 라테</small><p lang="en">Do you have misugaru lattes?</p></article>
+</div></div><div class="phrasegroup"><h3>식당·결제</h3><div class="phrases"><article class="phrase"><h4>예약 안 했는데 두 명 자리 있나요?</h4><p lang="sv">Har ni ett ledigt bord för två?</p><small>하르 니 엣 레디트 부르드 푀르 트보</small><p lang="en">Do you have a table for two? We don’t have a reservation.</p></article>
+<article class="phrase"><h4>‘한’으로 두 명 예약했어요</h4><p lang="sv">Vi har bokat ett bord för två i namnet Han.</p><small>비 하르 부카트 엣 부르드 푀르 트보 이 남네트 한</small><p lang="en">We have a reservation for two under Han.</p></article>
+<article class="phrase"><h4>오늘의 점심 메뉴가 뭐예요?</h4><p lang="sv">Vad är dagens lunch?</p><small>바 에르 다겐스 룬시</small><p lang="en">What’s today’s lunch special?</p></article>
+<article class="phrase"><h4>스웨덴 전통 요리 중 추천해 주실 게 있나요?</h4><p lang="sv">Vilken svensk rätt rekommenderar du?</p><small>빌켄 스벤스크 렛 레코멘데라르 두</small><p lang="en">Which Swedish dish would you recommend?</p></article>
+<article class="phrase"><h4>이거 하나, 저거 하나 주세요</h4><p lang="sv">En av den här och en av den där, tack.</p><small>엔 아브 덴 헤르 오 엔 아브 덴 데르, 탁</small><p lang="en">One of these and one of those, please.</p></article>
+<article class="phrase"><h4>미트볼 두 접시 주세요</h4><p lang="sv">Två portioner köttbullar, tack.</p><small>트보 포르후네르 셧불라르, 탁</small><p lang="en">Two orders of meatballs, please.</p></article>
+<article class="phrase"><h4>수돗물 두 잔 부탁드려요</h4><p lang="sv">Kan vi få två glas kranvatten?</p><small>칸 비 포 트보 글라스 크란바텐</small><p lang="en">Could we have two glasses of tap water?</p></article>
+<article class="phrase"><h4>접시 하나 더 주실 수 있나요?</h4><p lang="sv">Kan vi få en extra tallrik?</p><small>칸 비 포 엔 엑스트라 탈리크</small><p lang="en">Could we have an extra plate?</p></article>
+<article class="phrase"><h4>정말 맛있었어요</h4><p lang="sv">Det var jättegott!</p><small>데 바르 예테고트</small><p lang="en">That was delicious!</p></article>
+<article class="phrase"><h4>계산서 부탁드려요</h4><p lang="sv">Kan vi få notan, tack?</p><small>칸 비 포 누탄, 탁</small><p lang="en">Could we have the bill, please?</p></article>
+<article class="phrase"><h4>같이 계산할게요</h4><p lang="sv">Vi betalar tillsammans.</p><small>비 베탈라르 틸삼만스</small><p lang="en">We’ll pay together.</p></article>
+<article class="phrase"><h4>각자 계산할 수 있나요?</h4><p lang="sv">Kan vi betala var för sig?</p><small>칸 비 베탈라 바르 푀르 세이</small><p lang="en">Can we pay separately?</p></article>
+</div></div><div class="phrasegroup"><h3>인사·도움</h3><div class="phrases"><article class="phrase"><h4>안녕하세요</h4><p lang="sv">Hej!</p><small>헤이</small><p lang="en">Hi!</p></article>
+<article class="phrase"><h4>정말 고마워요</h4><p lang="sv">Tack så mycket!</p><small>탁 소 뮈케</small><p lang="en">Thank you so much!</p></article>
+<article class="phrase"><h4>즐거운 크리스마스 보내세요</h4><p lang="sv">God jul!</p><small>구 율</small><p lang="en">Merry Christmas!</p></article>
+<article class="phrase"><h4>실례합니다. 영어로 말씀해 주실 수 있나요?</h4><p lang="sv">Ursäkta, kan vi ta det på engelska?</p><small>우르셰크타, 칸 비 타 데 포 엥엘스카</small><p lang="en">Excuse me, could we speak English?</p></article>
+<article class="phrase"><h4>조금 천천히 다시 말씀해 주세요</h4><p lang="sv">Kan du säga det igen, lite långsammare?</p><small>칸 두 세야 데 이옌, 리테 롱삼마레</small><p lang="en">Could you say that again a little more slowly?</p></article>
+<article class="phrase"><h4>화장실은 어디예요?</h4><p lang="sv">Var är toaletten?</p><small>바르 에르 투알레텐</small><p lang="en">Where’s the restroom?</p></article>
+</div></div><div class="phrasegroup"><h3>교통·관람</h3><div class="phrases"><article class="phrase"><h4>성인 두 명 입장권 주세요</h4><p lang="sv">Två vuxenbiljetter, tack.</p><small>트보 북센빌예테르, 탁</small><p lang="en">Two adult tickets, please.</p></article>
+<article class="phrase"><h4>다음 영어 투어에 두 자리 남았나요?</h4><p lang="sv">Finns det två platser kvar på nästa visning på engelska?</p><small>핀스 데 트보 플라트세르 크바르 포 네스타 비스닝 포 엥엘스카</small><p lang="en">Are there two spots left on the next tour in English?</p></article>
+<article class="phrase"><h4>왕궁 입구가 어디예요?</h4><p lang="sv">Var är ingången till slottet?</p><small>바르 에르 잉옹엔 틸 슬로테트</small><p lang="en">Where’s the palace entrance?</p></article>
+<article class="phrase"><h4>이 트램 스칸센에 가나요?</h4><p lang="sv">Går den här spårvagnen till Skansen?</p><small>고르 덴 헤르 스포르방넨 틸 스칸센</small><p lang="en">Does this tram go to Skansen?</p></article>
+<article class="phrase"><h4>저희는 어디서 내려야 해요?</h4><p lang="sv">Var ska vi gå av?</p><small>바르 스카 비 고 아브</small><p lang="en">Where should we get off?</p></article>
+<article class="phrase"><h4>공항급행은 어느 승강장에서 타나요?</h4><p lang="sv">Vilket spår går Arlanda Express från?</p><small>빌켓 스포르 고르 알란다 엑스프레스 프론</small><p lang="en">Which platform does the Arlanda Express leave from?</p></article>
+</div></div><div class="phrasegroup"><h3>숙소·쇼핑</h3><div class="phrases"><article class="phrase"><h4>체크인 전에 짐을 맡길 수 있을까요?</h4><p lang="sv">Kan vi lämna vårt bagage här före incheckningen?</p><small>칸 비 렘나 보르트 바가시 헤르 푀레 인셰크닝엔</small><p lang="en">Can we leave our bags here before check-in?</p></article>
+<article class="phrase"><h4>수건 두 장 더 받을 수 있을까요?</h4><p lang="sv">Kan vi få två extra handdukar?</p><small>칸 비 포 트보 엑스트라 한두카르</small><p lang="en">Could we have two extra towels?</p></article>
+<article class="phrase"><h4>이거 입어 봐도 돼요?</h4><p lang="sv">Får jag prova den här?</p><small>포르 야 프로바 덴 헤르</small><p lang="en">Can I try this on?</p></article>
+<article class="phrase"><h4>한 사이즈 더 큰 게 있나요?</h4><p lang="sv">Finns den i en större storlek?</p><small>핀스 덴 이 엔 스퇴레 스톨레크</small><p lang="en">Do you have this one size up?</p></article>
+<article class="phrase"><h4>오늘 몇 시에 닫나요?</h4><p lang="sv">När stänger ni idag?</p><small>네르 스텡에르 니 이다</small><p lang="en">What time do you close today?</p></article>
+<article class="phrase"><h4>크리스마스이브에 문 여세요?</h4><p lang="sv">Har ni öppet på julafton?</p><small>하르 니 외페트 포 율아프톤</small><p lang="en">Are you open on Christmas Eve?</p></article>
+</div></div><div class="phrasegroup"><h3>브이로그·대화</h3><div class="phrases"><article class="phrase"><h4>여기서 유튜브 브이로그를 찍어도 될까요?</h4><p lang="sv">Får vi filma här för vår vlogg på Youtube?</p><small>포르 비 필마 헤르 푀르 보르 블로그 포 유튜브</small><p lang="en">May we film here for our YouTube vlog?</p></article>
+<article class="phrase"><h4>저희 유튜브 영상에 나오셔도 괜찮으세요?</h4><p lang="sv">Är det okej om du är med i vår video på Youtube?</p><small>에르 데 오케이 옴 두 에르 메 이 보르 비데오 포 유튜브</small><p lang="en">Would you be comfortable appearing in our YouTube video?</p></article>
+<article class="phrase"><h4>저희 둘 사진 한 장 찍어 주실래요?</h4><p lang="sv">Kan du ta en bild på oss två?</p><small>칸 두 타 엔 빌드 포 오스 트보</small><p lang="en">Could you take a photo of the two of us?</p></article>
+<article class="phrase"><h4>보통 동료들과 피카를 하세요?</h4><p lang="sv">Brukar du fika med dina kollegor?</p><small>브루카르 두 피카 메 디나 콜레고르</small><p lang="en">Do you usually have fika with your coworkers?</p></article>
+<article class="phrase"><h4>겨울에는 퇴근 후 주로 뭘 하세요?</h4><p lang="sv">Vad brukar du göra efter jobbet på vintern?</p><small>바 브루카르 두 예라 에프테르 요베트 포 빈테른</small><p lang="en">What do you usually do after work in winter?</p></article>
+<article class="phrase"><h4>스톡홀름에 살면서 가장 좋은 점이 뭐예요?</h4><p lang="sv">Vad är det bästa med att bo i Stockholm?</p><small>바 에르 데 베스타 메 아트 부 이 스톡홀름</small><p lang="en">What’s the best thing about living in Stockholm?</p></article>
+</div></div></section></main>
 <script>
 const pictures = {
   "fika": [
@@ -391,6 +456,11 @@ const pictures = {
     "https://www.rosendalstradgard.se/wp-content/uploads/2026/10/julkvallar-pa-rosendals-tradgard.jpg",
     "https://www.rosendalstradgard.se/",
     "로센달 정원 · Rosendals Trädgård"
+  ],
+  "palace": [
+    "https://www.visitstockholm.com/media/images/Stockholm-int-7-Karl-XIs-galleri-2-foto-Alexis.width-800.jpg",
+    "https://www.visitstockholm.com/see-do/attractions/museum-mondays/",
+    "카를 11세의 회랑 · Visit Stockholm"
   ]
 };
 const days = [
@@ -798,8 +868,8 @@ const days = [
   [
     "23",
     "수",
-    "시청사 투어와 마켓 마지막 날",
-    "마켓 뒤에 두 코스 중 하나만 골라요. 항구 빵집과 빈티지숍을 함께 보거나, 벨류에서 차를 마시고 마담으로 가세요. 저녁 뒤에는 연휴 장보기를 추천해요.",
+    "시청사에서 왕궁을 지나 감라스탄으로",
+    "왕궁 내부를 보려면 쿵스가탄 매장 한두 곳을 골라 12시 20분까지 둘러보고 K25에서 점심을 먹어요. 쇼핑을 더 하고 싶다면 14시 30분 마켓으로 바로 가세요. 마켓 뒤에는 A와 B 중 한 코스만 골라요.",
     [
       [
         "10:00",
@@ -857,15 +927,26 @@ const days = [
         "houdini"
       ],
       [
-        "13:00~13:55",
+        "12:25 또는 13:00",
         "쿵스가탄 푸드홀 · K25",
         "K25 Kungsgatan 25 Stockholm",
         "Kungsgatan 25",
-        "각자 먹고 싶은 메뉴를 고른 뒤 공용 테이블에 모여요. 14시 전에는 마켓으로 출발하세요.",
+        "왕궁에 갈 때는 12시 25분에 먹고 13시까지 출발하세요. 쇼핑을 계속하면 13시에 점심을 먹고 13시 55분에 마켓으로 출발해요.",
         "도보 2–5분｜후디니에서 길 건너 25번지",
         "walking",
         "https://k25.nu/en/oppet/k25-oppettider/",
         "k25"
+      ],
+      [
+        "13:30~14:25 · 선택",
+        "스톡홀름 왕궁 · Kungliga slottet",
+        "The Royal Palace Stockholm Kungliga slottet",
+        "Slottsbacken · Gamla stan",
+        "왕실 접견실을 중심으로 카를 11세의 회랑에서 유리창과 거울에 빛이 어떻게 반사되는지 살펴봐요. 23일 10–16시, 성인 둘 440 SEK. 왕실 행사로 일부 공간이 닫힐 수 있어요. 개인 촬영만 허용되므로 유튜브 공개용 촬영은 사전에 왕실에 문의하세요.",
+        "도보 20–30분｜K25 → 왕궁. 12시 25분 점심 코스",
+        "walking",
+        "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html",
+        "palace"
       ],
       [
         "14:30",
@@ -873,7 +954,7 @@ const days = [
         "Stortorget Gamla Stan",
         "Stortorget, Gamla Stan",
         "도착일 놓쳤다면 이날이 마지막. 와인 소매점 Systembolaget은 24~26일 휴점.",
-        "도보 22–30분｜K25 → 감라스탄 광장",
+        "왕궁에서 도보 3–5분｜K25에서 바로 오면 도보 22–30분",
         "walking",
         "https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/",
         "market"
@@ -1157,7 +1238,7 @@ const walks={
   '20':[[1,3,4]],
   '21':[[3,4,5,6,7],[7,8,9,10],[10,11,12,13],[14,15],[18,19,20]],
   '22':[[0,1,2,3],[3,5,6]],
-  '23':[[0,1,2,3,4],[4,5,6,7,8],[8,10],[9,10]],
+  '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
   '24':[[1,2,3]],
   '25':[[0,1,2]]
 };
@@ -1168,7 +1249,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','빵집과 사우나'],'22':['바사호 → 점심 → 디자인 매장','셉스홀멘 → 와인 바'],'23':['시청사 → 쿵스가탄','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','빵집과 사우나'],'22':['바사호 → 점심 → 디자인 매장','셉스홀멘 → 와인 바'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -1190,14 +1271,14 @@ for(const [day,weekday,title,note,stops] of days){
     const pic=pictures[image];
     const tag=details?.booking||(image==='tyge'?'식당 후보':time.includes('선택')?'선택':'');
     const [duration,path]=segment.split('｜');
-    const from=image==='balue'?stops[6][2]:image==='madam'?stops[8][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='thrift')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
+    const from=image==='balue'?stops[7][2]:image==='madam'?stops[9][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='thrift')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),near?'인근 역까지':image==='madam'?'A 경로':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
     <td><div class="place">${thumb}<div><h3>${name}</h3>${link(pin(query),label+' ↗','address')}</div></div>
-    ${menu(image)}<p>${why}</p>${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
+    ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
     <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}</div></td>
-    <td class="move"><strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[9][2]),'B 경로'):''}</td></tr>`;
+    <td class="move"><strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B 경로'):''}</td></tr>`;
   }).join('');
   itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p></div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
 }
@@ -1244,6 +1325,28 @@ function go(day,full){
 for(const b of buttons)b.onclick=()=>go(b.dataset.day,showAll);
 one.onclick=()=>go(active,false);
 all.onclick=()=>go(active,true);
+const searchBox=document.getElementById('lookup');
+const filters=[...document.querySelectorAll('.topics button')];
+function lookup(filter){
+ const q=searchBox.value.trim().toLowerCase();
+ let count=0;
+ for(const group of document.querySelectorAll('.phrasegroup')){
+   const topic=group.querySelector('h3').textContent;
+   const keywords={'카페·피카':'커피 라떼 주문','식당·결제':'레스토랑 주문 계산','브이로그·대화':'촬영 유튜브 인터뷰','교통·관람':'관광 입장','숙소·쇼핑':'호텔 매장'};
+   let visible=0;
+   for(const card of group.querySelectorAll('.phrase')){
+     card.hidden=(filter!=='전체'&&filter!==group.querySelector('h3').textContent)||!(card.textContent.toLowerCase()+' '+topic+' '+(keywords[topic]||'')).includes(q);
+     if(!card.hidden)visible++;
+   }
+   group.hidden=!visible;
+   count+=visible;
+ }
+ document.getElementById('matches').textContent=count?count+'개 표현':'검색어를 바꿔 보세요.';
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(filter===b.textContent)));
+}
+for(const b of filters)b.onclick=()=>{searchBox.value='';lookup(b.textContent)};
+searchBox.oninput=()=>lookup('전체');
+lookup('전체');
 const tabs=[...document.querySelectorAll('[role=tab]')];
 const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
 const tabBar=document.querySelector('.tabs');
@@ -1276,7 +1379,7 @@ function activate(index){
 tabs.forEach((tab,i)=>{
  tab.onclick=()=>activate(i);
  tab.onkeydown=e=>{
-   const target={ArrowLeft:(i+3)%4,ArrowRight:(i+1)%4,Home:0,End:3}[e.key];
+   const target={ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,Home:0,End:tabs.length-1}[e.key];
    if(target===undefined)return;
    e.preventDefault();
    tabs[target].focus({preventScroll:true});
