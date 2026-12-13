@@ -105,7 +105,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <div class="place-index" id="fika-index"></div>
 </details><details><summary>저녁 식당</summary>
 <div class="place-index" id="dining-index"></div>
-</details><div id="options"></div></section></main>
+</details><details><summary>자동차 전시장 · 폴스타</summary><article class="stop"><div><h3>Polestar · 하마르뷔 회스타드</h3><p>도심 전시장은 이전했어요. 전기차를 더 보고 싶은 날 하마르뷔 회스타드나 키스타 중 한 곳을 골라요.</p><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Hammarby+Sjostad+Stockholm">하마르뷔 지도</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Kista">키스타 지도</a><a href="https://www.volvocarretail.se/anlaggningar/stockholm/polestar-stockholm">이전 안내</a></div></div></article></details><div id="options"></div></section></main>
 <script>
 const pictures = {
   "fika": [
@@ -332,6 +332,36 @@ const pictures = {
     "https://kajsasfisk.se/wp-content/uploads/2022/11/Clara-instagram-683x1024.jpg",
     "https://kajsasfisk.se/hotorgshallen/",
     "Kajsas Fisk"
+  ],
+  "spot": [
+    "https://s1.elespanol.com/2024/06/07/omicrono/tecnologia/861174800_243849193_1706x960.jpg",
+    "https://www.elespanol.com/omicrono/tecnologia/20240609/dias-sede-mundial-spotify-dentro-gigante-musical-sueco-cambiado-industria/860914350_0.html",
+    "Spotify · El Español"
+  ],
+  "lunch": [
+    "https://guestro.s3.amazonaws.com/17699/regeringsgatan21_cover.jpg",
+    "https://www.guestro.se/en-se/stockholm/restaurant/regeringsgatan/menu",
+    "Regeringsgatan 21 · Guestro"
+  ],
+  "ikea": [
+    "https://www.ikea.com/images/bild-utifran-11bce7cd8cf6dde060bf694c1c36a040.jpg?imbypass=true",
+    "https://www.ikea.com/se/sv/newsroom/corporate-news/en-miljon-besoek-till-ikea-i-gallerian-pub2f0cfcf0/",
+    "갈레리안 입구 · IKEA"
+  ],
+  "garn": [
+    "https://guestro.s3.amazonaws.com/17241/kmarkt_garnisonen_cover.jpg",
+    "https://www.guestro.se/sv-se/stockholm/restaurang/k-markt-garnisonen/meny",
+    "K-märkt · Guestro"
+  ],
+  "k25": [
+    "https://static.thatsup.co/content/img/place/j/i/jim-lim-20.jpg",
+    "https://thatsup.co.uk/stockholm/restaurant/jim-lim/",
+    "K25 · Thatsup"
+  ],
+  "volvo": [
+    "https://hufvudstaden.se/link/8cb0f24f868f4feaaa3a677db175f76a.aspx?height=650&mode=crop&scale=both&width=1070",
+    "https://hufvudstaden.se/var-verksamhet/fastigheter/kungl-tradgarden-5/",
+    "Volvo Studio · Hufvudstaden"
   ]
 };
 const days = [
@@ -408,8 +438,8 @@ const days = [
   [
     "21",
     "월",
-    "로퍼와 빈티지, 혼스툴 사우나",
-    "16시 30분에는 빈티지숍 한 곳만 골라요. 17시 30분 사우나를 예약했다면 17시에는 물가로 출발하세요.",
+    "스톡홀름에서 일한다면",
+    "월요일 점심, H&M에서 스포티파이까지 걸어봐요. 이 동네에서 일한다면 어디서 점심을 먹고 누구와 커피를 마실까요? 17시 30분 사우나를 예약했다면 17시에는 빈티지숍을 나서세요.",
     [
       [
         "아침",
@@ -430,11 +460,11 @@ const days = [
         "transit"
       ],
       [
-        "오전 · 선택",
+        "09:30 · 선택",
         "베테카텐 본점",
         "Vete-Katten Kungsgatan",
         "Kungsgatan 55",
-        "시나몬 번과 카다멈 번.",
+        "짐을 일찍 맡겼다면 커피와 카다멈 번으로 아침을 시작해요. 시간이 빠듯하면 바로 아르켓으로 가세요.",
         "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 8–12분",
         "transit",
         "https://vetekatten.se/en/",
@@ -478,36 +508,58 @@ const days = [
         "H&M 그룹 본사 외관",
         "H&M Head Office Mäster Samuelsgatan 46A Stockholm",
         "Mäster Samuelsgatan 46A",
-        "스웨덴 의류 그룹 본사. 거리에서 외관을 보고 점심으로 이동.",
+        "매장에서 본 옷을 떠올리며 H&M 그룹 본사 앞을 걸어요. 건물은 거리에서만 둘러봅니다.",
         "도보 6–10분｜Mäster Samuelsgatan 방향",
         "walking",
         "https://hmgroup.com/about-us/contact-us/",
         "hm"
       ],
       [
-        "12:00 전후 · 점심",
-        "카이사스 피스크 · Kajsas Fisk",
-        "Kajsas Fisk Hötorgshallen Stockholm",
-        "Hötorgshallen · Sergelgatan 29",
-        "생선 수프 또는 dagens lunch(오늘의 점심). 근처 푸드홀 K25도 점심 후보.",
-        "도보 5–8분｜회토리에트 시장 안",
+        "12:00",
+        "스포티파이 본사 외관",
+        "Spotify AB Regeringsgatan 19 Stockholm",
+        "Regeringsgatan 19",
+        "점심을 먹으러 나온 사람들과 함께 갈레리안 쪽으로 걸어요. 사무실은 외부에서만 봅니다.",
+        "도보 8–12분｜H&M 본사 → 레게링스가탄",
         "walking",
-        "https://kajsasfisk.se/hotorgshallen/",
-        "fish"
+        "https://www.spotify.com/se/about-us/contact/",
+        "spot"
       ],
       [
-        "12:35 전후 · 피카",
+        "12:10~12:45",
+        "점심 · Regeringsgatan 21",
+        "Restaurang Regeringsgatan 21 Stockholm",
+        "Regeringsgatan 21 · Gallerian",
+        "갈레리안 중앙 광장 Kockstorg에서 오늘의 점심 메뉴를 골라요. 아침에 베테카텐을 놓쳤다면 식당 맞은편 지점에서 커피를 마셔도 좋아요.",
+        "도보 2–5분｜갈레리안 안쪽 광장",
+        "walking",
+        "https://www.gallerian.se/restaurang-cafe/regeringsgatan-21/",
+        "lunch"
+      ],
+      [
+        "12:50 · 선택",
+        "이케아 시티 · 갈레리안",
+        "IKEA Stockholm Gallerian",
+        "Hamngatan 37",
+        "도심형 매장에서 작은 집을 어떻게 꾸몄는지 10분 정도 둘러봐요. 점심이 길어지면 서점으로 바로 가세요.",
+        "도보 2–4분｜같은 쇼핑몰 안",
+        "walking",
+        "https://www.ikea.com/se/en/stores/stockholm-gallerian/",
+        "ikea"
+      ],
+      [
+        "13:10 · 피카",
         "K-märkt Bokcafé",
         "K-märkt Bokcafé Mäster Samuelsgatan 30 Stockholm",
         "Mäster Samuelsgatan 30",
-        "Akademibokhandeln 서점 안 카페. 커피와 번.",
-        "도보 5–9분｜서점 안 카페",
+        "서점 안 카페에서 커피와 번을 나눠 먹으며 쉬어요. 갈레리안에서 커피를 마셨다면 로퍼 매장으로 바로 가도 좋아요.",
+        "도보 7–10분｜갈레리안 → Akademibokhandeln 서점",
         "walking",
         "https://www.kmarkt.se/bokcafe/",
         "book"
       ],
       [
-        "13:00~14:30",
+        "13:40~14:30",
         "모르야스 · 미르크비스트",
         "Casa MORJAS Stockholm",
         "Humlegårdsgatan 19",
@@ -611,7 +663,7 @@ const days = [
     "22",
     "화",
     "바사호에서 스웨덴 디자인까지",
-    "오전에는 바사호를 보고, 물가를 따라 스벤스크 텐까지 걸어요. 카페에서 쉬었다가 셉스홀멘으로 건너갑니다.",
+    "바사호를 보고 다리를 건너면 사무실이 모인 가르니소넨이에요. 오늘은 이곳에서 점심과 피카를 함께 즐겨요.",
     [
       [
         "10:00",
@@ -625,33 +677,44 @@ const days = [
         "vasa"
       ],
       [
-        "12:00",
+        "11:50",
         "유르고르덴 다리와 해안",
         "Djurgårdsbron Stockholm",
         "Djurgårdsbron",
-        "박물관을 나와 물가를 따라 걸어요. 다리 건너편이 스트란드베겐이에요.",
+        "11시 40분쯤 박물관을 나와 물가를 따라 다리까지 걸어요.",
         "도보 8–11분｜해안길 약 600m",
         "walking",
         null,
         "bridge"
       ],
       [
-        "13:00~14:00",
+        "12:10~13:10",
+        "가르니소넨 · K-märkt",
+        "K-märkt Garnisonen Karlavägen 100 Stockholm",
+        "Karlavägen 100",
+        "오피스 단지의 점심 뷔페에서 한 접시를 담아요. 12시 45분쯤 카페로 옮겨 직접 구운 빵과 커피로 피카를 즐겨요. 연휴 휴무라면 다리에서 스벤스크 텐으로 바로 가세요.",
+        "도보 15–20분｜유르고르덴 다리에서 북쪽으로",
+        "walking",
+        "https://www.kmarkt.se/garnisonen/",
+        "garn"
+      ],
+      [
+        "13:40~14:30",
         "스벤스크 텐",
         "Svenskt Tenn Strandvägen 5",
         "Strandvägen 5",
         "요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.",
-        "도보 14–17분｜다리를 건너 서쪽으로 약 1km",
+        "도보 20–30분｜가르니소넨 → 스트란드베겐",
         "walking",
         "https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/",
         "design"
       ],
       [
-        "디자인 매장 관람 후",
+        "14:30 · 선택",
         "카페 스벤스크 텐",
         "Café Svenskt Tenn Strandvägen 5",
         "Strandvägen 5",
-        "매장 안에서 커피 한 잔을 마시며 쉬어 가요.",
+        "점심 뒤 피카를 건너뛰었다면 여기서 잠깐 쉬어요.",
         "건물 안 이동 1–3분",
         "walking",
         "https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/",
@@ -721,7 +784,7 @@ const days = [
         "haglofs"
       ],
       [
-        "12:15~13:15",
+        "12:15~12:45",
         "나투르콤파니에트 · 피엘라벤",
         "Naturkompaniet Kungsgatan 26 Stockholm",
         "Kungsgatan 26",
@@ -732,7 +795,7 @@ const days = [
         "outdoor"
       ],
       [
-        "13:15 전후",
+        "12:50",
         "후디니 허브",
         "Houdini Hub Kungsgatan 30 Stockholm",
         "Kungsgatan 30",
@@ -743,12 +806,23 @@ const days = [
         "houdini"
       ],
       [
+        "13:00~13:55",
+        "쿵스가탄 푸드홀 · K25",
+        "K25 Kungsgatan 25 Stockholm",
+        "Kungsgatan 25",
+        "각자 먹고 싶은 메뉴를 고른 뒤 공용 테이블에 모여요. 14시 전에는 마켓으로 출발하세요.",
+        "도보 2–5분｜후디니에서 길 건너 25번지",
+        "walking",
+        "https://k25.nu/en/oppet/k25-oppettider/",
+        "k25"
+      ],
+      [
         "14:30",
         "감라스탄 마켓 마지막 날",
         "Stortorget Gamla Stan",
         "Stortorget, Gamla Stan",
         "도착일 놓쳤다면 이날이 마지막. 와인 소매점 Systembolaget은 24~26일 휴점.",
-        "도보 22–28분｜구시가지까지 약 1.7km",
+        "도보 22–30분｜K25 → 감라스탄 광장",
         "walking",
         "https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/",
         "market"
@@ -817,12 +891,23 @@ const days = [
         "park"
       ],
       [
+        "15:30 · 선택",
+        "볼보 스튜디오 스톡홀름",
+        "Volvo Studio Stockholm",
+        "Jussi Björlings allé 15",
+        "공원 산책 중 볼보 전시장 외관을 둘러봐요. 이브에는 문을 닫을 수 있어요. 실내 관람이 더 중요하면 21일 이케아 대신 들러요.",
+        "도보 2–5분｜공원 안 산책로",
+        "walking",
+        "https://www.volvocars.com/se/l/studios/stockholm/",
+        "volvo"
+      ],
+      [
         "19:30",
         "그랜드 호텔 베란단 율보르드",
         "Grand Hôtel Verandan Stockholm",
         "Södra Blasieholmshamnen 8",
         "청어, 햄, 미트볼을 맛보는 전통 식사. 공식 회차 12:00·15:30·19:30, 성인 1,595 SEK.",
-        "도보 8–12분｜물가를 따라 약 700m",
+        "도보 8–12분｜공원에서 호텔까지",
         "walking",
         "https://grandhotel.se/en/christmas-buffet-veranda",
         "verandan"
@@ -939,13 +1024,25 @@ const mealAlternatives={
   '22':[['노포 1988','Valhallavägen 67','짜장면과 탕수치킨. 튀게 앤 세실 대신 한식이 당길 때. 짬뽕은 금·토 저녁에만 예약 가능.','https://nopo1988.se/','nopo']],
   '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리의 한식 반찬 정식. 이 날 점심 대안.','https://hernameiskim.se/','kim']]
 };
-const fikaImages=new Set(['fika','svedjan','tencafe','skeppsbro']);
+const fikaImages=new Set(['book','garn','fika','svedjan','tencafe','skeppsbro']);
 const dinnerImages=new Set(['tradition','pelikan','tyge','madam','verandan','belgo']);
 const officeOptions={
   '21':[
-    ['점심 대안 · K25','Kungsgatan 25','회토리에트 근처 푸드홀. 23일 나투르콤파니에트 맞은편에서도 들르기 편해요.','K25 Kungsgatan 25 Stockholm','https://k25.nu/en/oppet/k25-oppettider/'],
-    ['시간이 남으면 · Spotify 본사 외관','Regeringsgatan 19','2006년 스톡홀름에서 시작한 오디오 스트리밍 기업.','Spotify Regeringsgatan 19 Stockholm','https://www.spotify.com/se/about-us/contact/']
+  [
+    "점심 대안 · 카이사스 피스크",
+    "Hötorgshallen · Sergelgatan 29",
+    "갈레리안 대신 시장에서 생선 수프를 먹고 싶을 때 들러요.",
+    "Kajsas Fisk Hötorgshallen Stockholm",
+    "https://kajsasfisk.se/hotorgshallen/"
   ],
+  [
+    "피카 대안 · 베테카텐 갈레리안",
+    "Hamngatan 37",
+    "점심 식당 맞은편에 있는 지점이에요.",
+    "Vete-Katten Gallerian Stockholm",
+    "https://www.gallerian.se/restaurang-cafe/vete-katten/"
+  ]
+],
   '22':[
     ['오전 · Fenix Outdoor 스웨덴 오피스 외관','Solna Strandväg 128B, Solna','피엘라벤 모회사 오피스. T-Centralen에서 파란색 10호선으로 Solna strand까지.','Fenix Outdoor Solna Strandväg 128B','https://fenixoutdoor.com/fenix-outdoor-international/'],
     ['11:45 전후 · K-märkt Solna Strand','Elektrogatan 2, Solna','오피스 지구의 평일 뷔페 점심과 피카. 정규 점심 11:00~13:30. 12/22 연휴 예외 영업 미확인.','K-märkt Solna Strand Elektrogatan 2','https://www.kmarkt.se/solna-strand/']
@@ -954,7 +1051,7 @@ const officeOptions={
 const cultureOptions={
   '21':[
     ['훔레고르덴 공원과 국립도서관 외관','Humlegården, Östermalm','모르야스 전후 15~20분 산책.','Humlegården Stockholm','https://www.visitstockholm.com/o/humlegarden/'],
-    ['Kulturhuset 도서관','Sergels torg','H&M 본사와 회토리에트 점심 사이에 들를 수 있어요. 예술 도서관과 만화·그래픽노블 전문 Serieteket.','Kulturhuset Stadsteatern Sergels torg','https://kulturhusetstadsteatern.se/sergels-torg/oppettider']
+    ['Kulturhuset 도서관','Sergels torg','H&M 본사에서 갈레리안으로 가는 길에 들를 수 있어요. 예술 도서관과 만화·그래픽노블 전문 Serieteket.','Kulturhuset Stadsteatern Sergels torg','https://kulturhusetstadsteatern.se/sergels-torg/oppettider']
   ],
   '22':[['로센달 정원','Rosendalsvägen 38','정원 산책을 원하면 바사 박물관 뒤에 들러요. 정원 카페는 12/22까지 11:00~15:00.','Rosendals Trädgård Stockholm','https://www.rosendalstradgard.se/oppettider/']],
   '23':[['셉스홀멘 산책과 ArkDes','Exercisplan 4','솔나 일정으로 22일에 못 갔다면 이날 오후 선택. 진저브레드 집 전시와 건축 컬렉션, 무료 입장.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/visit/visitor-information/']]
@@ -972,10 +1069,10 @@ for(const card of document.querySelectorAll('[data-photo]')){
 }
 const walks={
   '20':[[1,3,4]],
-  '21':[[3,4,5,6,7],[7,8,9],[10,11],[14,15,16]],
-  '22':[[0,1,2,4,5]],
-  '23':[[0,1,2,3,4],[4,5,6,7,8]],
-  '24':[[1,2]],
+  '21':[[3,4,5,6,7],[7,8,9,10,11],[12,13],[16,17,18]],
+  '22':[[0,1,2,3],[3,5,6]],
+  '23':[[0,1,2,3,4],[4,5,6,7,8],[8,9]],
+  '24':[[1,2,3]],
   '25':[[0,1,2]]
 };
 const nav=document.querySelector('#days');
@@ -985,7 +1082,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 로퍼','바사스탄','빵집과 사우나'],'22':['바사호 → 와인 바'],'23':['시청사 → 쿵스가탄','마켓 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 로퍼','바사스탄','빵집과 사우나'],'22':['바사호 → 점심 → 디자인 매장','셉스홀멘 → 와인 바'],'23':['시청사 → 쿵스가탄','K25 → 마켓 → 슬루센','슬루센 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -1007,7 +1104,7 @@ for(const [day,weekday,title,note,stops] of days){
     const pic=pictures[image];
     const tag=details?.booking||(image==='tyge'?'식당 후보':time.includes('선택')?'선택':'');
     const [duration,path]=segment.split('｜');
-    const from=image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops[11][2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
+    const from=image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='thrift')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
