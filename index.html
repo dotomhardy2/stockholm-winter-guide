@@ -15,11 +15,27 @@ table{width:100%;border-collapse:collapse;background:white;text-align:left;table
 .flight,.map{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px}.flight div,aside,.stop{padding:18px;background:white;border:1px solid #dde4e1;border-radius:10px}.flight strong{display:block;margin:5px 0}.map{grid-template-columns:3fr 2fr}iframe{width:100%;height:100%;border:0;min-height:280px}dt{font-weight:bold}dd{margin:0 0 8px}.stop{margin-top:10px;display:flex;gap:18px}.stop figure{flex:0 0 23%}.stop img{height:145px;border-radius:6px}details{border-bottom:1px solid #ccd7d4;padding:15px 0}summary{font-weight:bold;font-size:17px}footer{padding:20px 0 70px}
 @media(max-width:700px){.hero-inner{display:block;width:100%;position:relative}.hero section{position:relative;z-index:1;padding:30px 4%;pointer-events:none;background:linear-gradient(90deg,#0b303af5,#0b303a66)}.hero figure,.hero img{position:absolute;inset:0;height:100%}.hero-flights,.tools,.switch button{font-size:12px}.tools{gap:12px}.tools button{padding:0}.switch button{padding:8px}.switch{margin-top:18px;gap:6px}h2{font-size:19px}.day{margin-top:20px}.map,.flight{grid-template-columns:1fr;gap:8px}table,thead,tbody{display:block}tr{display:grid;grid-template-columns:24% 76%}th:first-child,th:last-child{width:auto}th,td{padding:11px 8px;font-size:14px}tbody th{grid-row:span 2;font-size:13px}thead th:last-child{display:none}td:nth-child(2){border:0;padding-bottom:3px}td:last-child{font-size:12px;color:#53696c;padding-top:2px}h3{font-size:16px}.stop{display:block;padding:14px}.stop figure{margin-bottom:12px}.links a{padding:4px 0}}
 @media print{.tools,#days,.switch,.hero figure,.links,iframe,#archive{display:none}#itinerary section[hidden]{display:block!important}.day{break-before:page}#day-20{break-before:auto}tr{break-inside:avoid}.hero-inner{display:block}*{color:black!important}td,th{padding:6px;font-size:11px}}
+
+.hero-inner{position:relative;display:block;isolation:isolate}.hero section{position:relative;z-index:1;padding:38px 0;pointer-events:none;background:linear-gradient(90deg,#123941 8%,#123941df 34%,transparent 89%)}
+.hero figure{position:absolute;inset:0 0 0 25%;z-index:0}.hero img{height:100%;object-position:center 54%}.hero figcaption{position:absolute;right:8px;bottom:7px;z-index:2}.hero figcaption a{color:white;font-size:10px;background:#112e36ad;padding:4px 7px;border-radius:5px}
+.hero-flights{margin-top:8px}.tools{border:0}.bar{position:sticky;top:0;background:#faf9f5;z-index:4}.switch{margin:0;padding:8px 0}#days{position:static;padding:0 0 9px}#days button{padding:5px 0}section[id],#archive{scroll-margin-top:var(--bar,150px)}
+.date{letter-spacing:1.3px}.dayhead .muted{max-width:66ch;color:#385659;margin-top:8px}.dayhead h2{font-size:25px;line-height:1.45}
+table{border-radius:12px;overflow:hidden;box-shadow:0 1px 6px #16343b0b}th:first-child{width:15%}th:last-child{width:28%}td,th{padding:21px 16px}thead th{padding:11px 16px}tbody th{font-variant-numeric:tabular-nums}tbody tr:hover{background:#fcfcfa}.place{display:flex;align-items:center;gap:14px}.thumb{flex:none;position:relative;padding:0;border-radius:10px;overflow:hidden}.thumb img{width:90px;height:76px}.thumb:after{content:'⤢';position:absolute;right:0;bottom:0;background:#123941a1;color:white;padding:0 5px;font-size:13px;border-radius:6px 0 0}.address{font-size:14px;text-decoration:none;color:#46696b;display:inline-block;min-height:24px}.address:hover{text-decoration:underline}td p{margin-top:11px}.badge{display:table;background:#fff0d8;color:#864a15;font-size:12px;border-radius:5px;padding:2px 6px;margin-top:7px}
+.move{background:#f1f5f2;color:#466062;font-size:14px}.move strong{color:#174b4e;display:block;margin-bottom:5px}.move a{display:inline-block;font-size:13px;padding:7px 0}.links{gap:7px;margin-top:11px}.links a{display:inline-flex;align-items:center;background:#edf3f1;border-radius:7px;padding:7px 11px;min-height:38px}.links .pin{background:#155652;color:white}
+dialog{border:0;padding:10px;max-width:min(94vw,860px);border-radius:16px}dialog::backdrop{background:#081f26da}dialog img{max-height:76vh;object-fit:contain;border-radius:9px}dialog a{display:block;padding:10px;font-size:13px}dialog button{position:absolute;right:16px;top:16px;background:#123941;color:white;border-radius:50%;width:42px;height:42px;font-size:24px}
+@media(max-width:700px){
+.hero section{padding:23px 4%;background:linear-gradient(90deg,#123941 2%,#123941ce 42%,#12394133)}.hero figure{left:15%}.hero figcaption{display:none}.eyebrow{font-size:11px}.hero-flights{text-shadow:0 1px 4px #123941}.tools{padding:11px 0}.switch{padding:5px 0 8px}.switch button{font-size:13px;padding:7px 10px}#days button{font-size:15px}#days small{font-size:11px}.dayhead h2{font-size:21px}
+table,tbody{background:none;box-shadow:none;overflow:visible}thead{display:none}tbody tr{grid-template-columns:1fr;background:white;border-radius:12px;overflow:hidden;margin:12px 0;border:1px solid #dde4e1}
+tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8px;padding:13px 14px 0;border:0;font-size:15px}.badge{margin:0}td:nth-child(2){grid-row:3;padding:7px 14px 14px}td.move:last-child{grid-row:1;padding:9px 14px;font-size:13px;display:block;border:0;background:#e7efec}.move strong{margin:0}.move a{float:right;margin-top:-2px;padding:3px 0}.move div{margin-top:2px}.move:has(div) a{float:none}.thumb img{width:73px;height:70px}.place{gap:11px}.address{font-size:13px}.links a{padding:7px 10px;font-size:13px}td p{margin-top:9px}}
+@media print{.bar,dialog,.thumb,.move a{display:none!important}.day{break-before:page}.hero section{padding:0}.hero h1{font-size:32px}table{box-shadow:none}tbody tr{break-inside:avoid}th,td,.move{padding:5px;font-size:11px}}
+.walks{padding:0;border:0}.walks summary{font-size:13px;color:#155652;padding:6px 10px;border:1px solid #bdd1ce;border-radius:8px}.walks[open]{width:100%}
+@media(max-width:700px){.move:has(div) a{position:absolute;right:12px;top:7px;padding:3px 0}.move:has(div){position:relative}.move:has(div) strong{padding-right:76px}.move:has(div) div{margin-top:5px}.dayhead{gap:10px}.walks summary{padding:5px 10px}.move:not(:has(div)) a{float:none;margin-left:10px}}
+@media print{.walks{display:none}}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
     <section>
-      <p class="eyebrow">스톡홀름 · 2026.12.19–27</p>
+      <p class="eyebrow">스웨덴 　/　 2026. 12. 19 — 27</p>
       <h1 lang="sv">Stockholm</h1>
       <p class="hero-flights"><span>12/19 토 23:40 인천 출발</span><span class="hero-arrow" aria-hidden="true">→</span><span>12/27 일 16:55 인천 도착</span></p>
 
@@ -27,10 +43,10 @@ table{width:100%;border-collapse:collapse;background:white;text-align:left;table
     <figure><a class="photo-link hero-photo-link" href="#trip-plan"><img alt="스톡홀름 시청사와 겨울 물가 · 일정 보기" src="https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg" fetchpriority="high"></a><figcaption><a href="https://start.stockholm/">사진 · 스톡홀름시</a></figcaption></figure>
   </div>
 </header>
-<main class="wrap">
+<dialog aria-label="장소 사진"><button aria-label="닫기">×</button><img referrerpolicy="no-referrer" alt=""><a target="_blank" rel="noopener"></a></dialog><main class="wrap">
 <nav class="tools"><a href="#travel-overview">항공과 지도</a><a href="#stay-guide">숙소와 장보기</a><a href="#archive">아카이브</a><button id="print">인쇄 · PDF</button></nav>
-<div class="switch" id="trip-plan"><h2>12월 일정</h2><div><button id="one">일자별 보기</button><button id="all">전체 보기</button></div></div>
-<nav id="days" class="nav" aria-label="여행 날짜"></nav><div id="itinerary"></div>
+<div class="bar" id="trip-plan"><div class="switch"><h2>12월 일정</h2><div><button id="one">일자별 보기</button><button id="all">전체 보기</button></div></div>
+<nav id="days" class="nav" aria-label="여행 날짜"></nav></div><div id="itinerary"></div>
 <section id="travel-overview" class="travel-overview" aria-labelledby="travel-heading"><h2 id="travel-heading">항공과 지도</h2>
 <section class="flight" aria-label="항공 일정">
 <div><small>12/19 · 여행 출발 · 현지 시간</small><strong>12/19 23:40 인천 T1 출발</strong>EK323 → 두바이 05:05 도착 · 08:20 EK157 출발</div>
@@ -38,7 +54,7 @@ table{width:100%;border-collapse:collapse;background:white;text-align:left;table
 <div><small>12/26~27 · 귀국 · 현지 시간</small><strong>12/26 15:00 알란다 T5 출발</strong>EK158 → 두바이 12/27 00:25 도착 · 03:30 EK322 → 인천 16:55</div>
 </section>
 <section class="map" aria-label="스톡홀름 실제 지도">
-<iframe title="OpenStreetMap 스톡홀름 중심부" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=18.0200%2C59.3070%2C18.1200%2C59.3390&amp;layer=mapnik"></iframe>
+<aside><h2>Google 지도에서 열기</h2><p>일정표의 주소를 누르면 장소가 열려요. ‘길찾기’는 현재 위치에서, ‘구간 경로’는 앞 장소에서 출발해요.</p><p>숙소는 인근 역을 기준으로 표시했어요. 이동 시간은 도보와 대기를 고려한 예상치예요. 공항급행 19분은 열차 탑승 시간이에요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Stockholm%2C+Sweden" target="_blank" rel="noopener">스톡홀름 지도 ↗</a><a href="https://sl.se/" target="_blank" rel="noopener">SL 운행 정보 ↗</a></div></aside>
 <aside><h2>동네 위치</h2><dl><dt>북쪽 · 노르말름과 외스테르말름</dt><dd>중앙역, 아르켓, 아웃도어 거리, 로퍼</dd><dt>가운데 · 감라스탄</dt><dd>구시가지와 크리스마스 마켓</dd><dt>남쪽 · 쇠데르말름</dt><dd>빈티지 거리, 수상 사우나, 사진 미술관</dd><dt>동쪽 · 유르고르덴</dt><dd>바사 박물관과 스칸센</dd></dl><a href="https://www.openstreetmap.org/#map=14/59.3228/18.0750">실제 지도 크게 열기</a></aside></section>
 </section>
 <section class="day" id="stay-guide"><header class="dayhead"><div><h2>숙소와 장보기</h2><p class="muted">12/20 체크인 · 12/26 체크아웃 · 두 명 · 6박</p></div></header>
@@ -52,7 +68,7 @@ table{width:100%;border-collapse:collapse;background:white;text-align:left;table
 <h3>ICA Supermarket Medis · 이카 메디스</h3><p>Folkungagatan 56. 쇠데르말름에서 쇼핑하거나 이쪽에 묵을 때 편해요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=ICA+Supermarket+Medis+Stockholm">지도</a><a href="https://www.ica.se/butiker/supermarket/stockholm/">ICA 매장 목록</a></div>
 <p class="muted">12/23에 최소 하루치 정도 장을 봐두고, 24–26일 지점별 영업시간은 공식 매장 페이지에서 확인하세요.</p>
 </div></article></section>
-<section id="archive"><h2>아카이브</h2><details><summary>쇼핑</summary>
+<section id="archive"><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details><summary>쇼핑</summary>
 <article class="stop" data-photo="legacy"><div class="body">
 <h3>12/21 도심 · 아워레가시와 토템</h3>
 <p>아워레가시 본점(Jakobsbergsgatan 11)은 미르크비스트와 같은 거리. 토템 플래그십(Biblioteksgatan 5)은 아르켓과 필리파 K 사이예요. 바사스탄 아워레가시 WORK SHOP은 정규 월요일 휴무예요.</p>
@@ -72,108 +88,826 @@ table{width:100%;border-collapse:collapse;background:white;text-align:left;table
 <div class="place-index" id="fika-index"></div>
 </details><details><summary>저녁 식당</summary>
 <div class="place-index" id="dining-index"></div>
-</details><div id="options"></div></section><footer><p><strong>공유</strong> · 이 페이지 주소를 공유하거나 전체 일정을 PDF로 저장할 수 있어요.</p><p><strong>예약 우선</strong> · 24일 저녁 → 21일 혼성 사우나 → 23일 시청사 투어. 24·25일 식당 예약과 쇼핑 매장별 재고는 별도 확인.</p></footer>
+</details><div id="options"></div></section><footer><p>시간은 각 도시의 현지 시각이에요. 연휴 영업시간과 예약 여부는 출발 전에 확인하세요.</p><p><a href="#trip-plan">일정으로 돌아가기 ↑</a></p></footer>
 </main>
 <script>
 const pictures = {
- fika:["https://www.visitstockholm.se/media/images/vetekatten_TLuzIEq.width-800.jpg", "https://www.visitstockholm.se/ata-dricka/cafeer/klassiska-konditorier/", "베테카텐 본점 · Visit Stockholm"],
- svedjan:["https://images.squarespace-cdn.com/content/v1/64b7d286a94aab57b9d5641d/d27f0d42-9347-4352-a884-ae8175137b0c/stockhol-cafe-svedjan-bageri-aussen-cafe.jpg?format=900w", "https://www.bumblebeemagazine.com/en/blog/cafes/stockholm/svedjan-bageri", "스베디안 바게리 외관 · Bumblebee Magazine"],
- tencafe:["https://res.cloudinary.com/svenskt-tenn/c_limit,w_900,f_auto/v1717013719/SvensktTenn_Caf%C3%A9_Nov2022_Interi%C3%B6r_8_ErikDjurklou_tps8ag.jpg", "https://www.svenskttenn.com/se/sv/svenskt-tenn/cafe-svenskt-tenn/", "카페 스벤스크 텐 · Erik Djurklou / Svenskt Tenn"],
- skeppsbro:["https://images.squarespace-cdn.com/content/v1/691ed85ae205b92fc988c076/a2269085-c349-443d-b9c4-1ac2338406cb/galleri%2Bhem%2Buteservering%2Bsol.jpeg?format=1000w", "https://www.skeppsbrobageri.com/", "셉스브로 바게리 · Skeppsbro Bageri"],
- tradition:["https://res.cloudinary.com/foodfriends/image/upload/w_900,h_550,c_fill,f_auto,q_auto/restaurant/6e4c3369ba153c97ef0ec8df66cf8d1d.JPG", "https://www.bokabord.se/restaurang/restaurang-tradition", "트라디숀 내부 · BokaBord"],
- pelikan:["https://res.cloudinary.com/foodfriends/image/upload/w_900,h_550,c_fill,q_70/restaurant/e6314de1f38fd8b67629210f61f0213e.png", "https://lunch.se/restaurang/pelikan", "펠리칸 내부 · Lunch.se"],
- meatballs:["https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/MI7A5244-CMSTemplate.jpg", "https://visitsweden.nl/te-doen/eten-drinken/zweedse-eetcultuur/beste-zweedse-gehaktballen/", "미트볼스 포 더 피플 · Visit Sweden"],
- tyge:["https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/TygeampSessil-MathiasNordgren_CMSTemplate.jpg", "https://visitsweden.com/where-to-go/middle-sweden/stockholm/nightlife-stockholm/", "튀게 앤 세실 · Mathias Nordgren / Visit Sweden"],
- verandan:["https://www.visitstockholm.com/media/original_images/christmas-buffet-at-verandan-grand-hotel.jpg", "https://www.visitstockholm.com/events/christmas-buffet-at-verandan-grand-hotel/2025-12-13/", "베란단 크리스마스 뷔페 · Visit Stockholm"],
- belgo:["https://www.belgobaren.se/_app/immutable/assets/belgobaren-liggande-28.BZwDboP3.jpeg", "https://www.belgobaren.se/en/menus/lunch-menu", "벨고바렌 내부 · Belgobaren"],
- madam:["https://static.thatsup.co/content/img/place/m/a/madam-stockholm-7.jpg", "https://thatsup.se/stockholm/restaurang/madam/", "마담 내부 · Thatsup"],
- kim:["https://www.krogguiden.se/upload/images/image_8203_banner_w949.jpg?v=1745775215577", "https://www.krogguiden.se/restauranger/view/her-name-is-kim", "Her Name Is Kim 외관 · Krogguiden"],
- nopo:["https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_jpg/restaurant/f15c71e1-08aa-4578-9481-1d72ec24166d/4f2995d8-1da6-4699-8db8-d2c427c7f664.jpg", "https://www.thefork.com/restaurant/nopo-1988-r845348", "노포 1988 내부 · TheFork"],
-
- beyond:["https://metromode.se/mmImages/1/2020/06/Image-from-iOS-1030__mmcompress-normal__.jpg", "https://metromode.se/noje/15-harliga-tips-du-inte-far-missa-pa-sodermalm/", "비욘드 레트로 내부 · Metro Mode"],
- haglofs:["https://mnd-assets-bunny.mynewsdesk.com/image/upload/ar_16%3A9%2Cc_fill%2Cdpr_auto%2Cf_auto%2Cg_sm%2Cq_auto%3Agood%2Cw_746/fsea35rblawd94cuayo8v0?fmt=jpeg", "https://www.mynewsdesk.com/haglofs/pressreleases/hagloefs-reopens-fully-revamped-stockholm-flagship-store-bringing-its-new-brand-expression-to-life-3453839", "하글뢰프스 플래그십 · Haglöfs"],
- houdini:["https://images.confetticdn.com/images/scale/w_2000%2Cf_auto/event-53016/image-2ac40548-4426-41df-b194-a67237501589/Image_confetti-hero.jpg", "https://houdiniopeningparty.confetti.events/", "후디니 쿵스가탄 매장 · Houdini"],
-
- archive:["https://www.visitstockholm.com/media/original_images/2021-10-06_ACNE_BUTIK_VASASTAN_5.jpg", "https://www.visitstockholm.com/o/acne-archive/", "아크네 아카이브 외관 · Visit Stockholm"],
- toteme:["https://toteme.com/cdn/shop/articles/BG5_16x10_1920x1200_dd980330-92f8-478b-bf38-9108dcff48a2.jpg?v=1763382965&width=900", "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1", "토템 플래그십 내부 · TOTEME"],
- legacy:["https://cdn.sanity.io/images/2eyqe6e4/production/657e4fecbdc6bc382fd069c47255ade10297045d-5464x7650.jpg?auto=format&w=900", "https://www.ourlegacy.com/stores", "아워레가시 매장 내부 · Our Legacy"],
- broadway:["https://www.broadwayandsons.com/cdn/shop/files/A1082300.png?v=1718026156&width=900", "https://www.broadwayandsons.com/pages/stores", "브로드웨이 앤 선즈 쇼윈도 · Broadway & Sons"],
-
- market:['https://upload.wikimedia.org/wikipedia/commons/1/10/Stortorget_in_Gamla_Stan%2C_Stockholm%2C_Sweden%2C_2022_December_-_3.jpg','https://commons.wikimedia.org/wiki/File:Stortorget_in_Gamla_Stan,_Stockholm,_Sweden,_2022_December_-_3.jpg','2022년 마켓 사진 · Simo Räsänen / Wikimedia Commons'],
- arket:['https://media.arket.com/sb/276685/2480x3508/72ad327533/arket-biblioteksgatan190_rgb_pr.jpg?imwidth=1536','https://www.arket.com/sv-se/customer-service/store-locator/stockholm-biblioteksgatan/','비블리오테크스가탄 매장 · ARKET'],
- loaf:['https://media-assets.grailed.com/prd/listing/temp/1c259dc8e6174c4ab5933d8c062f2cfe?auto=format','https://www.grailed.com/listings/53019155-morjas-morjas-black-penny-loafers','검정 페니 로퍼 참고 · Grailed'],
- vintage:['https://www.visitstockholm.se/media/images/a2570aad076d419f8480bd0d619eb8f8.width-1020.format-webp.webp','https://www.visitstockholm.se/o/judits-secondhand/','유디츠 매장 내부 · Visit Stockholm'],
- sauna:['https://parker.stockholm/optimized/large/siteassets/parker-och-natur/hitta-badplats/hornstullsbastun/hornstullsbastun-toppbild-webb.jpg','https://parker.stockholm/bastu','혼스툴 수상 사우나 · 스톡홀름시'],
- vasa:['https://cms.sfv.se/media/xcdbitlo/bild_10_0632_0.jpg?autoorient=true&format=webp&height=751&mode=crop&rxy=0.5&width=1024','https://www.sfv.se/vara-fastigheter/sverige/stockholms-lan/museer/vasamuseet','바사호 실물 · 스웨덴 국유재산청'],
- design:['https://www.sweco.se/wp-content/uploads/sites/3/2021/03/Butik-Svenskt-tenn-1680x1000-1-800x476.jpg','https://www.sweco.se/projekt/svenskt-tenn/','스벤스크 텐 실내 · Sweco'],
- hall:['https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg','https://start.stockholm/','겨울 시청사 · 스톡홀름시'],
- outdoor:['https://cdn.sanity.io/images/v3wenpx7/b2c-naturkompaniet-prod/4879ec11e021f67043a527e296b9a0dd6fb230a2-2000x1333.jpg/stockholm-kungsgatan-26?auto=format&w=900','https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/','쿵스가탄 26 매장 · Naturkompaniet'],
- christmas:['https://www.skansen.se/wp-content/uploads/2022/12/Delsbogarden-dukar-till-julbord.jpg','https://www.skansen.se/se-och-gora/hogtider-traditioner/jul/','전통 크리스마스 상차림 · Skansen'],
- photo:['https://upload.wikimedia.org/wikipedia/commons/f/fd/Fotografiska_museet_Stockholm_2016_01.jpg','https://commons.wikimedia.org/wiki/File:Fotografiska_museet_Stockholm_2016_01.jpg','포토그라피스카 외관 · Wikimedia Commons'],
- view:['https://images.locationscout.net/2022/02/mariaberget-stockholm-sweden-y8c4.webp?h=800&q=80','https://www.locationscout.net/sweden/38334-mariaberget-stockholm','마리아베리에트의 물가 전망 · Locationscout']
+  "fika": [
+    "https://www.visitstockholm.se/media/images/vetekatten_TLuzIEq.width-800.jpg",
+    "https://www.visitstockholm.se/ata-dricka/cafeer/klassiska-konditorier/",
+    "베테카텐 본점 · Visit Stockholm"
+  ],
+  "svedjan": [
+    "https://images.squarespace-cdn.com/content/v1/64b7d286a94aab57b9d5641d/d27f0d42-9347-4352-a884-ae8175137b0c/stockhol-cafe-svedjan-bageri-aussen-cafe.jpg?format=900w",
+    "https://www.bumblebeemagazine.com/en/blog/cafes/stockholm/svedjan-bageri",
+    "스베디안 바게리 외관 · Bumblebee Magazine"
+  ],
+  "tencafe": [
+    "https://res.cloudinary.com/svenskt-tenn/c_limit,w_900,f_auto/v1717013719/SvensktTenn_Caf%C3%A9_Nov2022_Interi%C3%B6r_8_ErikDjurklou_tps8ag.jpg",
+    "https://www.svenskttenn.com/se/sv/svenskt-tenn/cafe-svenskt-tenn/",
+    "카페 스벤스크 텐 · Erik Djurklou / Svenskt Tenn"
+  ],
+  "skeppsbro": [
+    "https://images.squarespace-cdn.com/content/v1/691ed85ae205b92fc988c076/a2269085-c349-443d-b9c4-1ac2338406cb/galleri%2Bhem%2Buteservering%2Bsol.jpeg?format=1000w",
+    "https://www.skeppsbrobageri.com/",
+    "셉스브로 바게리 · Skeppsbro Bageri"
+  ],
+  "tradition": [
+    "https://res.cloudinary.com/foodfriends/image/upload/w_900,h_550,c_fill,f_auto,q_auto/restaurant/6e4c3369ba153c97ef0ec8df66cf8d1d.JPG",
+    "https://www.bokabord.se/restaurang/restaurang-tradition",
+    "트라디숀 내부 · BokaBord"
+  ],
+  "pelikan": [
+    "https://res.cloudinary.com/foodfriends/image/upload/w_900,h_550,c_fill,q_70/restaurant/e6314de1f38fd8b67629210f61f0213e.png",
+    "https://lunch.se/restaurang/pelikan",
+    "펠리칸 내부 · Lunch.se"
+  ],
+  "meatballs": [
+    "https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/MI7A5244-CMSTemplate.jpg",
+    "https://visitsweden.nl/te-doen/eten-drinken/zweedse-eetcultuur/beste-zweedse-gehaktballen/",
+    "미트볼스 포 더 피플 · Visit Sweden"
+  ],
+  "tyge": [
+    "https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/TygeampSessil-MathiasNordgren_CMSTemplate.jpg",
+    "https://visitsweden.com/where-to-go/middle-sweden/stockholm/nightlife-stockholm/",
+    "튀게 앤 세실 · Mathias Nordgren / Visit Sweden"
+  ],
+  "verandan": [
+    "https://www.visitstockholm.com/media/original_images/christmas-buffet-at-verandan-grand-hotel.jpg",
+    "https://www.visitstockholm.com/events/christmas-buffet-at-verandan-grand-hotel/2025-12-13/",
+    "베란단 크리스마스 뷔페 · Visit Stockholm"
+  ],
+  "belgo": [
+    "https://www.belgobaren.se/_app/immutable/assets/belgobaren-liggande-28.BZwDboP3.jpeg",
+    "https://www.belgobaren.se/en/menus/lunch-menu",
+    "벨고바렌 내부 · Belgobaren"
+  ],
+  "madam": [
+    "https://static.thatsup.co/content/img/place/m/a/madam-stockholm-7.jpg",
+    "https://thatsup.se/stockholm/restaurang/madam/",
+    "마담 내부 · Thatsup"
+  ],
+  "kim": [
+    "https://www.krogguiden.se/upload/images/image_8203_banner_w949.jpg?v=1745775215577",
+    "https://www.krogguiden.se/restauranger/view/her-name-is-kim",
+    "Her Name Is Kim 외관 · Krogguiden"
+  ],
+  "nopo": [
+    "https://cdn.thefork.com/tf-lab/image/upload/w_500%2Ch_500%2Cc_fill%2Cq_auto%2Cf_jpg/restaurant/f15c71e1-08aa-4578-9481-1d72ec24166d/4f2995d8-1da6-4699-8db8-d2c427c7f664.jpg",
+    "https://www.thefork.com/restaurant/nopo-1988-r845348",
+    "노포 1988 내부 · TheFork"
+  ],
+  "beyond": [
+    "https://metromode.se/mmImages/1/2020/06/Image-from-iOS-1030__mmcompress-normal__.jpg",
+    "https://metromode.se/noje/15-harliga-tips-du-inte-far-missa-pa-sodermalm/",
+    "비욘드 레트로 내부 · Metro Mode"
+  ],
+  "haglofs": [
+    "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/z0h7xapsupzp0hdbdo9ndk",
+    "https://www.mynewsdesk.com/haglofs/pressreleases/hagloefs-reopens-fully-revamped-stockholm-flagship-store-bringing-its-new-brand-expression-to-life-3453839",
+    "하글뢰프스 · Haglöfs"
+  ],
+  "houdini": [
+    "https://images.confetticdn.com/images/scale/w_2000%2Cf_auto/event-53016/image-2ac40548-4426-41df-b194-a67237501589/Image_confetti-hero.jpg",
+    "https://houdiniopeningparty.confetti.events/",
+    "후디니 쿵스가탄 매장 · Houdini"
+  ],
+  "archive": [
+    "https://www.visitstockholm.com/media/original_images/2021-10-06_ACNE_BUTIK_VASASTAN_5.jpg",
+    "https://www.visitstockholm.com/o/acne-archive/",
+    "아크네 아카이브 외관 · Visit Stockholm"
+  ],
+  "toteme": [
+    "https://toteme.com/cdn/shop/articles/BG5_16x10_1920x1200_dd980330-92f8-478b-bf38-9108dcff48a2.jpg?v=1763382965&width=900",
+    "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1",
+    "토템 플래그십 내부 · TOTEME"
+  ],
+  "legacy": [
+    "https://cdn.sanity.io/images/2eyqe6e4/production/657e4fecbdc6bc382fd069c47255ade10297045d-5464x7650.jpg?auto=format&w=900",
+    "https://www.ourlegacy.com/stores",
+    "아워레가시 매장 내부 · Our Legacy"
+  ],
+  "broadway": [
+    "https://www.broadwayandsons.com/cdn/shop/files/A1082300.png?v=1718026156&width=900",
+    "https://www.broadwayandsons.com/pages/stores",
+    "브로드웨이 앤 선즈 쇼윈도 · Broadway & Sons"
+  ],
+  "market": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/10/Stortorget_in_Gamla_Stan%2C_Stockholm%2C_Sweden%2C_2022_December_-_3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Stortorget_in_Gamla_Stan,_Stockholm,_Sweden,_2022_December_-_3.jpg",
+    "2022년 마켓 사진 · Simo Räsänen / Wikimedia Commons"
+  ],
+  "arket": [
+    "https://image.elle.se/image-11467619?compression=90&croph=100&cropw=100&format=webp&height=539&imageId=11467619&width=805&x=0&y=0",
+    "https://www.elle.se/mode/arket-oppnar-ny-butik-i-stockholm/11467559",
+    "비블리오테크스가탄 매장 · ELLE"
+  ],
+  "loaf": [
+    "https://media-assets.grailed.com/prd/listing/temp/1c259dc8e6174c4ab5933d8c062f2cfe?auto=format",
+    "https://www.grailed.com/listings/53019155-morjas-morjas-black-penny-loafers",
+    "검정 페니 로퍼 참고 · Grailed"
+  ],
+  "vintage": [
+    "https://www.visitstockholm.se/media/images/a2570aad076d419f8480bd0d619eb8f8.width-1020.format-webp.webp",
+    "https://www.visitstockholm.se/o/judits-secondhand/",
+    "유디츠 매장 내부 · Visit Stockholm"
+  ],
+  "sauna": [
+    "https://parker.stockholm/optimized/large/siteassets/parker-och-natur/hitta-badplats/hornstullsbastun/hornstullsbastun-toppbild-webb.jpg",
+    "https://parker.stockholm/bastu",
+    "혼스툴 수상 사우나 · 스톡홀름시"
+  ],
+  "vasa": [
+    "https://cms.sfv.se/media/xcdbitlo/bild_10_0632_0.jpg?autoorient=true&format=webp&height=751&mode=crop&rxy=0.5&width=1024",
+    "https://www.sfv.se/vara-fastigheter/sverige/stockholms-lan/museer/vasamuseet",
+    "바사호 실물 · 스웨덴 국유재산청"
+  ],
+  "design": [
+    "https://www.sweco.se/wp-content/uploads/sites/3/2021/03/Butik-Svenskt-tenn-1680x1000-1-800x476.jpg",
+    "https://www.sweco.se/projekt/svenskt-tenn/",
+    "스벤스크 텐 실내 · Sweco"
+  ],
+  "hall": [
+    "https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg",
+    "https://start.stockholm/",
+    "겨울 시청사 · 스톡홀름시"
+  ],
+  "outdoor": [
+    "https://cdn.sanity.io/images/v3wenpx7/b2c-naturkompaniet-prod/4879ec11e021f67043a527e296b9a0dd6fb230a2-2000x1333.jpg/stockholm-kungsgatan-26?auto=format&w=900",
+    "https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/",
+    "쿵스가탄 26 매장 · Naturkompaniet"
+  ],
+  "christmas": [
+    "https://www.skansen.se/wp-content/uploads/2022/12/Delsbogarden-dukar-till-julbord.jpg",
+    "https://www.skansen.se/se-och-gora/hogtider-traditioner/jul/",
+    "전통 크리스마스 상차림 · Skansen"
+  ],
+  "photo": [
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fotografiska_museet_Stockholm_2016_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Fotografiska_museet_Stockholm_2016_01.jpg",
+    "포토그라피스카 외관 · Wikimedia Commons"
+  ],
+  "view": [
+    "https://humbo.s3.eu-north-1.amazonaws.com/place-photo/655fbacbc0a3b0ef6f44d01d/LiLWbX-Z30.jpeg",
+    "https://humbo.com/se/monteliusvagen",
+    "몬텔리우스베겐 · Humbo"
+  ],
+  "air": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/Arlanda_1_Publish.jpg",
+    "https://commons.wikimedia.org/wiki/File:Arlanda_1_Publish.jpg",
+    "알란다 공항 · Wikimedia Commons"
+  ],
+  "station": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Stockholm_dworzec_2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Stockholm_dworzec_2.jpg",
+    "스톡홀름 중앙역 · Wikimedia Commons"
+  ],
+  "bridge": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/34/Djurg%C3%A5rdsbron.jpg",
+    "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rdsbron.jpg",
+    "유르고르덴 다리 · Wikimedia Commons"
+  ],
+  "park": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kungstr%C3%A4dg%C3%A5rden_20090712.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kungstr%C3%A4dg%C3%A5rden_20090712.jpg",
+    "쿵스트레드고르덴 공원 · Wikimedia Commons"
+  ],
+  "slussen": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/Slussen_T-bana_Station_Entrance_%2815925540631%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Slussen_T-bana_Station_Entrance_%2815925540631%29.jpg",
+    "슬루센역 · Wikimedia Commons"
+  ],
+  "hm": [
+    "https://media.acc-glas.se/2020/04/proj_HM_Huvudkontor_Kvarter_Beridarebanan_2-1-400x516.jpg",
+    "https://www.acc-glas.se/projekt/hm-huvudkontor-kvarter-beridarebanan/",
+    "H&M 본사 · ACC"
+  ],
+  "pat": [
+    "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/610d74177949821.64df562f787a2.jpg",
+    "https://www.behance.net/gallery/177949821/Patagonia-Protect-the-Oceans",
+    "파타고니아 쇼윈도 · Protect the Oceans"
+  ],
+  "art": [
+    "https://mb.cision.com/Public/23176/4004231/b56dc8354847c624_org.jpeg",
+    "https://news.cision.com/se/artikel2--tidigare-emmaus-stockholm-/i/emmaus-stockholms-second-hand-butik-%2Cc23849113",
+    "Artikel2 · 이전 Emmaus 간판 / Cision"
+  ],
+  "ivar": [
+    "https://www.visitstockholm.com/media/images/8e07db8e4b9a40048213514ea0c43fc3.width-768.jpg",
+    "https://www.visitstockholm.com/o/ivar-los-park/",
+    "이바르 로스 공원 · Visit Stockholm"
+  ],
+  "thrift": [
+    "https://www.visitstockholm.com/media/images/Photo_07-12-2025_11_46_58_1.width-768.jpg",
+    "https://www.visitstockholm.com/o/thriftin/",
+    "Thriftin’ · Visit Stockholm"
+  ],
+  "ark": [
+    "https://arkdes.se/wp-content/uploads/2024/10/ArkDes01_2024_Fasad_Foto-Marco-Cappelletti-scaled.jpg",
+    "https://arkdes.se/en/",
+    "ArkDes · Marco Cappelletti"
+  ],
+  "book": [
+    "https://www.kmarkt.se/wp-content/uploads/2019/09/IMG_1392-e1571129322462.jpg",
+    "https://www.kmarkt.se/bokcafe/",
+    "K-märkt Bokcafé"
+  ],
+  "fish": [
+    "https://kajsasfisk.se/wp-content/uploads/2022/11/Clara-instagram-683x1024.jpg",
+    "https://kajsasfisk.se/hotorgshallen/",
+    "Kajsas Fisk"
+  ]
 };
-// Each stop records its incoming segment, not cumulative distance.
-const days=[
-['20','일','감라스탄 마켓 · 헬스장','입국 수속이 길어지면 마켓과 저녁만. 12:40은 비행기 도착 시각이에요.',[
-['12:40','알란다 공항 T5','Stockholm Arlanda Terminal 5','Arlanda Airport T5','입국 심사와 수하물 찾기. 급행열차는 Arlanda North 표지를 따라가세요.','','','https://www.arlandaexpress.com/plan-your-journey'],
-['14:30~15:30 목표','스톡홀름 중앙역','Stockholm Centralstation','Centralplan 15','공항급행 하차 후 숙소로 이동.','급행 약 40 km · 열차 약 19분','transit'],
-["16:00 체크인", "도심 숙소 체크인", "Stockholm Centralstation", "노르말름", "첫날 1박.", "중앙역 인근", "walking"],
-['체크인 후','스토르토리에트 크리스마스 마켓','Stortorget Gamla Stan','Stortorget, Gamla Stan','조명 켜진 광장에서 글뢰그와 생강 쿠키. 2026년 마켓은 23일까지.','도심에서 감라스탄까지 도보','walking','https://www.visitstockholm.com/events/christmas-market-in-old-town/next/','market'],
-["저녁 후보", "트라디숀 · Tradition", "Restaurang Tradition Österlånggatan 1", "Österlånggatan 1", "스웨덴 가정식. 미트볼, 감자 퓌레, 링곤베리.", "감라스탄 마켓에서 도보", "walking", "https://www.restaurangtradition.se/en/", "tradition"],
-["저녁 후 · 선택", "숙소 헬스장", "Stockholm Centralstation", "노르말름", "컨디션에 따라 30~45분 가볍게 운동.", "감라스탄에서 숙소까지 도보", "walking"]]],
-['21','월','쇼핑 · 피카 · 사우나','숙소 이동 → 노르말름 → 바사스탄 → 쇠데르말름',[
-["아침", "조식 · 체크아웃", "Stockholm Centralstation", "노르말름", "조식 후 쇠데르말름 이동.", "", ""],
-["오전", "쇠데르말름 숙소 이동", "Slussen Stockholm", "쇠데르말름", "체크인 또는 짐 두기.", "도심 → 쇠데르말름", "transit"],
-['숙소 이동 후 · 시간 여유에 따라','베테카텐 본점','Vete-Katten Kungsgatan','Kungsgatan 55','시나몬 번과 카다멈 번.','쇠데르말름 → 노르말름','transit','https://vetekatten.se/en/','fika'],
-['10:00','아르켓 · 필리파 K','ARKET Biblioteksgatan 11','Biblioteksgatan 11','아르켓 니트와 아우터 → 같은 거리 2번 필리파 K.','도보 약 0.8–1.1 km · 12–17분','walking','https://www.arket.com/sv-se/customer-service/store-locator/stockholm-biblioteksgatan/','arket'],
-["11:00 전후", "토템 플래그십", "TOTEME Biblioteksgatan 5", "Biblioteksgatan 5", "코트, 니트, 가방과 매장 인테리어.", "비블리오테크스가탄 같은 거리", "walking", "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1", "toteme"],
-["11:30 전후", "아워레가시 본점", "Our Legacy Jakobsbergsgatan 11", "Jakobsbergsgatan 11", "데님과 재킷. 월요일 정규 영업 11:00~19:00.", "야콥스베리이가탄까지 도보", "walking", "https://www.ourlegacy.com/stores", "legacy"],
-["11:45 전후", "H&M 그룹 본사 외관", "H&M Head Office Mäster Samuelsgatan 46A Stockholm", "Mäster Samuelsgatan 46A", "스웨덴 의류 그룹 본사. 거리에서 외관을 보고 점심으로 이동.", "아워레가시에서 도보", "walking", "https://hmgroup.com/about-us/contact-us/"],
-["12:00 전후 · 점심", "카이사스 피스크 · Kajsas Fisk", "Kajsas Fisk Hötorgshallen Stockholm", "Hötorgshallen · Sergelgatan 29", "생선 수프 또는 dagens lunch(오늘의 점심). 근처 푸드홀 K25도 점심 후보.", "H&M 본사 → 회토리에트 시장", "walking", "https://kajsasfisk.se/hotorgshallen/"],
-["12:35 전후 · 피카", "K-märkt Bokcafé", "K-märkt Bokcafé Mäster Samuelsgatan 30 Stockholm", "Mäster Samuelsgatan 30", "Akademibokhandeln 서점 안 카페. 커피와 번.", "회토리에트에서 도보", "walking", "https://www.kmarkt.se/bokcafe/"],
-['13:00~14:30','모르야스 · 미르크비스트','Casa MORJAS Stockholm','Humlegårdsgatan 19','검정·버건디 페니 로퍼 피팅. 이어 MOOD의 Myrqvist(Jakobsbergsgatan 17)까지 도보 약 0.5–0.7 km. 여성 로퍼는 NK 여성화도 후보.','서점 카페에서 모르야스까지 도보','walking','https://www.morjas.com/se/casa-morjas/','loaf'],
-['15:00 전후','아크네 아카이브','Acne Archive Torsgatan 53','Torsgatan 53','지난 시즌 아크네 스튜디오 옷과 신발. 공식 월요일 정규 영업 11:00~18:30.','도심 로퍼 매장에서 바사스탄까지 · 지도에서 당일 경로 확인','transit','https://www.acnestudios.com/se/en/stores/torsgatan','archive'],
-["15:30 전후", "Thriftin’", "Thriftin Rörstrandsgatan 17 Stockholm", "Rörstrandsgatan 17", "선별한 빈티지 의류. 아크네 아카이브를 본 뒤 S:t Eriksplan역으로 가기 전에 들러요. 방문일 영업시간 확인.", "아크네 아카이브 → Rörstrandsgatan 도보", "walking", "https://www.visitstockholm.com/o/thriftin/"],
-["16:30 전후 · 유디츠와 택 1", "브로드웨이 앤 선즈", "Broadway & Sons Hornsgatan 64b", "Hornsgatan 64b", "밀리터리 재킷, 데님, 워크웨어. 월요일 정규 영업 11:00~18:00.", "S:t Eriksplan → Slussen 초록색 노선 직통 · 이후 도보", "transit", "https://www.broadwayandsons.com/pages/stores", "broadway"],
-['16:30 전후 · 브로드웨이와 택 1','유디츠 세컨드핸드','Judits Second Hand Hornsgatan 75','Hornsgatan 75','디자이너 세컨드핸드와 액세서리.','혼스가탄 같은 거리','walking','https://www.judits.se/kontakta-oss','vintage'],
-["사우나 전 · 시간 여유에 따라", "비욘드 레트로 진켄스담", "Beyond Retro Zinkensdamm Brännkyrkagatan 82", "Brännkyrkagatan 82", "니트, 아우터, 데님을 폭넓게 보는 빈티지숍.", "혼스가탄에서 진켄스담 방향으로 도보", "walking", "https://shop.beyondretro.com/pages/sv-kontakt", "beyond"],
-["사우나 전 · 시간 여유에 따라", "스베디안 바게리", "Svedjan Bageri Brännkyrkagatan 93", "Brännkyrkagatan 93", "커피와 시나몬 번. 월요일 정규 영업 18:00까지.", "비욘드 레트로와 같은 거리", "walking", "https://svedjanbageri.se/kontakt", "svedjan"],
-['17:30 이후 예약 후보','혼스툴 수상 사우나','Hornstullsbastun','Bergsunds strand 26','혼성 회차. 150 SEK/인. 수영복과 수건 두 장.','진켄스담에서 혼스툴 물가까지 도보','walking','https://parker.stockholm/bastu','sauna'],
-["사우나 후 저녁 후보", "펠리칸 · Pelikan", "Pelikan Blekingegatan 40 Stockholm", "Blekingegatan 40", "스웨덴 전통 식당. 미트볼, 감자 퓌레.", "혼스툴 → 쇠데르말름 동쪽", "transit", "https://pelikan.se/en/", "pelikan"]]],
-['22','화','바사 박물관 · 디자인 전시','유르고르덴 → 스트란드베겐 → 셉스홀멘',[
-['10:00','바사 박물관','Vasa Museum Stockholm','Galärvarvsvägen 14','17세기 군함의 실제 크기와 조각을 여러 층에서 관람. 도심에서는 7번 트램.','','','https://www.vasamuseet.se/en/visit/getting-here','vasa'],
-['12:00','유르고르덴 다리와 해안','Djurgårdsbron Stockholm','Djurgårdsbron','박물관에서 도심 방향으로 걷는 해안 구간.','도보 약 0.5–0.7 km · 8–11분','walking'],
-['13:00~14:00','스벤스크 텐','Svenskt Tenn Strandvägen 5','Strandvägen 5','요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.','도보 약 0.9–1.1 km · 14–17분','walking','https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/','design'],
-["디자인 매장 관람 후", "카페 스벤스크 텐", "Café Svenskt Tenn Strandvägen 5", "Strandvägen 5", "스벤스크 텐 건물 안 카페.", "디자인 매장과 같은 주소", "walking", "https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/", "tencafe"],
-["15:00 전후", "셉스홀멘 산책과 ArkDes", "ArkDes Exercisplan 4 Stockholm", "Exercisplan 4", "물가를 따라 셉스홀멘 다리를 건너요. 무료 건축 컬렉션과 진저브레드 집 전시. 화요일 10:00~20:00.", "스벤스크 텐 → 셉스홀멘 다리", "walking", "https://arkdes.se/en/exhibitions/gingerbread-house-2026/"],
-['저녁','튀게 앤 세실','Tyge & Sessil Stockholm','Brahegatan 4','내추럴 와인과 작은 요리. 날짜별 영업과 좌석 확인.','셉스홀멘 → 외스테르말름','walking','https://tygesessil.se/','tyge']]],
-['23','수','시청사 투어 · 아웃도어 쇼핑','시청사 → 쿵스가탄 → 감라스탄',[
-['10:00','시청사 영어 투어','Stockholm City Hall','Hantverkargatan 1','노벨상 만찬이 열리는 블루홀과 골든홀. 투어 표는 일주일 전 공개.','','','https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/','hall'],
-['11:30~12:15','파타고니아','Patagonia Kungsgatan 1 Stockholm','Kungsgatan 1','다운 스웨터와 겨울 아우터 피팅.','도보 약 1.7–2.0 km · 25–30분','walking','https://www.patagonia.com/stores/se/stockholm/kungsgatan-1/store_stockholm.html'],
-["12:00 전후", "하글뢰프스 플래그십", "Haglöfs Kungsgatan 10", "Kungsgatan 10", "겨울 셸과 레이어 비교.", "파타고니아에서 도보 약 0.2 km", "walking", "https://www.haglofs.com/de/stores/stockholm", "haglofs"],
-['12:15~13:15','나투르콤파니에트 · 피엘라벤','Naturkompaniet Kungsgatan 26 Stockholm','Kungsgatan 26','피엘라벤 경량 다운과 Expedition Down Lite의 핏 비교. 매장 안 피엘라벤 중고 코너도 둘러봐요. 공식 12/23 영업 10:00~19:00.','하글뢰프스에서 쿵스가탄을 따라 도보','walking','https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/','outdoor'],
-["13:15 전후", "후디니 허브", "Houdini Hub Kungsgatan 30 Stockholm", "Kungsgatan 30", "플리스와 미드레이어를 다운과 비교해 봐요.", "나투르콤파니에트에서 같은 거리", "walking", "https://houdinisportswear.com/en-na/pages/shops", "houdini"],
-['14:30','감라스탄 마켓 마지막 날','Stortorget Gamla Stan','Stortorget, Gamla Stan','도착일 놓쳤다면 이날이 마지막. 와인 소매점 Systembolaget은 24~26일 휴점.','도보 약 1.5–1.8 km · 22–28분','walking','https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/','market'],
-["마켓 후 · 시간 여유에 따라", "셉스브로 바게리", "Skeppsbro Bageri Stockholm", "Tullhus 1, Skeppsbron", "항구 앞 사워도우 빵집.", "스토르토리에트에서 도보 약 5–8분", "walking", "https://www.skeppsbrobageri.com/", "skeppsbro"],
-["16:00 전후", "Artikel2 · Slussen", "Artikel2 Slussen Peter Myndes backe 8 Stockholm", "Peter Myndes backe 8", "슬루센역 옆 세컨드핸드 매장. 의류와 잡화. 수요일 정규 영업 10:00~19:00.", "감라스탄에서 다리를 건너 Slussen까지 도보", "walking", "https://artikel2.se/second-hand-slussen/"],
-["17:30 전후 · 한식 후보", "마담 · Madam", "Madam Tjärhovsgatan 5 Stockholm", "Tjärhovsgatan 5", "쇠데르말름 한식 비스트로. 수요일 정규 영업 17:00~23:00. 12/23 영업과 좌석은 예약 화면에서 확인.", "Artikel2에서 쇠데르말름 안쪽으로 도보", "walking", "https://madamsthlm.se/", "madam"]]],
-['24','목','스칸센 · 크리스마스 조명 · 율보르드','스칸센 전통 가옥과 저녁 율보르드가 이날의 중심. 저녁은 예약 후보예요.',[
-['10:00~13:00','스칸센 전통 가옥','Skansen Stockholm','Djurgårdsslätten 49–51','장식한 전통 가옥과 크리스마스 풍습. 공식 이브 운영 10:00~14:00. 도심에서는 7번 트램.','','','https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/','christmas'],
-['15:00 전후','쿵스트레드고르덴과 도심 조명','Kungsträdgården Stockholm','Jussi Björlings allé','해가 진 뒤 조명 산책. 너무 추우면 파란 노선 지하철역 벽화 관람.','약 3–4 km · 트램+도보 약 20–30분','transit','https://stockholmsjul.se/english'],
-['19:30 예약 후보','그랜드 호텔 베란단 율보르드','Grand Hôtel Verandan Stockholm','Södra Blasieholmshamnen 8','청어, 햄, 미트볼을 맛보는 전통 식사. 공식 회차 12:00·15:30·19:30, 성인 1,595 SEK.','도보 약 0.5–0.8 km · 8–12분','walking','https://grandhotel.se/en/christmas-buffet-veranda','verandan']]],
-['25','금','공원 산책 · 사진 전시','결빙 시 포토그라피스카부터.',[
-["09:30", "이바르 로스 공원", "Ivar Los Park Stockholm", "Bastugatan, Södermalm", "시청사와 구시가지가 보이는 공원. 결빙 시 전망길 대신 포토그라피스카부터.", "", "", "https://www.visitstockholm.com/o/ivar-los-park/"],
-['공원에서 이어서','몬텔리우스베겐 전망길','Monteliusvägen Stockholm','Monteliusvägen, Södermalm','시청사와 감라스탄이 보이는 전망길.','공원 바로 옆','walking','https://www.visitstockholm.com/o/monteliusvagen/','view'],
-['11:00 이후','포토그라피스카','Fotografiska Stockholm','Stadsgårdshamnen 22','12/25 전시장 10:00~23:00. 스웨덴 여성 사진가들의 전시 《Women Behind the Camera, 1848–1968》.','도보 약 1.7–2.1 km · 25–35분','walking','https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026','photo'],
-['17:00 이후','벨고바렌 저녁','Belgobaren Stockholm','Bryggargatan 12','중앙역 근처에서 따뜻한 저녁. 25일 운영 공지 17:00~22:00, 예약 권장.','약 3–4 km · 도보+지하철 약 25–35분','transit','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]],
-['26','토','체크아웃 · 공항 이동','오후 3시 비행기. 아침과 체크아웃을 하고 공항으로 이동해요.',[
-["10:30 전후 · 출발 목표", "숙소 체크아웃", "Slussen Stockholm", "쇠데르말름", "공항 이동에 맞춰 오전 출발.", "", ""],
-['11:10~11:35 열차 목표','중앙역에서 공항급행','Stockholm Centralstation','Centralplan 15','Arlanda Express 출발 시각 확인.','숙소 → Slussen → T-Centralen · 이후 공항급행 승강장','transit','https://www.arlandaexpress.com/plan-your-journey'],
-['11:30~12:00 목표','알란다 공항 T5','Stockholm Arlanda Terminal 5','Arlanda Airport T5','15:00 EK158 두바이행. 공항 권고인 비유럽행 출발 3~3.5시간 전 도착을 기준으로 잡았어요.','급행 약 40 km · 열차 약 19분','transit','https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/']]]
+const days = [
+  [
+    "20",
+    "일",
+    "감라스탄에서 맞는 첫 저녁",
+    "입국이 늦어지면 짐부터 맡기고 광장으로 가요. 마켓은 23일에도 들를 수 있어요.",
+    [
+      [
+        "12:40",
+        "알란다 공항 T5",
+        "Stockholm Arlanda Terminal 5",
+        "Arlanda Airport T5",
+        "입국 심사와 수하물 찾기. 급행열차는 Arlanda North 표지를 따라가세요.",
+        "도착 후 입국 심사 · 수하물 수령",
+        "walking",
+        "https://www.arlandaexpress.com/plan-your-journey",
+        "air"
+      ],
+      [
+        "14:30~15:30 목표",
+        "스톡홀름 중앙역",
+        "Stockholm Centralstation",
+        "Centralplan 15",
+        "중앙역에 내리면 짐을 챙겨 Centralplan 쪽으로 나가세요.",
+        "공항급행 19분｜승강장까지 도보 5–10분 · Arlanda North → Stockholm C",
+        "transit",
+        null,
+        "station"
+      ],
+      [
+        "16:00",
+        "도심 숙소 체크인",
+        "Stockholm Centralstation",
+        "노르말름",
+        "오늘은 중앙역 근처에서 하룻밤. 내일 아침 쇠데르말름으로 옮겨요.",
+        "도보 5–15분｜중앙역에서 숙소까지",
+        "walking"
+      ],
+      [
+        "체크인 후",
+        "스토르토리에트 크리스마스 마켓",
+        "Stortorget Gamla Stan",
+        "Stortorget, Gamla Stan",
+        "광장의 크리스마스 가판대에서 따뜻한 글뢰그와 생강 쿠키로 몸을 녹여요.",
+        "도보 15–25분｜중앙역 일대 → 감라스탄",
+        "walking",
+        "https://www.visitstockholm.com/events/christmas-market-in-old-town/next/",
+        "market"
+      ],
+      [
+        "저녁",
+        "트라디숀 · Tradition",
+        "Restaurang Tradition Österlånggatan 1",
+        "Österlånggatan 1",
+        "스웨덴 가정식. 미트볼, 감자 퓌레, 링곤베리.",
+        "도보 3–6분｜광장 → 외스테르롱가탄",
+        "walking",
+        "https://www.restaurangtradition.se/en/",
+        "tradition"
+      ],
+      [
+        "저녁 후 · 선택",
+        "숙소 헬스장",
+        "Stockholm Centralstation",
+        "노르말름",
+        "컨디션에 따라 30~45분 가볍게 운동.",
+        "도보 15–25분｜중앙역 방면으로 복귀",
+        "walking"
+      ]
+    ]
+  ],
+  [
+    "21",
+    "월",
+    "로퍼와 빈티지, 혼스툴 사우나",
+    "16시 30분에는 빈티지숍 한 곳만 골라요. 17시 30분 사우나를 예약했다면 17시에는 물가로 출발하세요.",
+    [
+      [
+        "아침",
+        "조식 · 체크아웃",
+        "Stockholm Centralstation",
+        "노르말름",
+        "조식 후 쇠데르말름 이동.",
+        "숙소에서 시작",
+        "walking"
+      ],
+      [
+        "오전",
+        "쇠데르말름 숙소 이동",
+        "Slussen Stockholm",
+        "쇠데르말름",
+        "체크인 전이라면 짐을 맡길 수 있는지 먼저 확인하세요.",
+        "지하철과 도보 20–35분｜T-Centralen → Slussen 4–6분, 나머지는 도보와 대기",
+        "transit"
+      ],
+      [
+        "오전 · 선택",
+        "베테카텐 본점",
+        "Vete-Katten Kungsgatan",
+        "Kungsgatan 55",
+        "시나몬 번과 카다멈 번.",
+        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 8–12분",
+        "transit",
+        "https://vetekatten.se/en/",
+        "fika"
+      ],
+      [
+        "10:00",
+        "아르켓 · 필리파 K",
+        "ARKET Biblioteksgatan 11",
+        "Biblioteksgatan 11",
+        "아르켓에서 니트와 아우터를 보고, 같은 거리 2번지 필리파 K까지 걸어요.",
+        "도보 12–17분｜베테카텐에서 약 1km",
+        "walking",
+        "https://www.arket.com/sv-se/customer-service/store-locator/stockholm-biblioteksgatan/",
+        "arket"
+      ],
+      [
+        "11:00 전후",
+        "토템 플래그십",
+        "TOTEME Biblioteksgatan 5",
+        "Biblioteksgatan 5",
+        "코트, 니트, 가방과 매장 인테리어.",
+        "도보 2–4분｜같은 거리 5번지",
+        "walking",
+        "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1",
+        "toteme"
+      ],
+      [
+        "11:30 전후",
+        "아워레가시 본점",
+        "Our Legacy Jakobsbergsgatan 11",
+        "Jakobsbergsgatan 11",
+        "데님과 재킷. 월요일 정규 영업 11:00~19:00.",
+        "도보 3–6분｜Jakobsbergsgatan 방향",
+        "walking",
+        "https://www.ourlegacy.com/stores",
+        "legacy"
+      ],
+      [
+        "11:45 전후",
+        "H&M 그룹 본사 외관",
+        "H&M Head Office Mäster Samuelsgatan 46A Stockholm",
+        "Mäster Samuelsgatan 46A",
+        "스웨덴 의류 그룹 본사. 거리에서 외관을 보고 점심으로 이동.",
+        "도보 6–10분｜Mäster Samuelsgatan 방향",
+        "walking",
+        "https://hmgroup.com/about-us/contact-us/",
+        "hm"
+      ],
+      [
+        "12:00 전후 · 점심",
+        "카이사스 피스크 · Kajsas Fisk",
+        "Kajsas Fisk Hötorgshallen Stockholm",
+        "Hötorgshallen · Sergelgatan 29",
+        "생선 수프 또는 dagens lunch(오늘의 점심). 근처 푸드홀 K25도 점심 후보.",
+        "도보 5–8분｜회토리에트 시장 안",
+        "walking",
+        "https://kajsasfisk.se/hotorgshallen/",
+        "fish"
+      ],
+      [
+        "12:35 전후 · 피카",
+        "K-märkt Bokcafé",
+        "K-märkt Bokcafé Mäster Samuelsgatan 30 Stockholm",
+        "Mäster Samuelsgatan 30",
+        "Akademibokhandeln 서점 안 카페. 커피와 번.",
+        "도보 5–9분｜서점 안 카페",
+        "walking",
+        "https://www.kmarkt.se/bokcafe/",
+        "book"
+      ],
+      [
+        "13:00~14:30",
+        "모르야스 · 미르크비스트",
+        "Casa MORJAS Stockholm",
+        "Humlegårdsgatan 19",
+        "검정·버건디 페니 로퍼 피팅. 이어 MOOD의 Myrqvist(Jakobsbergsgatan 17)까지 도보 약 0.5–0.7 km. 여성 로퍼는 NK 여성화도 후보.",
+        "도보 10–15분｜모르야스에서 미르크비스트까지 추가 7–10분",
+        "walking",
+        "https://www.morjas.com/se/casa-morjas/",
+        "loaf"
+      ],
+      [
+        "15:00 전후",
+        "아크네 아카이브",
+        "Acne Archive Torsgatan 53",
+        "Torsgatan 53",
+        "지난 시즌 아크네 스튜디오 옷과 신발. 공식 월요일 정규 영업 11:00~18:30.",
+        "지하철과 도보 20–30분｜Hötorget → S:t Eriksplan 녹색선, 하차 후 도보 5–10분",
+        "transit",
+        "https://www.acnestudios.com/se/en/stores/torsgatan",
+        "archive"
+      ],
+      [
+        "15:30 전후",
+        "Thriftin’",
+        "Thriftin Rörstrandsgatan 17 Stockholm",
+        "Rörstrandsgatan 17",
+        "선별한 빈티지 의류. 아크네 아카이브를 본 뒤 S:t Eriksplan역으로 가기 전에 들러요. 방문일 영업시간 확인.",
+        "도보 5–10분｜Rörstrandsgatan 방향",
+        "walking",
+        "https://www.visitstockholm.com/o/thriftin/",
+        "thrift"
+      ],
+      [
+        "16:30 전후 · 택 1",
+        "브로드웨이 앤 선즈",
+        "Broadway & Sons Hornsgatan 64b",
+        "Hornsgatan 64b",
+        "밀리터리 재킷, 데님, 워크웨어. 월요일 정규 영업 11:00~18:00.",
+        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장",
+        "transit",
+        "https://www.broadwayandsons.com/pages/stores",
+        "broadway"
+      ],
+      [
+        "16:30 전후 · 택 1",
+        "유디츠 세컨드핸드",
+        "Judits Second Hand Hornsgatan 75",
+        "Hornsgatan 75",
+        "디자이너 세컨드핸드와 액세서리.",
+        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen에서 빨간선 환승 → Mariatorget 하차. 두 매장 사이는 도보 2–4분",
+        "transit",
+        "https://www.judits.se/kontakta-oss",
+        "vintage"
+      ],
+      [
+        "사우나 전 · 선택",
+        "비욘드 레트로 진켄스담",
+        "Beyond Retro Zinkensdamm Brännkyrkagatan 82",
+        "Brännkyrkagatan 82",
+        "니트, 아우터, 데님을 폭넓게 보는 빈티지숍.",
+        "도보 10–15분｜빈티지숍에서 진켄스담 방향",
+        "walking",
+        "https://shop.beyondretro.com/pages/sv-kontakt",
+        "beyond"
+      ],
+      [
+        "사우나 전 · 선택",
+        "스베디안 바게리",
+        "Svedjan Bageri Brännkyrkagatan 93",
+        "Brännkyrkagatan 93",
+        "커피와 시나몬 번. 월요일 정규 영업 18:00까지.",
+        "도보 2–4분｜같은 거리 93번지",
+        "walking",
+        "https://svedjanbageri.se/kontakt",
+        "svedjan"
+      ],
+      [
+        "17:30 이후",
+        "혼스툴 수상 사우나",
+        "Hornstullsbastun",
+        "Bergsunds strand 26",
+        "혼성 회차는 1인 150 SEK. 수영복과 수건 두 장을 챙기세요.",
+        "도보 12–18분｜빵집 출발 기준. 빈티지숍에서 바로 가면 20–30분",
+        "walking",
+        "https://parker.stockholm/bastu",
+        "sauna"
+      ],
+      [
+        "사우나 후 저녁",
+        "펠리칸 · Pelikan",
+        "Pelikan Blekingegatan 40 Stockholm",
+        "Blekingegatan 40",
+        "스웨덴 전통 식당. 미트볼, 감자 퓌레.",
+        "지하철과 도보 25–35분｜Hornstull → Slussen에서 녹색선 환승 → Skanstull 하차 후 도보 7–10분",
+        "transit",
+        "https://pelikan.se/en/",
+        "pelikan"
+      ]
+    ]
+  ],
+  [
+    "22",
+    "화",
+    "바사호에서 스웨덴 디자인까지",
+    "오전에는 바사호를 보고, 물가를 따라 스벤스크 텐까지 걸어요. 카페에서 쉬었다가 셉스홀멘으로 건너갑니다.",
+    [
+      [
+        "10:00",
+        "바사 박물관",
+        "Vasa Museum Stockholm",
+        "Galärvarvsvägen 14",
+        "낮은 층에서 바사호의 크기를 먼저 보고, 위층에서 선미의 조각을 가까이 살펴보세요.",
+        "지하철과 트램 30–45분｜Slussen → T-Centralen → 7번 트램 Nordiska museet/Vasamuseet 하차 후 도보 5분",
+        "transit",
+        "https://www.vasamuseet.se/en/visit/getting-here",
+        "vasa"
+      ],
+      [
+        "12:00",
+        "유르고르덴 다리와 해안",
+        "Djurgårdsbron Stockholm",
+        "Djurgårdsbron",
+        "박물관을 나와 물가를 따라 걸어요. 다리 건너편이 스트란드베겐이에요.",
+        "도보 8–11분｜해안길 약 600m",
+        "walking",
+        null,
+        "bridge"
+      ],
+      [
+        "13:00~14:00",
+        "스벤스크 텐",
+        "Svenskt Tenn Strandvägen 5",
+        "Strandvägen 5",
+        "요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.",
+        "도보 14–17분｜다리를 건너 서쪽으로 약 1km",
+        "walking",
+        "https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/",
+        "design"
+      ],
+      [
+        "디자인 매장 관람 후",
+        "카페 스벤스크 텐",
+        "Café Svenskt Tenn Strandvägen 5",
+        "Strandvägen 5",
+        "매장 안에서 커피 한 잔을 마시며 쉬어 가요.",
+        "건물 안 이동 1–3분",
+        "walking",
+        "https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/",
+        "tencafe"
+      ],
+      [
+        "15:00 전후",
+        "셉스홀멘 산책과 ArkDes",
+        "ArkDes Exercisplan 4 Stockholm",
+        "Exercisplan 4",
+        "물가를 따라 셉스홀멘 다리를 건너요. 무료 건축 컬렉션과 진저브레드 집 전시. 화요일 10:00~20:00.",
+        "도보 20–30분｜셉스홀멘 다리를 건너 미술관 방향",
+        "walking",
+        "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
+        "ark"
+      ],
+      [
+        "저녁",
+        "튀게 앤 세실",
+        "Tyge & Sessil Stockholm",
+        "Brahegatan 4",
+        "내추럴 와인과 작은 요리. 날짜별 영업과 좌석 확인.",
+        "도보 25–35분｜다리를 되건너 외스테르말름으로",
+        "walking",
+        "https://tygesessil.se/",
+        "tyge"
+      ]
+    ]
+  ],
+  [
+    "23",
+    "수",
+    "시청사 투어와 마켓 마지막 날",
+    "투어 시간을 먼저 확인하세요. 쇼핑이 길어지면 마켓부터 들르고, 연휴에 먹을 빵과 과일은 오늘 사 둬요.",
+    [
+      [
+        "10:00",
+        "시청사 영어 투어",
+        "Stockholm City Hall",
+        "Hantverkargatan 1",
+        "노벨상 만찬이 열리는 블루홀과 골든홀. 투어 표는 일주일 전 공개.",
+        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 12–15분",
+        "transit",
+        "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
+        "hall"
+      ],
+      [
+        "11:30 전후",
+        "파타고니아",
+        "Patagonia Kungsgatan 1 Stockholm",
+        "Kungsgatan 1",
+        "다운 스웨터와 겨울 아우터 피팅.",
+        "도보 25–30분｜약 1.8km",
+        "walking",
+        "https://www.patagonia.com/stores/se/stockholm/kungsgatan-1/store_stockholm.html",
+        "pat"
+      ],
+      [
+        "12:00 전후",
+        "하글뢰프스 플래그십",
+        "Haglöfs Kungsgatan 10",
+        "Kungsgatan 10",
+        "겨울 셸과 레이어 비교.",
+        "도보 3–5분｜약 200m",
+        "walking",
+        "https://www.haglofs.com/de/stores/stockholm",
+        "haglofs"
+      ],
+      [
+        "12:15~13:15",
+        "나투르콤파니에트 · 피엘라벤",
+        "Naturkompaniet Kungsgatan 26 Stockholm",
+        "Kungsgatan 26",
+        "피엘라벤 경량 다운과 Expedition Down Lite의 핏 비교. 매장 안 피엘라벤 중고 코너도 둘러봐요. 공식 12/23 영업 10:00~19:00.",
+        "도보 4–7분｜쿵스가탄 26번지",
+        "walking",
+        "https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/",
+        "outdoor"
+      ],
+      [
+        "13:15 전후",
+        "후디니 허브",
+        "Houdini Hub Kungsgatan 30 Stockholm",
+        "Kungsgatan 30",
+        "플리스와 미드레이어를 다운과 비교해 봐요.",
+        "도보 1–3분｜같은 거리 30번지",
+        "walking",
+        "https://houdinisportswear.com/en-na/pages/shops",
+        "houdini"
+      ],
+      [
+        "14:30",
+        "감라스탄 마켓 마지막 날",
+        "Stortorget Gamla Stan",
+        "Stortorget, Gamla Stan",
+        "도착일 놓쳤다면 이날이 마지막. 와인 소매점 Systembolaget은 24~26일 휴점.",
+        "도보 22–28분｜구시가지까지 약 1.7km",
+        "walking",
+        "https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/",
+        "market"
+      ],
+      [
+        "마켓 후 · 선택",
+        "셉스브로 바게리",
+        "Skeppsbro Bageri Stockholm",
+        "Tullhus 1, Skeppsbron",
+        "항구 앞 사워도우 빵집.",
+        "도보 5–8분｜항구 쪽으로 내려가기",
+        "walking",
+        "https://www.skeppsbrobageri.com/",
+        "skeppsbro"
+      ],
+      [
+        "16:00 전후",
+        "Artikel2 · Slussen",
+        "Artikel2 Slussen Peter Myndes backe 8 Stockholm",
+        "Peter Myndes backe 8",
+        "슬루센역 옆 세컨드핸드 매장. 의류와 잡화. 수요일 정규 영업 10:00~19:00.",
+        "도보 10–15분｜다리를 건너 Slussen 방향",
+        "walking",
+        "https://artikel2.se/second-hand-slussen/",
+        "art"
+      ],
+      [
+        "17:30 전후",
+        "마담 · Madam",
+        "Madam Tjärhovsgatan 5 Stockholm",
+        "Tjärhovsgatan 5",
+        "쇠데르말름 한식 비스트로. 수요일 정규 영업 17:00~23:00. 12/23 영업과 좌석은 예약 화면에서 확인.",
+        "도보 8–12분｜Tjärhovsgatan 방향",
+        "walking",
+        "https://madamsthlm.se/",
+        "madam"
+      ]
+    ]
+  ],
+  [
+    "24",
+    "목",
+    "스칸센에서 보내는 크리스마스이브",
+    "전통 가옥은 오전에 둘러보세요. 저녁 율보르드는 스웨덴식 크리스마스 뷔페예요. 예약이 됐는지 먼저 확인하세요.",
+    [
+      [
+        "10:00~13:00",
+        "스칸센 전통 가옥",
+        "Skansen Stockholm",
+        "Djurgårdsslätten 49–51",
+        "크리스마스 장식으로 꾸민 전통 가옥을 둘러봐요. 이브에는 오후 2시에 문을 닫아요.",
+        "지하철과 트램 35–50분｜Slussen → T-Centralen → 7번 트램 Skansen 하차",
+        "transit",
+        "https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/",
+        "christmas"
+      ],
+      [
+        "15:00 전후",
+        "쿵스트레드고르덴과 도심 조명",
+        "Kungsträdgården Stockholm",
+        "Jussi Björlings allé",
+        "해가 진 뒤 조명 산책. 너무 추우면 파란 노선 지하철역 벽화 관람.",
+        "트램과 도보 20–30분｜7번 트램 Skansen → Kungsträdgården, 하차 후 도보 3–5분",
+        "transit",
+        "https://stockholmsjul.se/english",
+        "park"
+      ],
+      [
+        "19:30",
+        "그랜드 호텔 베란단 율보르드",
+        "Grand Hôtel Verandan Stockholm",
+        "Södra Blasieholmshamnen 8",
+        "청어, 햄, 미트볼을 맛보는 전통 식사. 공식 회차 12:00·15:30·19:30, 성인 1,595 SEK.",
+        "도보 8–12분｜물가를 따라 약 700m",
+        "walking",
+        "https://grandhotel.se/en/christmas-buffet-veranda",
+        "verandan"
+      ]
+    ]
+  ],
+  [
+    "25",
+    "금",
+    "물가의 전망길과 사진 미술관",
+    "길이 얼었다면 전망길은 건너뛰고 슬루센에서 포토그라피스카로 바로 가세요.",
+    [
+      [
+        "09:30",
+        "이바르 로스 공원",
+        "Ivar Los Park Stockholm",
+        "Bastugatan, Södermalm",
+        "붉은 울타리 너머로 시청사와 구시가지가 한눈에 들어와요.",
+        "도보 12–18분｜Slussen에서 Bastugatan 쪽 오르막",
+        "walking",
+        "https://www.visitstockholm.com/o/ivar-los-park/",
+        "ivar"
+      ],
+      [
+        "공원에서 이어서",
+        "몬텔리우스베겐 전망길",
+        "Monteliusvägen Stockholm",
+        "Monteliusvägen, Södermalm",
+        "시청사와 감라스탄이 보이는 전망길.",
+        "도보 1–3분｜공원 옆 전망길 입구",
+        "walking",
+        "https://www.visitstockholm.com/o/monteliusvagen/",
+        "view"
+      ],
+      [
+        "11:00 이후",
+        "포토그라피스카",
+        "Fotografiska Stockholm",
+        "Stadsgårdshamnen 22",
+        "12/25 전시장 10:00~23:00. 스웨덴 여성 사진가들의 전시 《Women Behind the Camera, 1848–1968》.",
+        "도보 25–35분｜약 2km. Slussen에서 바로 가면 도보 15–20분",
+        "walking",
+        "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+        "photo"
+      ],
+      [
+        "17:00 이후",
+        "벨고바렌 저녁",
+        "Belgobaren Stockholm",
+        "Bryggargatan 12",
+        "중앙역 근처에서 따뜻한 저녁. 25일 운영 공지 17:00~22:00, 예약 권장.",
+        "도보와 지하철 25–35분｜Slussen까지 도보 15–20분 → T-Centralen 하차 후 도보 5–8분",
+        "transit",
+        "https://www.belgobaren.se/en/news/christmas-and-new-year",
+        "belgo"
+      ]
+    ]
+  ],
+  [
+    "26",
+    "토",
+    "알란다 공항으로",
+    "15시 두바이행 EK158을 타는 날이에요. 늦어도 정오까지 5터미널에 도착하도록 잡았어요.",
+    [
+      [
+        "10:30 전후",
+        "숙소 체크아웃",
+        "Slussen Stockholm",
+        "쇠데르말름",
+        "여권과 짐을 확인하고 슬루센역으로 출발해요.",
+        "숙소에서 출발",
+        "walking"
+      ],
+      [
+        "11:10~11:35",
+        "중앙역에서 공항급행",
+        "Stockholm Centralstation",
+        "Centralplan 15",
+        "Arlanda Express 출발 시각 확인.",
+        "지하철과 도보 20–35분｜Slussen → T-Centralen 4–6분, 공항급행 승강장까지 도보 8–12분",
+        "transit",
+        "https://www.arlandaexpress.com/plan-your-journey",
+        "station"
+      ],
+      [
+        "11:30~12:00 목표",
+        "알란다 공항 T5",
+        "Stockholm Arlanda Terminal 5",
+        "Arlanda Airport T5",
+        "두바이행 EK158은 15시 출발. Arlanda South를 지나 다음 역 North에서 내려요.",
+        "공항급행 19분｜Stockholm C → Arlanda North 하차 후 출국장까지 도보 5–10분",
+        "transit",
+        "https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/",
+        "air"
+      ]
+    ]
+  ]
 ];
-const q = name => encodeURIComponent(name + ', Sweden');
+const q = name => encodeURIComponent(name + (/Stockholm|Arlanda/i.test(name)?', Sweden':', Stockholm, Sweden'));
 const pin = name => 'https://www.google.com/maps/search/?api=1&query=' + q(name);
-const directions = (from,to,mode,via=[]) => 'https://www.google.com/maps/dir/?api=1&origin='+q(from)+'&destination='+q(to)+'&travelmode='+mode+(via.length?'&waypoints='+via.map(q).join('%7C'):'');
+const directions=(to,mode,from)=>'https://www.google.com/maps/dir/?api=1&destination='+q(to)+'&travelmode='+mode+(from?'&origin='+q(from):'');
 const link = (href,label,cls='') => `<a class="${cls}" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const visitDetails={
   Hornstullsbastun:{duration:'90분',booking:'예약 후보'},
@@ -212,7 +946,7 @@ const cultureOptions={
 function optionCards(options){
   return options?.map(([name,address,note,query,source])=>`<article class="stop no-photo"><div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`).join('');
 }
-const dayCovers={'20':'market','21':'archive','22':'vasa','23':'outdoor','24':'christmas','25':'view'};
+
 const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
 function indexCard(day,name,address,query,source,image){
   return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p><h3>${name}</h3><p class="muted">${address}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
@@ -220,19 +954,24 @@ function indexCard(day,name,address,query,source,image){
 for(const card of document.querySelectorAll('[data-photo]')){
   card.insertAdjacentHTML('afterbegin',photoFigure(pictures[card.dataset.photo]));
 }
+const walks={
+  '20':[[1,3,4]],
+  '21':[[3,4,5,6,7],[7,8,9],[10,11],[14,15,16]],
+  '22':[[0,1,2,4,5]],
+  '23':[[0,1,2,3,4],[4,5,6,7,8]],
+  '24':[[1,2]],
+  '25':[[0,1,2]]
+};
 const nav=document.querySelector('#days');
 const itinerary=document.querySelector('#itinerary');
 for(const [day,weekday,title,note,stops] of days){
   nav.insertAdjacentHTML('beforeend',`<button type="button" data-day="${day}" aria-pressed="false" aria-controls="day-${day}">${day}<small>${weekday}요일</small></button>`);
-  const mapMode=['20','21','24','25','26'].includes(day)?'transit':'walking';
-  const mapLinks=[];
-  // Limit each map to three intermediate stops for mobile browsers.
-  for(let start=0;start<stops.length-1;start+=4){
-    const group=stops.slice(start,start+5);
-    const label=stops.length<=5?'하루 동선 지도':`동선 지도 ${mapLinks.length+1}`;
-    mapLinks.push(link(directions(group[0][2],group[group.length-1][2],mapMode,group.slice(1,-1).map(stop=>stop[2])),label,'action'));
-  }
-  const whole=`<div class="links">${mapLinks.join('')}</div>`;
+  const routes=(walks[day]||[]).map((ids,i)=>{
+    const points=ids.map(n=>stops[n][2]);
+    const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
+    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 로퍼','바사스탄','빵집과 사우나'],'22':['바사호 → 와인 바'],'23':['시청사 → 쿵스가탄','마켓 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    return link(url,labels[day][i]+' ↗');
+  }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p><p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
   const officeCards=optionCards(officeOptions[day]);
   const cultureCards=optionCards(cultureOptions[day]);
@@ -246,34 +985,80 @@ for(const [day,weekday,title,note,stops] of days){
       document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image));
     }
     const details=visitDetails[query];
-    const facts=[details?.duration,details?.booking].filter(Boolean).map(value=>`<span class="fact">${value}</span>`).join('');
-    const officialLabel=details?.booking?'운영시간 · 예약':'공식 안내';
-    const route=i?link(directions(stops[i-1][2],query,mode),'길찾기'):'';
-    return `<tr><th scope="row">${time}</th><td><h3>${name}</h3><div class="muted">${address}</div><p>${why}</p>${facts}</td><td>${segment}<div class="links">${route}${link(pin(query),'지도')}${source?link(source,officialLabel):''}</div></td></tr>`;
+    const near=/숙소|체크아웃/.test(name);
+    const place=near?(query.includes('Slussen')?'슬루센역':'중앙역'):address;
+    const label=near?address+' · '+place+' 기준':place;
+    const pic=pictures[image];
+    const tag=details?.booking||(image==='tyge'?'식당 후보':time.includes('선택')?'선택':'');
+    const [duration,path]=segment.split('｜');
+    const from=image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops[11][2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
+    const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),near?'인근 역까지':'구간 경로'):'';
+    const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
+    return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
+    <td><div class="place">${thumb}<div><h3>${name}</h3>${link(pin(query),label+' ↗','address')}</div></div>
+    <p>${why}</p>${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
+    <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}</div></td>
+    <td class="move"><strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}</td></tr>`;
   }).join('');
-  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">12월 ${day}일 · ${weekday}요일</span>${title}</h2><p class="muted">${note}</p></div>${whole}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>이동과 안내</th></tr></thead><tbody>${cards}</tbody></table></section>`);
+  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p></div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
 }
 const buttons=[...nav.querySelectorAll('button')];
 const one=document.querySelector('#one'),all=document.querySelector('#all');
-let active='20',showAll=false;
+const dialog=document.querySelector('dialog');
+itinerary.onclick=e=>{
+ const button=e.target.closest('.thumb');
+ if(!button)return;
+ const [src,url,caption]=pictures[button.dataset.image];
+ dialog.querySelector('img').src=src;
+ dialog.querySelector('img').alt=caption;
+ const credit=dialog.querySelector('a');
+ credit.href=url;
+ credit.textContent=caption+' ↗';
+ dialog.showModal();
+};
+dialog.onclick=e=>{if(e.target===dialog||e.target.closest('button'))dialog.close()};
+for(const img of document.querySelectorAll('.stop img,.thumb img,.hero img')){
+ const hide=()=>{img.closest('figure,button').hidden=true};
+ img.addEventListener('error',hide);
+ if(img.complete&&!img.naturalWidth)hide();
+}
+const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date());
+const current=days.find(([d])=>today==='2026-12-'+d)?.[0];
+let active=current||'20',showAll=false;
+const bar=document.querySelector('.bar');
+function mark(day){
+ active=day;
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.day===day)));
+}
 function show(day,scroll=true){
-  active=day;
-  one.setAttribute('aria-pressed',String(!showAll));
-  all.setAttribute('aria-pressed',String(showAll));
-  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.day===day)));
-  for(const section of itinerary.children) section.hidden=!showAll && section.id!=='day-'+day;
-  if(scroll) document.getElementById('day-'+day).scrollIntoView();
+ mark(day);
+ one.setAttribute('aria-pressed',String(!showAll));
+ all.setAttribute('aria-pressed',String(showAll));
+ for(const section of itinerary.children)section.hidden=!showAll&&section.id!=='day-'+day;
+ if(scroll)document.getElementById('day-'+day).scrollIntoView();
 }
-for(const b of buttons)b.onclick=()=>show(b.dataset.day);
-one.onclick=()=>{showAll=false;show(active)};
-all.onclick=()=>{showAll=true;show('20')};
+function go(day,full){
+ showAll=full;
+ history.replaceState(null,'','#'+(full?'all-':'day-')+day);
+ show(day);
+}
+for(const b of buttons)b.onclick=()=>go(b.dataset.day,showAll);
+one.onclick=()=>go(active,false);
+all.onclick=()=>go(active,true);
+function restore(){
+ const match=location.hash.match(/^#(day|all)-(2[0-6])$/);
+ showAll=match?.[1]==='all';
+ show(match?.[2]||active,!!match);
+}
+function resize(){document.documentElement.style.setProperty('--bar',bar.offsetHeight+12+'px')}
+new ResizeObserver(resize).observe(bar);
+resize();
+restore();
+window.addEventListener('hashchange',restore);
+window.addEventListener('scroll',()=>{
+ if(!showAll)return;
+ const day=[...itinerary.children].reverse().find(el=>el.getBoundingClientRect().top<=bar.offsetHeight+30);
+ if(day&&day.id!=='day-'+active)mark(day.id.slice(-2));
+},{passive:true});
 document.querySelector('#print').onclick=()=>window.print();
-for(const img of document.querySelectorAll('.stop img,.day-banner img')){
-  img.addEventListener('error',()=>{
-    const figure=img.closest('figure');
-    figure.hidden=true;
-    figure.closest('.stop')?.classList.add('no-photo');
-  });
-}
-show(active,false);
 </script></body></html>
