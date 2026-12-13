@@ -31,23 +31,40 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 .walks{padding:0;border:0}.walks summary{font-size:13px;color:#155652;padding:6px 10px;border:1px solid #bdd1ce;border-radius:8px}.walks[open]{width:100%}
 @media(max-width:700px){.move:has(div) a{position:absolute;right:12px;top:7px;padding:3px 0}.move:has(div){position:relative}.move:has(div) strong{padding-right:76px}.move:has(div) div{margin-top:5px}.dayhead{gap:10px}.walks summary{padding:5px 10px}.move:not(:has(div)) a{float:none;margin-left:10px}}
 @media print{.walks{display:none}}
+@media screen{
+.tabs{display:grid;grid-template-columns:.75fr 1fr 1.15fr 1fr;position:sticky;top:0;z-index:6;background:#faf9f5;border-bottom:1px solid #ccd7d4}
+.tabs button{scroll-margin:0;font-size:clamp(12px,3.55vw,16px);padding:13px 0 11px;color:#506669;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:#104f48;font-weight:700;border-color:#155652}
+.bar{top:var(--tabs);padding-top:4px}
+#plan{padding-bottom:40px}
+#print{display:block;margin:auto;color:#155652;padding:10px 16px;border:1px solid #bdd1ce;border-radius:8px;font-size:14px}
+[role=tabpanel]:not(#plan){margin:24px 0 60px}
+@media(max-width:700px){.switch{padding:2px 0 6px}.tabs button{padding:11px 0 9px}}
+}
+@media print{.tabs,#print{display:none!important}}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
     <section>
       <p class="eyebrow">스웨덴 　/　 2026. 12. 19 — 27</p>
       <h1 lang="sv">Stockholm</h1>
-      <p class="hero-flights"><span>12/19 토 23:40 인천 출발</span><span class="hero-arrow" aria-hidden="true">→</span><span>12/27 일 16:55 인천 도착</span></p>
+      <p class="hero-flights">스톡홀름에서 보내는 6박 7일</p>
 
     </section>
     <figure><a class="photo-link hero-photo-link" href="#trip-plan"><img alt="스톡홀름 시청사와 겨울 물가 · 일정 보기" src="https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg" fetchpriority="high"></a><figcaption><a href="https://start.stockholm/">사진 · 스톡홀름시</a></figcaption></figure>
   </div>
 </header>
 <dialog aria-label="장소 사진"><button aria-label="닫기">×</button><img referrerpolicy="no-referrer" alt=""><a target="_blank" rel="noopener"></a></dialog><main class="wrap">
-<nav class="tools"><a href="#travel-overview">항공과 지도</a><a href="#stay-guide">숙소와 장보기</a><a href="#archive">아카이브</a><button id="print">인쇄 · PDF</button></nav>
+<nav class="tabs" role="tablist" aria-label="여행 가이드">
+<button role="tab" id="t-plan" aria-controls="plan" aria-selected="true">일정</button>
+<button role="tab" id="t-flight" aria-controls="travel-overview" aria-selected="false">항공·지도</button>
+<button role="tab" id="t-stay" aria-controls="stay-guide" aria-selected="false">숙소·장보기</button>
+<button role="tab" id="t-archive" aria-controls="archive" aria-selected="false">아카이브</button>
+</nav>
+<div id="plan" role="tabpanel" aria-labelledby="t-plan">
 <div class="bar" id="trip-plan"><div class="switch"><h2>12월 일정</h2><div><button id="one">일자별 보기</button><button id="all">전체 보기</button></div></div>
-<nav id="days" class="nav" aria-label="여행 날짜"></nav></div><div id="itinerary"></div>
-<section id="travel-overview" class="travel-overview" aria-labelledby="travel-heading"><h2 id="travel-heading">항공과 지도</h2>
+<nav id="days" class="nav" aria-label="여행 날짜"></nav></div><div id="itinerary"></div><button id="print">전체 일정 인쇄 · PDF 저장</button></div>
+<section id="travel-overview" role="tabpanel" hidden class="travel-overview" aria-labelledby="travel-heading"><h2 id="travel-heading">항공과 지도</h2>
 <section class="flight" aria-label="항공 일정">
 <div><small>12/19 · 여행 출발 · 현지 시간</small><strong>12/19 23:40 인천 T1 출발</strong>EK323 → 두바이 05:05 도착 · 08:20 EK157 출발</div>
 <div><small>스톡홀름 일정 시작</small><strong>12/20 12:40 알란다 T5 도착</strong>입국·수하물 → 도심 숙소 체크인 → 감라스탄</div>
@@ -57,7 +74,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <aside><h2>Google 지도에서 열기</h2><p>일정표의 주소를 누르면 장소가 열려요. ‘길찾기’는 현재 위치에서, ‘구간 경로’는 앞 장소에서 출발해요.</p><p>숙소는 인근 역을 기준으로 표시했어요. 이동 시간은 도보와 대기를 고려한 예상치예요. 공항급행 19분은 열차 탑승 시간이에요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Stockholm%2C+Sweden" target="_blank" rel="noopener">스톡홀름 지도 ↗</a><a href="https://sl.se/" target="_blank" rel="noopener">SL 운행 정보 ↗</a></div></aside>
 <aside><h2>동네 위치</h2><dl><dt>북쪽 · 노르말름과 외스테르말름</dt><dd>중앙역, 아르켓, 아웃도어 거리, 로퍼</dd><dt>가운데 · 감라스탄</dt><dd>구시가지와 크리스마스 마켓</dd><dt>남쪽 · 쇠데르말름</dt><dd>빈티지 거리, 수상 사우나, 사진 미술관</dd><dt>동쪽 · 유르고르덴</dt><dd>바사 박물관과 스칸센</dd></dl><a href="https://www.openstreetmap.org/#map=14/59.3228/18.0750">실제 지도 크게 열기</a></aside></section>
 </section>
-<section class="day" id="stay-guide"><header class="dayhead"><div><h2>숙소와 장보기</h2><p class="muted">12/20 체크인 · 12/26 체크아웃 · 두 명 · 6박</p></div></header>
+<section class="day" id="stay-guide" role="tabpanel" hidden><header class="dayhead"><div><h2>숙소와 장보기</h2><p class="muted">12/20 체크인 · 12/26 체크아웃 · 두 명 · 6박</p></div></header>
 <article class="stop no-photo"><div class="body">
 <p class="time">12/20~26 · 6박</p><h3>숙소 이동</h3>
 <p>첫날은 도심에서 1박. 21일부터 쇠데르말름에서 5박.</p>
@@ -68,7 +85,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <h3>ICA Supermarket Medis · 이카 메디스</h3><p>Folkungagatan 56. 쇠데르말름에서 쇼핑하거나 이쪽에 묵을 때 편해요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=ICA+Supermarket+Medis+Stockholm">지도</a><a href="https://www.ica.se/butiker/supermarket/stockholm/">ICA 매장 목록</a></div>
 <p class="muted">12/23에 최소 하루치 정도 장을 봐두고, 24–26일 지점별 영업시간은 공식 매장 페이지에서 확인하세요.</p>
 </div></article></section>
-<section id="archive"><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details><summary>쇼핑</summary>
+<section id="archive" role="tabpanel" hidden><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details><summary>쇼핑</summary>
 <article class="stop" data-photo="legacy"><div class="body">
 <h3>12/21 도심 · 아워레가시와 토템</h3>
 <p>아워레가시 본점(Jakobsbergsgatan 11)은 미르크비스트와 같은 거리. 토템 플래그십(Biblioteksgatan 5)은 아르켓과 필리파 K 사이예요. 바사스탄 아워레가시 WORK SHOP은 정규 월요일 휴무예요.</p>
@@ -88,8 +105,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <div class="place-index" id="fika-index"></div>
 </details><details><summary>저녁 식당</summary>
 <div class="place-index" id="dining-index"></div>
-</details><div id="options"></div></section><footer><p>시간은 각 도시의 현지 시각이에요. 연휴 영업시간과 예약 여부는 출발 전에 확인하세요.</p><p><a href="#trip-plan">일정으로 돌아가기 ↑</a></p></footer>
-</main>
+</details><div id="options"></div></section></main>
 <script>
 const pictures = {
   "fika": [
@@ -1045,19 +1061,65 @@ function go(day,full){
 for(const b of buttons)b.onclick=()=>go(b.dataset.day,showAll);
 one.onclick=()=>go(active,false);
 all.onclick=()=>go(active,true);
-function restore(){
- const match=location.hash.match(/^#(day|all)-(2[0-6])$/);
- showAll=match?.[1]==='all';
- show(match?.[2]||active,!!match);
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
+const tabBar=document.querySelector('.tabs');
+let selected=0;
+const positions=new Map();
+function resize(){
+ const height=tabBar.offsetHeight;
+ document.documentElement.style.setProperty('--tabs',height+'px');
+ document.documentElement.style.setProperty('--bar',height+bar.offsetHeight+12+'px');
 }
-function resize(){document.documentElement.style.setProperty('--bar',bar.offsetHeight+12+'px')}
-new ResizeObserver(resize).observe(bar);
-resize();
-restore();
-window.addEventListener('hashchange',restore);
+function selectTab(index,initial=false){
+ if(!initial)positions.set(selected,scrollY);
+ selected=index;
+ tabs.forEach((tab,i)=>{
+   tab.setAttribute('aria-selected',String(i===index));
+   tab.tabIndex=i===index?0:-1;
+   panels[i].hidden=i!==index;
+   panels[i].setAttribute('aria-labelledby',tab.id);
+ });
+ resize();
+ const top=document.querySelector('.wrap').getBoundingClientRect().top+scrollY;
+ if(!initial||index)window.scrollTo(0,positions.get(index)??top);
+}
+function activate(index){
+ if(index===selected)return;
+ const hash=index?panels[index].id:(showAll?'all-':'day-')+active;
+ history.pushState(null,'','#'+hash);
+ selectTab(index);
+}
+tabs.forEach((tab,i)=>{
+ tab.onclick=()=>activate(i);
+ tab.onkeydown=e=>{
+   const target={ArrowLeft:(i+3)%4,ArrowRight:(i+1)%4,Home:0,End:3}[e.key];
+   if(target===undefined)return;
+   e.preventDefault();
+   tabs[target].focus({preventScroll:true});
+   activate(target);
+ };
+});
+function restore(initial=false){
+ const match=location.hash.match(/^#(day|all)-(2[0-6])$/);
+ const index=Math.max(0,panels.findIndex(panel=>'#'+panel.id===location.hash));
+ const resume=!initial&&index===0&&positions.has(0)&&(!match||(match[2]===active&&showAll===(match[1]==='all')));
+ selectTab(index,initial);
+ if(match&&!resume){
+   showAll=match[1]==='all';
+   show(match[2]);
+ }else show(active,false);
+ if(location.hash==='#trip-plan')window.scrollTo(0,document.querySelector('.hero').offsetHeight);
+}
+history.scrollRestoration='manual';
+const observer=new ResizeObserver(resize);
+observer.observe(bar);
+observer.observe(tabBar);
+restore(true);
+window.addEventListener('popstate',()=>restore());
 window.addEventListener('scroll',()=>{
- if(!showAll)return;
- const day=[...itinerary.children].reverse().find(el=>el.getBoundingClientRect().top<=bar.offsetHeight+30);
+ if(selected!==0||!showAll)return;
+ const day=[...itinerary.children].reverse().find(el=>el.getBoundingClientRect().top<=tabBar.offsetHeight+bar.offsetHeight+30);
  if(day&&day.id!=='day-'+active)mark(day.id.slice(-2));
 },{passive:true});
 document.querySelector('#print').onclick=()=>window.print();
