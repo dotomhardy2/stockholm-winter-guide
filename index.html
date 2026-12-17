@@ -793,14 +793,14 @@ const days = [
     "22",
     "화",
     "사우나 · 바사 박물관 · 디자인",
-    "오전 혼스툴 사우나를 기준으로 점심과 바사 박물관을 잡았어요. 사우나는 컨시어지 예약 대기 중이에요.",
+    "오전 혼스툴 사우나를 기준으로 점심과 바사 박물관을 잡았어요.",
     [
       [
-        "09:50–11:20 · 예약 대기",
+        "09:50–11:20",
         "혼스툴 수상 사우나",
         "Hornstullsbastun",
         "Bergsunds strand 26",
-        "혼성 90분 회차. 쉐라톤 컨시어지에서 2인 예약이 가능하다고 안내했어요. 수영복과 수건 두 장을 챙기세요.",
+        "혼성 90분 회차 · 2인. 수영복과 수건 두 장을 챙기세요.",
         "지하철과 도보 25–35분｜Slussen → Hornstull 빨간선, 하차 후 수상 사우나까지 도보 · SL 7일권 사용",
         "transit",
         "https://parker.stockholm/bastu",
@@ -896,7 +896,7 @@ const days = [
         "시청사 영어 투어",
         "Stockholm City Hall",
         "Hantverkargatan 1",
-        "노벨상 만찬이 열리는 블루홀과 골든홀. 쉐라톤 컨시어지에서 영어 투어 2인 예약이 가능하다고 안내했어요. 예약 대기 중이에요.",
+        "노벨상 만찬이 열리는 블루홀과 골든홀. 영어 투어 · 2인.",
         "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 12–15분 · SL 7일권 사용",
         "transit",
         "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
@@ -1174,8 +1174,8 @@ const pin = name => 'https://www.google.com/maps/search/?api=1&query=' + q(name)
 const directions=(to,mode,from)=>'https://www.google.com/maps/dir/?api=1&destination='+q(to)+'&travelmode='+mode+(from?'&origin='+q(from):'');
 const link = (href,label,cls='') => `<a class="${cls}" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const visitDetails={
-  Hornstullsbastun:{duration:'90분',booking:'예약 대기'},
-  'Stockholm City Hall':{booking:'예약 대기'},
+  Hornstullsbastun:{duration:'90분',booking:'예약 완료'},
+  'Stockholm City Hall':{booking:'예약 완료'},
   'Grand Hôtel Verandan Stockholm':{booking:'예약 후보'},
   'Belgobaren Stockholm':{booking:'예약 권장'},
   'Restaurang Tradition Österlånggatan 1':{booking:'예약 후보'},
