@@ -81,6 +81,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <article class="stop no-photo"><div class="body">
 <h3>시내 교통 · SL 7일권</h3>
 <p>성인 1인 470 SEK. 시작한 날부터 7일간 유효해요. 12/20에 시작하면 12/26까지 쓸 수 있어요.</p>
+<p>시내 지하철·SL 버스·7번 트램·82번 페리에 사용할 수 있어요. 공항급행은 별도 승차권이 필요해요. SL 통근열차로 Arlanda C를 이용하면 공항역 통과료 157 SEK가 추가돼요. Märsta에서 SL 버스로 갈아타면 7일권으로 공항까지 갈 수 있어요.</p>
 <p>현지에서 SL 앱으로 구매해 첫 탑승 전에 활성화하거나, T-Centralen 같은 지하철역 유인 창구 또는 Pressbyrån에서 초록색 SL 카드에 충전하세요. 새 실물 카드는 50 SEK예요.</p>
 <div class="links"><a href="https://sl.se/biljetter/sortiment-och-regler/periodbiljetter/7-dagarsbiljett" target="_blank" rel="noopener">SL 7일권 공식 안내 ↗</a></div>
 </div></article>
@@ -503,10 +504,10 @@ const days = [
         "스톡홀름 중앙역",
         "Stockholm Centralstation",
         "Centralplan 15",
-        "중앙역에 내리면 짐을 챙겨 Centralplan 쪽으로 나가세요.",
-        "공항급행 19분｜승강장까지 도보 5–10분 · Arlanda North → Stockholm C",
+        "중앙역에 도착하면 호텔에 가기 전에 T-Centralen 지하철역 유인 창구에 들러요. 각자 초록색 SL 카드에 7일권을 충전하고, Centralplan 출구로 나가 쉐라톤까지 걸어요. 21일 첫 지하철 탑승 때 개찰구에 카드를 찍으면 시작돼요.",
+        "공항급행 19분｜승강장까지 도보 5–10분 · Arlanda North → Stockholm C · Arlanda Express 별도 승차권",
         "transit",
-        null,
+        "https://sl.se/biljetter/sortiment-och-regler/periodbiljetter/7-dagarsbiljett",
         "station"
       ],
       [
@@ -572,7 +573,7 @@ const days = [
         "Slussen Stockholm",
         "쇠데르말름",
         "09:00 이후 체크인. Slussen역에서 Götgatan 쪽으로 나와 Mosebacke torg 방향으로 걸어요. 상세 주소는 인쇄본이나 Airbnb 내 여행에서 확인하세요.",
-        "지하철과 도보 20–35분｜T-Centralen → Slussen 4–6분, 나머지는 도보와 대기",
+        "지하철과 도보 20–35분｜T-Centralen → Slussen 4–6분, 나머지는 도보와 대기 · SL 7일권 사용",
         "transit"
       ],
       [
@@ -581,7 +582,7 @@ const days = [
         "Vete-Katten Kungsgatan",
         "Kungsgatan 55",
         "짐을 일찍 맡겼다면 커피와 카다멈 번으로 아침을 시작해요. 시간이 빠듯하면 바로 아르켓으로 가세요.",
-        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 8–12분",
+        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 8–12분 · SL 7일권 사용",
         "transit",
         "https://vetekatten.se/en/",
         "fika"
@@ -713,7 +714,7 @@ const days = [
         "Acne Archive Torsgatan 53",
         "Torsgatan 53",
         "지난 시즌 아크네 스튜디오 옷과 신발. 공식 월요일 정규 영업 11:00~18:30.",
-        "지하철과 도보 20–30분｜Hötorget → S:t Eriksplan 녹색선, 하차 후 도보 5–10분",
+        "지하철과 도보 20–30분｜Hötorget → S:t Eriksplan 녹색선, 하차 후 도보 5–10분 · SL 7일권 사용",
         "transit",
         "https://www.acnestudios.com/se/en/stores/torsgatan",
         "archive"
@@ -735,7 +736,7 @@ const days = [
         "Broadway & Sons Hornsgatan 64b",
         "Hornsgatan 64b",
         "밀리터리 재킷, 데님, 워크웨어. 월요일 정규 영업 11:00~18:00.",
-        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장",
+        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장 · SL 7일권 사용",
         "transit",
         "https://www.broadwayandsons.com/pages/stores",
         "broadway"
@@ -746,7 +747,7 @@ const days = [
         "Judits Second Hand Hornsgatan 75",
         "Hornsgatan 75",
         "디자이너 세컨드핸드와 액세서리.",
-        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen에서 빨간선 환승 → Mariatorget 하차. 두 매장 사이는 도보 2–4분",
+        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen에서 빨간선 환승 → Mariatorget 하차. 두 매장 사이는 도보 2–4분 · SL 7일권 사용",
         "transit",
         "https://www.judits.se/kontakta-oss",
         "vintage"
@@ -790,7 +791,7 @@ const days = [
         "Pelikan Blekingegatan 40 Stockholm",
         "Blekingegatan 40",
         "사우나 뒤에 든든하게 먹기 좋은 곳이에요.",
-        "지하철과 도보 25–35분｜Hornstull → Slussen에서 녹색선 환승 → Skanstull 하차 후 도보 7–10분",
+        "지하철과 도보 25–35분｜Hornstull → Slussen에서 녹색선 환승 → Skanstull 하차 후 도보 7–10분 · SL 7일권 사용",
         "transit",
         "https://pelikan.se/en/",
         "pelikan"
@@ -809,7 +810,7 @@ const days = [
         "Vasa Museum Stockholm",
         "Galärvarvsvägen 14",
         "낮은 층에서 바사호의 크기를 먼저 보고, 위층에서 선미의 조각을 가까이 살펴보세요.",
-        "지하철과 트램 30–45분｜Slussen → T-Centralen → 7번 트램 Nordiska museet/Vasamuseet 하차 후 도보 5분",
+        "지하철과 트램 30–45분｜Slussen → T-Centralen → 7번 트램 Nordiska museet/Vasamuseet 하차 후 도보 5분 · SL 7일권 사용",
         "transit",
         "https://www.vasamuseet.se/en/visit/getting-here",
         "vasa"
@@ -894,7 +895,7 @@ const days = [
         "Stockholm City Hall",
         "Hantverkargatan 1",
         "노벨상 만찬이 열리는 블루홀과 골든홀. 투어 표는 일주일 전 공개.",
-        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 12–15분",
+        "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 12–15분 · SL 7일권 사용",
         "transit",
         "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
         "hall"
@@ -1034,7 +1035,7 @@ const days = [
         "Skansen Stockholm",
         "Djurgårdsslätten 49–51",
         "크리스마스 장식으로 꾸민 전통 가옥을 둘러봐요. 이브에는 오후 2시에 문을 닫아요.",
-        "지하철과 트램 35–50분｜Slussen → T-Centralen → 7번 트램 Skansen 하차",
+        "지하철과 트램 35–50분｜Slussen → T-Centralen → 7번 트램 Skansen 하차 · SL 7일권 사용",
         "transit",
         "https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/",
         "christmas"
@@ -1045,7 +1046,7 @@ const days = [
         "Kungsträdgården Stockholm",
         "Jussi Björlings allé",
         "해가 진 뒤 조명 산책. 너무 추우면 파란 노선 지하철역 벽화 관람.",
-        "트램과 도보 20–30분｜7번 트램 Skansen → Kungsträdgården, 하차 후 도보 3–5분",
+        "트램과 도보 20–30분｜7번 트램 Skansen → Kungsträdgården, 하차 후 도보 3–5분 · SL 7일권 사용",
         "transit",
         "https://stockholmsjul.se/english",
         "park"
@@ -1119,7 +1120,7 @@ const days = [
         "Belgobaren Stockholm",
         "Bryggargatan 12",
         "중앙역 근처에서 따뜻한 저녁. 25일 운영 공지 17:00~22:00, 예약 권장.",
-        "도보와 지하철 25–35분｜Slussen까지 도보 15–20분 → T-Centralen 하차 후 도보 5–8분",
+        "도보와 지하철 25–35분｜Slussen까지 도보 15–20분 → T-Centralen 하차 후 도보 5–8분 · SL 7일권 사용",
         "transit",
         "https://www.belgobaren.se/en/news/christmas-and-new-year",
         "belgo"
@@ -1147,7 +1148,7 @@ const days = [
         "Stockholm Centralstation",
         "Centralplan 15",
         "Arlanda Express 출발 시각 확인.",
-        "지하철과 도보 20–35분｜Slussen → T-Centralen 4–6분, 공항급행 승강장까지 도보 8–12분",
+        "지하철과 도보 20–35분｜Slussen → T-Centralen 4–6분, 공항급행 승강장까지 도보 8–12분 · SL 7일권 사용",
         "transit",
         "https://www.arlandaexpress.com/plan-your-journey",
         "station"
@@ -1158,7 +1159,7 @@ const days = [
         "Stockholm Arlanda Terminal 5",
         "Arlanda Airport T5",
         "두바이행 EK158은 15시 출발. Arlanda South를 지나 다음 역 North에서 내려요.",
-        "공항급행 19분｜Stockholm C → Arlanda North 하차 후 출국장까지 도보 5–10분",
+        "공항급행 19분｜Stockholm C → Arlanda North 하차 후 출국장까지 도보 5–10분 · Arlanda Express 별도 승차권",
         "transit",
         "https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/",
         "air"
