@@ -51,6 +51,13 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 .phrase{background:white;padding:15px;border-radius:12px;border:1px solid #dae4df}.phrase h4{margin:0;font-size:15px}.phrase [lang=sv]{margin:9px 0 0;font-size:19px;color:#12504a;font-weight:600;word-break:normal}.phrase [lang=en]{border-top:1px solid #e2e9e7;margin-top:10px;padding-top:8px;font-size:16px;word-break:normal}.factbook h3{margin:18px 0 6px}.factbook a{font-size:13px}
 .transport-label{display:block;color:#174b4e;font-weight:700;margin-bottom:3px}.move:has(.transport-label) a{position:static}
 .badge.local-recommendation{background:#dcece6;color:#235e50;margin-top:5px}
+.place-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 7px}
+.place-heading>h3,.place-heading>h4{margin:0;min-width:0}
+.place-category{display:inline-block;white-space:nowrap;background:#e9eeef;color:#36505a;font-size:11px;font-weight:700;line-height:1.45;padding:2px 6px;border-radius:4px}
+.place-category[data-category="식사"]{background:#f6e7da;color:#733616}
+.place-category[data-category="카페"]{background:#eee4f5;color:#613f72}
+.place-category[data-category="공원"],.place-category[data-category="산책"]{background:#e4edd9;color:#38542f}
+.place-category[data-category="쇼핑"]{background:#dfeaf7;color:#254a75}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -95,21 +102,21 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <section class="day" id="stay-guide" role="tabpanel" hidden><header class="dayhead"><div><h2>숙소와 장보기</h2><p class="muted">12/20 체크인 · 12/26 체크아웃 · 두 명 · 6박</p></div></header>
 <article class="stop no-photo"><div class="body">
 <p class="time">12/20 · 알란다 공항 → 쉐라톤</p>
-<h3>Sheraton Stockholm Hotel</h3>
+<div class="place-heading"><h3>Sheraton Stockholm Hotel</h3><span class="place-category" data-category="숙소">숙소</span></div>
 <p class="muted">Tegelbacken 6, 101 23 Stockholm · 체크인 16:00</p>
 <p>T5 도착층에서 Arlanda Express 표지를 따라 Arlanda North로 내려가요. 공항급행으로 Stockholm Central까지 약 18분. 중앙역 Centralplan 쪽 출구에서 호텔까지 큰길로 걸어요.</p>
 <div class="links"><a href="https://www.arlandaexpress.com/plan-your-journey/terminal-5" target="_blank" rel="noopener">T5 공항급행 승강장</a> <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Stockholm%20Centralstation%2C%20Centralplan%2015&amp;destination=Sheraton%20Stockholm%20Hotel%2C%20Tegelbacken%206%2C%20Stockholm&amp;travelmode=walking" target="_blank" rel="noopener">중앙역 → 쉐라톤 도보</a></div>
 </div></article>
 <article class="stop no-photo"><div class="body">
 <p class="time">12/21 · 쉐라톤 → 쇠데르말름</p>
-<h3>Slussen역 → Mosebacke torg</h3>
+<div class="place-heading"><h3>Slussen역 → Mosebacke torg</h3><span class="place-category" data-category="숙소">숙소</span></div>
 <p class="muted">Mosebacke torg, Södermalm · 에어비앤비 체크인 09:00 이후</p>
 <p>쉐라톤에서 T-Centralen까지 걸어가요. 빨간선이나 초록선 남쪽행을 타고 Gamla stan 다음 Slussen에서 내려요. Götgatan 쪽으로 나와 모세바케 광장까지 걸어요. 짐을 들고 이동하는 시간은 약 20–35분으로 잡아요.</p>
 <p>광장부터는 인쇄본의 숙소 주소나 Airbnb 여행 상세의 지도 핀을 확인하세요.</p>
 <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Sheraton%20Stockholm%20Hotel%2C%20Tegelbacken%206%2C%20Stockholm&amp;destination=Slussen%20Tunnelbana%20Station%2C%20Stockholm&amp;travelmode=transit" target="_blank" rel="noopener">쉐라톤 → Slussen 대중교통</a> <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Slussen%20Tunnelbana%20Station%2C%20Stockholm&amp;destination=Mosebacke%20torg%2C%20Stockholm&amp;travelmode=walking" target="_blank" rel="noopener">Slussen → 모세바케 광장 도보</a> <a href="https://www.airbnb.co.kr/trips" target="_blank" rel="noopener">Airbnb 내 여행</a></div>
 </div></article>
-<h2>쇠데르말름 숙소 근처 마트</h2><p class="muted">숙소에서 걷는 예상 시간이에요. 길찾기는 현재 위치에서 출발해요.</p><article class="stop"><div class="body"><p class="time">도보 약 3–6분</p><h3>Matöppet Mosebacke</h3><p class="muted">Östgötagatan 6</p><p>빵과 과일, 채소를 조금씩 사기 좋아요. 평일 07–22시, 주말 09–22시. 크리스마스 특별 영업 미확인.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://wwwprod.matoppet.se/butik/mosebacke/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 8–12분</p><h3>ICA Supermarket Medis</h3><p class="muted">Folkungagatan 56</p><p>23일 마담에서 저녁을 먹고 아침거리와 우유, 요거트를 한 번에 사기 좋아요. 매일 06:30–23:45. 24일도 같은 시간으로 공지됐어요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.ica.se/butiker/oppettider/stockholm/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 12–17분</p><h3>Coop Medborgarplatsen</h3><p class="muted">Fatburstrappan 18</p><p>24일 08–15시, 25·26일 08–18시. 평일은 보통 07–22시예요. 연휴에 장을 더 봐야 할 때 들러요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.coop.se/butiker-erbjudanden/coop/coop-medborgarplatsen/om-butiken/" target="_blank" rel="noopener">매장 안내</a></div></div></article><details><summary>도심에서 장볼 때</summary><h3>Hemköp Stockholm City · 헴셰프</h3><p>올렌스 시티 백화점 지하. 중앙역 쪽 숙소에 묵으면 23일에 빵, 요거트, 치즈, 간단한 식사를 한 번에 사 두기 좋은 곳이에요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hemkop+Stockholm+City">지도</a><a href="https://www.hemkop.se/butik/4297">매장 안내</a></div>
-<h3>Lidl Sveavägen · 리들 스베아베겐</h3><p>Sveavägen 59. 회토리에트 쪽이면 생수, 과일, 빵, 유제품 같은 기본 장보기에 좋아요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Lidl+Sveavagen+59+Stockholm">지도</a><a href="https://www.lidl.se/s/sv-SE/butiker/stockholm/sveavaegen-59/">매장 안내</a></div>
+<h2>쇠데르말름 숙소 근처 마트</h2><p class="muted">숙소에서 걷는 예상 시간이에요. 길찾기는 현재 위치에서 출발해요.</p><article class="stop"><div class="body"><p class="time">도보 약 3–6분</p><div class="place-heading"><h3>Matöppet Mosebacke</h3><span class="place-category" data-category="장보기">장보기</span></div><p class="muted">Östgötagatan 6</p><p>빵과 과일, 채소를 조금씩 사기 좋아요. 평일 07–22시, 주말 09–22시. 크리스마스 특별 영업 미확인.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Mat%C3%B6ppet%20Mosebacke%20%C3%96stg%C3%B6tagatan%206%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://wwwprod.matoppet.se/butik/mosebacke/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 8–12분</p><div class="place-heading"><h3>ICA Supermarket Medis</h3><span class="place-category" data-category="장보기">장보기</span></div><p class="muted">Folkungagatan 56</p><p>23일 마담에서 저녁을 먹고 아침거리와 우유, 요거트를 한 번에 사기 좋아요. 매일 06:30–23:45. 24일도 같은 시간으로 공지됐어요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=ICA%20Supermarket%20Medis%20Folkungagatan%2056%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.ica.se/butiker/oppettider/stockholm/" target="_blank" rel="noopener">매장 안내</a></div></div></article><article class="stop"><div class="body"><p class="time">도보 약 12–17분</p><div class="place-heading"><h3>Coop Medborgarplatsen</h3><span class="place-category" data-category="장보기">장보기</span></div><p class="muted">Fatburstrappan 18</p><p>24일 08–15시, 25·26일 08–18시. 평일은 보통 07–22시예요. 연휴에 장을 더 봐야 할 때 들러요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm" target="_blank" rel="noopener">Google 지도</a><a href="https://www.google.com/maps/dir/?api=1&destination=Coop%20Medborgarplatsen%20Fatburstrappan%2018%20Stockholm&travelmode=walking" target="_blank" rel="noopener">길찾기</a><a href="https://www.coop.se/butiker-erbjudanden/coop/coop-medborgarplatsen/om-butiken/" target="_blank" rel="noopener">매장 안내</a></div></div></article><details><summary>도심에서 장볼 때</summary><div class="place-heading"><h3>Hemköp Stockholm City · 헴셰프</h3><span class="place-category" data-category="장보기">장보기</span></div><p>올렌스 시티 백화점 지하. 중앙역 쪽 숙소에 묵으면 23일에 빵, 요거트, 치즈, 간단한 식사를 한 번에 사 두기 좋은 곳이에요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hemkop+Stockholm+City">지도</a><a href="https://www.hemkop.se/butik/4297">매장 안내</a></div>
+<div class="place-heading"><h3>Lidl Sveavägen · 리들 스베아베겐</h3><span class="place-category" data-category="장보기">장보기</span></div><p>Sveavägen 59. 회토리에트 쪽이면 생수, 과일, 빵, 유제품 같은 기본 장보기에 좋아요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Lidl+Sveavagen+59+Stockholm">지도</a><a href="https://www.lidl.se/s/sv-SE/butiker/stockholm/sveavaegen-59/">매장 안내</a></div>
 </details></section>
 <section id="archive" role="tabpanel" hidden><h2>아카이브</h2><p class="muted">다른 곳에 들르고 싶을 때 펼쳐 보세요.</p><details class="factbook"><summary>스웨덴을 걷기 전에 · 역사와 생활</summary>
 <h3>왕궁이 있는 의회민주주의 국가</h3>
@@ -126,17 +133,17 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <a href="https://www.timeanddate.com/sun/sweden/stockholm?month=12&year=2026">일출과 일몰 ↗</a> · <a href="https://visitsweden.com/what-to-do/culture-history-and-art/swedish-traditions/christmas/swedish-christmas-best-holiday-season/">크리스마스 ↗</a> · <a href="https://visitsweden.com/about-sweden/currency-prices/">결제 안내 ↗</a>
 </details><details><summary>쇼핑</summary>
 <article class="stop" data-photo="legacy"><div class="body">
-<h3>12/21 도심 · 아워레가시와 토템</h3>
+<div class="place-heading"><h3>12/21 도심 · 아워레가시와 토템</h3><span class="place-category" data-category="쇼핑">쇼핑</span></div>
 <p>아워레가시 본점(Jakobsbergsgatan 11)은 미르크비스트와 같은 거리. 토템 플래그십(Biblioteksgatan 5)은 아르켓과 필리파 K 사이예요. 바사스탄 아워레가시 WORK SHOP은 정규 월요일 휴무예요.</p>
 <div class="links"><a href="https://www.ourlegacy.com/stores">아워레가시</a><a href="https://toteme.com/en-se/blogs/stores/biblioteksgatan-stockholm-1">토템</a></div>
 </div></article>
 <article class="stop" data-photo="broadway"><div class="body">
-<h3>12/21 쇠데르말름 · 유디츠와 브로드웨이 앤 선즈</h3>
+<div class="place-heading"><h3>12/21 쇠데르말름 · 유디츠와 브로드웨이 앤 선즈</h3><span class="place-category" data-category="쇼핑">쇼핑</span></div>
 <p>디자이너 세컨드핸드는 유디츠(Hornsgatan 75), 밀리터리·데님·워크웨어는 브로드웨이 앤 선즈(Hornsgatan 64b). 더 넓게 보고 싶으면 혼스툴 방향의 비욘드 레트로(Brännkyrkagatan 82)를 후보로 두세요.</p>
 <div class="links"><a href="https://www.judits.se/">유디츠</a><a href="https://www.broadwayandsons.com/pages/stores">브로드웨이 앤 선즈</a><a href="https://shop.beyondretro.com/pages/sv-kontakt">비욘드 레트로</a></div>
 </div></article>
 <article class="stop" data-photo="outdoor"><div class="body">
-<h3>12/23 쿵스가탄 · 아웃도어</h3>
+<div class="place-heading"><h3>12/23 쿵스가탄 · 아웃도어</h3><span class="place-category" data-category="쇼핑">쇼핑</span></div>
 <p>하글뢰프스(10번)에서 셸, 나투르콤파니에트(26번)에서 피엘라벤 다운과 중고, 후디니(30번)에서 플리스와 미드레이어를 비교해요.</p>
 <div class="links"><a href="https://www.haglofs.com/de/stores/stockholm">하글뢰프스</a><a href="https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/">나투르콤파니에트</a><a href="https://houdinisportswear.com/en-na/pages/shops">후디니</a><a href="https://www.youtube.com/watch?v=oX2wfqjdAP8">스톡홀름 쇼핑 영상</a></div>
 </div></article>
@@ -144,36 +151,36 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <div class="place-index" id="fika-index"></div>
 </details><details><summary>점심과 저녁 식당</summary><p class="muted">대표 메뉴는 방문일에 달라질 수 있어요. 23일 한식은 마담, 한식 대안은 날짜별 식당 후보에서 확인하세요.</p>
 <div class="place-index" id="dining-index"></div>
-</details><details><summary>자동차 전시장 · 폴스타</summary><article class="stop"><div><h3>Polestar · 하마르뷔 회스타드</h3><p>도심 전시장은 이전했어요. 전기차를 더 보고 싶은 날 하마르뷔 회스타드나 키스타 중 한 곳을 골라요.</p><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Hammarby+Sjostad+Stockholm">하마르뷔 지도</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Kista">키스타 지도</a><a href="https://www.volvocarretail.se/anlaggningar/stockholm/polestar-stockholm">이전 안내</a></div></div></article></details>
+</details><details><summary>자동차 전시장 · 폴스타</summary><article class="stop"><div><div class="place-heading"><h3>Polestar · 하마르뷔 회스타드</h3><span class="place-category" data-category="전시">전시</span></div><p>도심 전시장은 이전했어요. 전기차를 더 보고 싶은 날 하마르뷔 회스타드나 키스타 중 한 곳을 골라요.</p><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Hammarby+Sjostad+Stockholm">하마르뷔 지도</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polestar+Kista">키스타 지도</a><a href="https://www.volvocarretail.se/anlaggningar/stockholm/polestar-stockholm">이전 안내</a></div></div></article></details>
 <details><summary>쉐라톤 추천과 일정 후보</summary>
 <p class="muted">‘스웨덴 현지 추천’은 쉐라톤 스톡홀름 컨시어지가 추천한 곳이에요.</p>
 <h3>커피와 빵</h3>
 <div class="place-index">
-<article class="stop" data-photo="tencafe"><div class="body"><h4>카페 스벤스크 텐</h4><p>디자인 매장 안 카페. 이동 없이 피카하고 싶을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Svenskt%20Tenn%20Strandv%C3%A4gen%205" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="panem" data-local-recommendation><div class="body"><h4>Panem</h4><p>감라스탄 Stora Nygatan 26. 커피와 가게에서 구운 빵, 브런치.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Panem%20Stora%20Nygatan%2026" target="_blank" rel="noopener noreferrer">지도</a><a href="https://panem.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="jn" data-local-recommendation><div class="body"><h4>Johan &amp; Nyström</h4><p>쇠데르말름 Swedenborgsgatan의 스페셜티 커피 바.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Johan%20%26%20Nystr%C3%B6m%20Swedenborgsgatan" target="_blank" rel="noopener noreferrer">지도</a><a href="https://johanochnystrom.se/pages/vara-kaffebarer" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="tencafe"><div class="body"><div class="place-heading"><h4>카페 스벤스크 텐</h4><span class="place-category" data-category="카페">카페</span></div><p>디자인 매장 안 카페. 이동 없이 피카하고 싶을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20Svenskt%20Tenn%20Strandv%C3%A4gen%205" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.svenskttenn.com/se/en/the-store/cafe-svenskt-tenn/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="panem" data-local-recommendation><div class="body"><div class="place-heading"><h4>Panem</h4><span class="place-category" data-category="카페">카페</span></div><p>감라스탄 Stora Nygatan 26. 커피와 가게에서 구운 빵, 브런치.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Panem%20Stora%20Nygatan%2026" target="_blank" rel="noopener noreferrer">지도</a><a href="https://panem.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="jn" data-local-recommendation><div class="body"><div class="place-heading"><h4>Johan &amp; Nyström</h4><span class="place-category" data-category="카페">카페</span></div><p>쇠데르말름 Swedenborgsgatan의 스페셜티 커피 바.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Johan%20%26%20Nystr%C3%B6m%20Swedenborgsgatan" target="_blank" rel="noopener noreferrer">지도</a><a href="https://johanochnystrom.se/pages/vara-kaffebarer" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
 </div>
 <h3>식당과 바</h3>
 <div class="place-index">
-<article class="stop" data-photo="tyge"><div class="body"><h4>튀게 앤 세실 · Tyge &amp; Sessil</h4><p>외스테르말름의 내추럴 와인 바. 와인과 작은 접시를 나눠 먹기 좋아요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tyge%20%26%20Sessil%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://tygesessil.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="paganini" data-local-recommendation><div class="body"><h4>Paganini</h4><p>감라스탄의 이탈리아 식당.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Paganini%20Gamla%20Stan%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="prinsen" data-local-recommendation><div class="body"><h4>Prinsen</h4><p>노르말름의 오래된 브라세리. 스웨덴식과 프랑스식 요리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Prinsen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="bestick" data-local-recommendation><div class="body"><h4>Bistro Bestick Gamla Stan</h4><p>감라스탄 지점. 스웨덴 가정식과 비스트로 요리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Bestick%20Gamla%20Stan" target="_blank" rel="noopener noreferrer">지도</a><a href="https://gamlastan.bistrobestick.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="hornsgatan" data-local-recommendation><div class="body"><h4>Hornsgatan Kvarterskrog &amp; Barservering</h4><p>혼스툴의 동네 식당. 오픈 키친과 스웨덴·남유럽풍 메뉴.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hornsgatan%20Kvarterskrog%20%26%20Barservering%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="forma" data-local-recommendation><div class="body"><h4>Forma</h4><p>혼스툴의 편안한 저녁 식당.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Forma%20Hornstull%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="gondolen" data-local-recommendation><div class="body"><h4>Gondolen</h4><p>슬루센 물가 전망. 크리스마스 7코스는 12/26까지, 1인 1,895 SEK.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Gondolen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://gondolen.se/gondolens-julservering/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="riche" data-local-recommendation><div class="body"><h4>Riche</h4><p>스투레플란 근처의 스웨덴·프랑스풍 브라세리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Riche%20Birger%20Jarlsgatan%204" target="_blank" rel="noopener noreferrer">지도</a><a href="https://riche.se/en/menu/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="sturehof" data-local-recommendation><div class="body"><h4>Sturehof</h4><p>스투레플란의 생선·해산물 브라세리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sturehof%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://sturehof.com/en/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="sally" data-local-recommendation><div class="body"><h4>Sally’s Bar</h4><p>쉐라톤 안에서 가볍게 한잔하거나 바 메뉴를 먹을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sally's%20Bar%20Sheraton%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="tyge"><div class="body"><div class="place-heading"><h4>튀게 앤 세실 · Tyge &amp; Sessil</h4><span class="place-category" data-category="바">바</span></div><p>외스테르말름의 내추럴 와인 바. 와인과 작은 접시를 나눠 먹기 좋아요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tyge%20%26%20Sessil%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://tygesessil.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="paganini" data-local-recommendation><div class="body"><div class="place-heading"><h4>Paganini</h4><span class="place-category" data-category="식사">식사</span></div><p>감라스탄의 이탈리아 식당.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Paganini%20Gamla%20Stan%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="prinsen" data-local-recommendation><div class="body"><div class="place-heading"><h4>Prinsen</h4><span class="place-category" data-category="식사">식사</span></div><p>노르말름의 오래된 브라세리. 스웨덴식과 프랑스식 요리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Prinsen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="bestick" data-local-recommendation><div class="body"><div class="place-heading"><h4>Bistro Bestick Gamla Stan</h4><span class="place-category" data-category="식사">식사</span></div><p>감라스탄 지점. 스웨덴 가정식과 비스트로 요리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Bestick%20Gamla%20Stan" target="_blank" rel="noopener noreferrer">지도</a><a href="https://gamlastan.bistrobestick.se/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="hornsgatan" data-local-recommendation><div class="body"><div class="place-heading"><h4>Hornsgatan Kvarterskrog &amp; Barservering</h4><span class="place-category" data-category="식사">식사</span></div><p>혼스툴의 동네 식당. 오픈 키친과 스웨덴·남유럽풍 메뉴.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hornsgatan%20Kvarterskrog%20%26%20Barservering%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="forma" data-local-recommendation><div class="body"><div class="place-heading"><h4>Forma</h4><span class="place-category" data-category="식사">식사</span></div><p>혼스툴의 편안한 저녁 식당.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Forma%20Hornstull%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="gondolen" data-local-recommendation><div class="body"><div class="place-heading"><h4>Gondolen</h4><span class="place-category" data-category="식사">식사</span></div><p>슬루센 물가 전망. 크리스마스 7코스는 12/26까지, 1인 1,895 SEK.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Gondolen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://gondolen.se/gondolens-julservering/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="riche" data-local-recommendation><div class="body"><div class="place-heading"><h4>Riche</h4><span class="place-category" data-category="식사">식사</span></div><p>스투레플란 근처의 스웨덴·프랑스풍 브라세리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Riche%20Birger%20Jarlsgatan%204" target="_blank" rel="noopener noreferrer">지도</a><a href="https://riche.se/en/menu/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="sturehof" data-local-recommendation><div class="body"><div class="place-heading"><h4>Sturehof</h4><span class="place-category" data-category="식사">식사</span></div><p>스투레플란의 생선·해산물 브라세리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sturehof%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://sturehof.com/en/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="sally" data-local-recommendation><div class="body"><div class="place-heading"><h4>Sally’s Bar</h4><span class="place-category" data-category="바">바</span></div><p>쉐라톤 안에서 가볍게 한잔하거나 바 메뉴를 먹을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sally's%20Bar%20Sheraton%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
 </div>
 <h3>시장·산책·전시</h3>
 <div class="place-index">
-<article class="stop" data-photo="saluhall" data-local-recommendation><div class="body"><h4>Östermalms Saluhall</h4><p>외스테르말름의 식품 시장. 델리, 치즈와 여러 나라 식당. 12/24~26 휴무.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%96stermalms%20Saluhall%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://ostermalmshallen.se/besok-oss/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="drottninggatan" data-local-recommendation><div class="body"><h4>Drottninggatan</h4><p>노르말름에서 감라스탄 쪽으로 이어지는 도심 쇼핑 거리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Drottninggatan%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="nk" data-local-recommendation><div class="body"><h4>NK · Nordiska Kompaniet</h4><p>도심 백화점. 크리스마스 쇼윈도와 패션·리빙 매장.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=NK%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="gotgatan" data-local-recommendation><div class="body"><h4>Götgatan</h4><p>슬루센에서 남쪽으로 이어지는 쇠데르말름 쇼핑 거리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6tgatan%20Slussen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
-<article class="stop" data-photo="skansenmarket" data-local-recommendation><div class="body"><h4>스칸센 크리스마스 마켓</h4><p>마켓 마지막 날은 12/20. 일정표의 24일 방문에는 전통 가옥과 공원을 둘러봐요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Skansen%20Christmas%20Market%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.skansen.se/en/see-and-do/holidays-and-traditions/christmas-market/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
-<article class="stop" data-photo="moderna" data-local-recommendation><div class="body"><h4>Moderna Museet</h4><p>셉스홀멘의 현대미술관. ArkDes를 둘러본 뒤 시간이 남을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Moderna%20Museet%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.modernamuseet.se/stockholm/en/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="saluhall" data-local-recommendation><div class="body"><div class="place-heading"><h4>Östermalms Saluhall</h4><span class="place-category" data-category="시장">시장</span></div><p>외스테르말름의 식품 시장. 델리, 치즈와 여러 나라 식당. 12/24~26 휴무.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%96stermalms%20Saluhall%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://ostermalmshallen.se/besok-oss/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="drottninggatan" data-local-recommendation><div class="body"><div class="place-heading"><h4>Drottninggatan</h4><span class="place-category" data-category="쇼핑">쇼핑</span></div><p>노르말름에서 감라스탄 쪽으로 이어지는 도심 쇼핑 거리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Drottninggatan%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="nk" data-local-recommendation><div class="body"><div class="place-heading"><h4>NK · Nordiska Kompaniet</h4><span class="place-category" data-category="쇼핑">쇼핑</span></div><p>도심 백화점. 크리스마스 쇼윈도와 패션·리빙 매장.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=NK%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="gotgatan" data-local-recommendation><div class="body"><div class="place-heading"><h4>Götgatan</h4><span class="place-category" data-category="쇼핑">쇼핑</span></div><p>슬루센에서 남쪽으로 이어지는 쇠데르말름 쇼핑 거리.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6tgatan%20Slussen%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a></div></div></article>
+<article class="stop" data-photo="skansenmarket" data-local-recommendation><div class="body"><div class="place-heading"><h4>스칸센 크리스마스 마켓</h4><span class="place-category" data-category="시장">시장</span></div><p>마켓 마지막 날은 12/20. 일정표의 24일 방문에는 전통 가옥과 공원을 둘러봐요.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Skansen%20Christmas%20Market%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.skansen.se/en/see-and-do/holidays-and-traditions/christmas-market/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
+<article class="stop" data-photo="moderna" data-local-recommendation><div class="body"><div class="place-heading"><h4>Moderna Museet</h4><span class="place-category" data-category="전시">전시</span></div><p>셉스홀멘의 현대미술관. ArkDes를 둘러본 뒤 시간이 남을 때.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Moderna%20Museet%20Stockholm" target="_blank" rel="noopener noreferrer">지도</a><a href="https://www.modernamuseet.se/stockholm/en/" target="_blank" rel="noopener noreferrer">공식 안내</a></div></div></article>
 </div>
 </details>
 <div id="options"></div></section><section id="talk" role="tabpanel" hidden><h2>둘이서 쓰는 여행 회화</h2>
@@ -560,7 +567,8 @@ const days = [
         "도착 후 입국 심사 · 수하물 수령",
         "walking",
         "https://www.arlandaexpress.com/plan-your-journey",
-        "air"
+        "air",
+        "교통"
       ],
       [
         "14:30~15:30 목표",
@@ -571,7 +579,8 @@ const days = [
         "공항급행 19분｜승강장까지 도보 5–10분 · Arlanda North → Stockholm C · Arlanda Express 별도 승차권",
         "transit",
         "https://sl.se/biljetter/sortiment-och-regler/periodbiljetter/7-dagarsbiljett",
-        "station"
+        "station",
+        "교통"
       ],
       [
         "16:00",
@@ -580,7 +589,10 @@ const days = [
         "Tegelbacken 6, 101 23 Stockholm",
         "16:00부터 체크인. 중앙역 Centralplan 쪽 출구에서 호텔까지 도보.",
         "도보 5–15분｜중앙역에서 숙소까지",
-        "walking"
+        "walking",
+        null,
+        null,
+        "숙소"
       ],
       [
         "체크인 후",
@@ -591,7 +603,8 @@ const days = [
         "도보 15–25분｜중앙역 일대 → 감라스탄",
         "walking",
         "https://www.visitstockholm.com/events/christmas-market-in-old-town/next/",
-        "market"
+        "market",
+        "시장"
       ],
       [
         "저녁",
@@ -602,7 +615,8 @@ const days = [
         "도보 3–6분｜광장 → 외스테르롱가탄",
         "walking",
         "https://www.restaurangtradition.se/en/",
-        "tradition"
+        "tradition",
+        "식사"
       ],
       [
         "저녁 후 · 선택",
@@ -611,7 +625,10 @@ const days = [
         "노르말름",
         "컨디션에 따라 30~45분 가볍게 운동.",
         "도보 15–25분｜중앙역 방면으로 복귀",
-        "walking"
+        "walking",
+        null,
+        null,
+        "운동"
       ]
     ]
   ],
@@ -628,7 +645,10 @@ const days = [
         "Tegelbacken 6",
         "조식 후 쇠데르말름 이동.",
         "숙소에서 시작",
-        "walking"
+        "walking",
+        null,
+        null,
+        "숙소"
       ],
       [
         "오전",
@@ -637,7 +657,10 @@ const days = [
         "쇠데르말름",
         "09:00 이후 체크인. Slussen역에서 Götgatan 쪽으로 나와 Mosebacke torg 방향으로 걸어요. 상세 주소는 인쇄본이나 Airbnb 내 여행에서 확인하세요.",
         "지하철과 도보 20–35분｜T-Centralen → Slussen 4–6분, 나머지는 도보와 대기 · SL 7일권 사용",
-        "transit"
+        "transit",
+        null,
+        null,
+        "숙소"
       ],
       [
         "09:30 · 선택",
@@ -648,7 +671,8 @@ const days = [
         "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 8–12분 · SL 7일권 사용",
         "transit",
         "https://vetekatten.se/en/",
-        "fika"
+        "fika",
+        "카페"
       ],
       [
         "10:00",
@@ -659,7 +683,8 @@ const days = [
         "도보 12–17분｜베테카텐에서 약 1km",
         "walking",
         "https://www.arket.com/sv-se/customer-service/store-locator/stockholm-biblioteksgatan/",
-        "arket"
+        "arket",
+        "쇼핑"
       ],
       [
         "11:00 전후",
@@ -670,7 +695,8 @@ const days = [
         "도보 2–4분｜같은 거리 5번지",
         "walking",
         "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1",
-        "toteme"
+        "toteme",
+        "쇼핑"
       ],
       [
         "11:10 전후 · 선택",
@@ -680,7 +706,9 @@ const days = [
         "공식 매장에서 아우터와 니트를 둘러봐요. 12월 21일 연휴 영업시간은 미확인이에요.",
         "도보 약 2–3분｜토템에서 노르말름스토리 광장 방향",
         "walking",
-        "https://www.stoneisland.com/en-se/storelocator/sweden/stockholm"
+        "https://www.stoneisland.com/en-se/storelocator/sweden/stockholm",
+        null,
+        "쇼핑"
       ],
       [
         "11:30 전후",
@@ -691,7 +719,8 @@ const days = [
         "도보 약 4–7분｜스톤아일랜드에서 Jakobsbergsgatan 방향",
         "walking",
         "https://www.ourlegacy.com/stores",
-        "legacy"
+        "legacy",
+        "쇼핑"
       ],
       [
         "11:45 전후",
@@ -702,7 +731,8 @@ const days = [
         "도보 6–10분｜Mäster Samuelsgatan 방향",
         "walking",
         "https://hmgroup.com/about-us/contact-us/",
-        "hm"
+        "hm",
+        "오피스"
       ],
       [
         "12:00",
@@ -713,7 +743,8 @@ const days = [
         "도보 8–12분｜H&M 본사 → 레게링스가탄",
         "walking",
         "https://www.spotify.com/se/about-us/contact/",
-        "spot"
+        "spot",
+        "오피스"
       ],
       [
         "12:10~12:45",
@@ -724,7 +755,8 @@ const days = [
         "도보 2–5분｜갈레리안 안쪽 광장",
         "walking",
         "https://www.gallerian.se/restaurang-cafe/regeringsgatan-21/",
-        "lunch"
+        "lunch",
+        "식사"
       ],
       [
         "12:50 · 선택",
@@ -735,7 +767,8 @@ const days = [
         "도보 2–4분｜같은 쇼핑몰 안",
         "walking",
         "https://www.ikea.com/se/en/stores/stockholm-gallerian/",
-        "ikea"
+        "ikea",
+        "쇼핑"
       ],
       [
         "13:10 · 피카",
@@ -746,7 +779,8 @@ const days = [
         "도보 7–10분｜갈레리안 → Akademibokhandeln 서점",
         "walking",
         "https://www.kmarkt.se/bokcafe/",
-        "book"
+        "book",
+        "카페"
       ],
       [
         "13:35",
@@ -757,7 +791,8 @@ const days = [
         "도보 10–15분｜서점 → 스투레플란 → 공원",
         "walking",
         "https://www.visitstockholm.com/o/humlegarden/",
-        "parkKB"
+        "parkKB",
+        "공원"
       ],
       [
         "13:40~14:00",
@@ -768,7 +803,8 @@ const days = [
         "도보 2–5분｜공원 남쪽 입구 → 도서관 정문",
         "walking",
         "https://www.kb.se/besok-oss/oppettider.html",
-        "library"
+        "library",
+        "도서관"
       ],
       [
         "14:10~14:55",
@@ -779,7 +815,8 @@ const days = [
         "도보 5–8분｜왕립도서관에서 모르야스까지. 미르크비스트는 추가 7–10분",
         "walking",
         "https://www.morjas.com/se/casa-morjas/",
-        "loaf"
+        "loaf",
+        "쇼핑"
       ],
       [
         "15:25 전후",
@@ -790,7 +827,8 @@ const days = [
         "지하철과 도보 20–30분｜Hötorget → S:t Eriksplan 녹색선, 하차 후 도보 5–10분 · SL 7일권 사용",
         "transit",
         "https://www.acnestudios.com/se/en/stores/torsgatan",
-        "archive"
+        "archive",
+        "쇼핑"
       ],
       [
         "15:45 · 선택",
@@ -801,7 +839,8 @@ const days = [
         "도보 5–10분｜Rörstrandsgatan 방향",
         "walking",
         "https://www.visitstockholm.com/o/thriftin/",
-        "thrift"
+        "thrift",
+        "쇼핑"
       ],
       [
         "16:30 전후",
@@ -812,7 +851,8 @@ const days = [
         "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장 · SL 7일권 사용",
         "transit",
         "https://www.stadsmissionen.se/butiker/second-hand-sodermalm-mariatorget-hornsgatan",
-        "stadsmission"
+        "stadsmission",
+        "쇼핑"
       ],
       [
         "스타드스미숀 후 · 택 1",
@@ -823,7 +863,8 @@ const days = [
         "도보 2–4분｜스타드스미숀에서 Hornsgatan 64b로",
         "walking",
         "https://www.broadwayandsons.com/pages/stores",
-        "broadway"
+        "broadway",
+        "쇼핑"
       ],
       [
         "스타드스미숀 후 · 택 1",
@@ -834,7 +875,8 @@ const days = [
         "도보 3–6분｜스타드스미숀에서 Hornsgatan 75로",
         "walking",
         "https://www.judits.se/kontakta-oss",
-        "vintage"
+        "vintage",
+        "쇼핑"
       ],
       [
         "오후 · 선택",
@@ -845,7 +887,8 @@ const days = [
         "도보 10–15분｜빈티지숍에서 진켄스담 방향",
         "walking",
         "https://shop.beyondretro.com/pages/sv-kontakt",
-        "beyond"
+        "beyond",
+        "쇼핑"
       ],
       [
         "오후 · 선택",
@@ -856,7 +899,8 @@ const days = [
         "도보 2–4분｜같은 거리 93번지",
         "walking",
         "https://svedjanbageri.se/kontakt",
-        "svedjan"
+        "svedjan",
+        "카페"
       ],
       [
         "저녁",
@@ -867,7 +911,8 @@ const days = [
         "지하철과 도보 20–30분｜Zinkensdamm → Slussen에서 녹색선 환승 → Skanstull 하차 후 도보 7–10분 · SL 7일권 사용",
         "transit",
         "https://pelikan.se/en/",
-        "pelikan"
+        "pelikan",
+        "식사"
       ]
     ]
   ],
@@ -886,7 +931,8 @@ const days = [
         "지하철과 도보 25–35분｜Slussen → Hornstull 빨간선, 하차 후 수상 사우나까지 도보 · SL 7일권 사용",
         "transit",
         "https://parker.stockholm/bastu",
-        "sauna"
+        "sauna",
+        "사우나"
       ],
       [
         "12:20~13:15",
@@ -897,7 +943,8 @@ const days = [
         "지하철과 도보 40–55분｜Hornstull → Östermalmstorg 빨간선, 하차 후 가르니소넨까지 도보 · SL 7일권 사용",
         "transit",
         "https://www.kmarkt.se/garnisonen/",
-        "garn"
+        "garn",
+        "식사"
       ],
       [
         "13:35 전후",
@@ -908,7 +955,8 @@ const days = [
         "도보 15–20분｜가르니소넨에서 유르고르덴 다리까지. 시장에서 출발해도 약 15–20분",
         "walking",
         null,
-        "bridge"
+        "bridge",
+        "산책"
       ],
       [
         "13:50~15:20",
@@ -919,7 +967,8 @@ const days = [
         "도보 8–11분｜유르고르덴 다리에서 해안길을 따라 박물관까지",
         "walking",
         "https://www.vasamuseet.se/en/visit/getting-here",
-        "vasa"
+        "vasa",
+        "전시"
       ],
       [
         "15:45~16:25",
@@ -930,7 +979,8 @@ const days = [
         "도보 20–25분｜바사 박물관 → 유르고르덴 다리 → 스트란드베겐",
         "walking",
         "https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/",
-        "design"
+        "design",
+        "쇼핑"
       ],
       [
         "16:25",
@@ -941,7 +991,8 @@ const days = [
         "도보 5–10분｜스벤스크 텐에서 외스테르말름점으로",
         "walking",
         "https://storabageriet.com/pages/menu",
-        "stora"
+        "stora",
+        "카페"
       ],
       [
         "17:15 전후",
@@ -952,7 +1003,8 @@ const days = [
         "도보 20–30분｜셉스홀멘 다리를 건너 미술관 방향",
         "walking",
         "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
-        "ark"
+        "ark",
+        "전시"
       ],
       [
         "18:45 전후",
@@ -963,7 +1015,8 @@ const days = [
         "도보 20–30분｜ArkDes에서 다리를 건너 니브로가탄으로",
         "walking",
         "https://www.brasserieastoria.se/en/",
-        "astoria"
+        "astoria",
+        "식사"
       ]
     ]
   ],
@@ -982,7 +1035,8 @@ const days = [
         "지하철과 도보 20–30분｜Slussen → T-Centralen 하차 후 도보 12–15분 · SL 7일권 사용",
         "transit",
         "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
-        "hall"
+        "hall",
+        "관광"
       ],
       [
         "11:30 전후",
@@ -993,7 +1047,8 @@ const days = [
         "도보 25–30분｜약 1.8km",
         "walking",
         "https://www.patagonia.com/stores/se/stockholm/kungsgatan-1/store_stockholm.html",
-        "pat"
+        "pat",
+        "쇼핑"
       ],
       [
         "12:00 전후",
@@ -1004,7 +1059,8 @@ const days = [
         "도보 3–5분｜약 200m",
         "walking",
         "https://www.haglofs.com/de/stores/stockholm",
-        "haglofs"
+        "haglofs",
+        "쇼핑"
       ],
       [
         "12:15~12:45",
@@ -1015,7 +1071,8 @@ const days = [
         "도보 4–7분｜쿵스가탄 26번지",
         "walking",
         "https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/",
-        "outdoor"
+        "outdoor",
+        "쇼핑"
       ],
       [
         "12:50",
@@ -1026,7 +1083,8 @@ const days = [
         "도보 1–3분｜같은 거리 30번지",
         "walking",
         "https://houdinisportswear.com/en-na/pages/shops",
-        "houdini"
+        "houdini",
+        "쇼핑"
       ],
       [
         "12:25 또는 13:00",
@@ -1037,7 +1095,8 @@ const days = [
         "도보 2–5분｜후디니에서 길 건너 25번지",
         "walking",
         "https://k25.nu/en/oppet/k25-oppettider/",
-        "k25"
+        "k25",
+        "식사"
       ],
       [
         "13:30~14:25 · 선택",
@@ -1048,7 +1107,8 @@ const days = [
         "도보 20–30분｜K25 → 왕궁. 12시 25분 점심 코스",
         "walking",
         "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html",
-        "palace"
+        "palace",
+        "관광"
       ],
       [
         "14:30",
@@ -1059,7 +1119,8 @@ const days = [
         "왕궁에서 도보 3–5분｜K25에서 바로 오면 도보 22–30분",
         "walking",
         "https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/",
-        "market"
+        "market",
+        "시장"
       ],
       [
         "A · 마켓 후",
@@ -1070,7 +1131,8 @@ const days = [
         "도보 5–8분｜항구 쪽으로 내려가기",
         "walking",
         "https://www.skeppsbrobageri.com/",
-        "skeppsbro"
+        "skeppsbro",
+        "카페"
       ],
       [
         "A · 16:00",
@@ -1081,7 +1143,8 @@ const days = [
         "도보 10–15분｜다리를 건너 Slussen 방향",
         "walking",
         "https://artikel2.se/second-hand-slussen/",
-        "art"
+        "art",
+        "쇼핑"
       ],
       [
         "B · 15:50~16:50",
@@ -1092,7 +1155,8 @@ const days = [
         "대중교통과 도보 30–40분｜15시 10분쯤 마켓에서 출발해 슬루센 경유. A 코스 대신 선택",
         "transit",
         "https://www.instagram.com/baluestockholm/",
-        "balue"
+        "balue",
+        "카페"
       ],
       [
         "17:30 전후",
@@ -1103,7 +1167,8 @@ const days = [
         "A 도보 8–12분 · B 도보 20–30분｜아티켈2 또는 벨류에서 출발",
         "walking",
         "https://madamsthlm.se/",
-        "madam"
+        "madam",
+        "식사"
       ]
     ]
   ],
@@ -1122,7 +1187,8 @@ const days = [
         "지하철과 트램 35–50분｜Slussen → T-Centralen → 7번 트램 Skansen 하차 · SL 7일권 사용",
         "transit",
         "https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/",
-        "christmas"
+        "christmas",
+        "관광"
       ],
       [
         "15:00 전후",
@@ -1133,7 +1199,8 @@ const days = [
         "트램과 도보 20–30분｜7번 트램 Skansen → Kungsträdgården, 하차 후 도보 3–5분 · SL 7일권 사용",
         "transit",
         "https://stockholmsjul.se/english",
-        "park"
+        "park",
+        "공원"
       ],
       [
         "15:30 · 선택",
@@ -1144,7 +1211,8 @@ const days = [
         "도보 2–5분｜공원 안 산책로",
         "walking",
         "https://www.volvocars.com/se/l/studios/stockholm/",
-        "volvo"
+        "volvo",
+        "전시"
       ],
       [
         "19:30",
@@ -1155,7 +1223,8 @@ const days = [
         "도보 8–12분｜공원에서 호텔까지",
         "walking",
         "https://grandhotel.se/en/christmas-buffet-veranda",
-        "verandan"
+        "verandan",
+        "식사"
       ]
     ]
   ],
@@ -1174,7 +1243,8 @@ const days = [
         "도보 12–18분｜Slussen에서 Bastugatan 쪽 오르막",
         "walking",
         "https://www.visitstockholm.com/o/ivar-los-park/",
-        "ivar"
+        "ivar",
+        "공원"
       ],
       [
         "공원에서 이어서",
@@ -1185,7 +1255,8 @@ const days = [
         "도보 1–3분｜공원 옆 전망길 입구",
         "walking",
         "https://www.visitstockholm.com/o/monteliusvagen/",
-        "view"
+        "view",
+        "산책"
       ],
       [
         "11:00 이후",
@@ -1196,7 +1267,8 @@ const days = [
         "도보 25–35분｜약 2km. Slussen에서 바로 가면 도보 15–20분",
         "walking",
         "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-        "photo"
+        "photo",
+        "전시"
       ],
       [
         "15:30 전후 · 선택",
@@ -1207,7 +1279,8 @@ const days = [
         "도보와 지하철 25–35분｜포토그라피스카 → Slussen → T-Centralen · SL 7일권 사용",
         "transit",
         "https://vetekatten.se/butiker-konditorier/",
-        "fika"
+        "fika",
+        "카페"
       ],
       [
         "17:00 전후",
@@ -1218,7 +1291,8 @@ const days = [
         "지하철과 도보 25–35분｜T-Centralen → Medborgarplatsen 녹색선 · SL 7일권 사용. 사진 미술관에서 바로 가면 도보 20–30분",
         "transit",
         "https://meatball.se/book-a-table",
-        "meatballs"
+        "meatballs",
+        "식사"
       ]
     ]
   ],
@@ -1235,7 +1309,10 @@ const days = [
         "쇠데르말름",
         "여권과 짐을 확인하고 슬루센역으로 출발해요.",
         "숙소에서 출발",
-        "walking"
+        "walking",
+        null,
+        null,
+        "숙소"
       ],
       [
         "11:10~11:35",
@@ -1246,7 +1323,8 @@ const days = [
         "지하철과 도보 20–35분｜Slussen → T-Centralen 4–6분, 공항급행 승강장까지 도보 8–12분 · SL 7일권 사용",
         "transit",
         "https://www.arlandaexpress.com/plan-your-journey",
-        "station"
+        "station",
+        "교통"
       ],
       [
         "11:30~12:00 목표",
@@ -1257,7 +1335,8 @@ const days = [
         "공항급행 19분｜Stockholm C → Arlanda North 하차 후 출국장까지 도보 5–10분 · Arlanda Express 별도 승차권",
         "transit",
         "https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/",
-        "air"
+        "air",
+        "교통"
       ]
     ]
   ]
@@ -1317,43 +1396,44 @@ const officeOptions={
     "Hötorgshallen · Sergelgatan 29",
     "갈레리안 대신 시장에서 생선 수프를 먹고 싶을 때 들러요.",
     "Kajsas Fisk Hötorgshallen Stockholm",
-    "https://kajsasfisk.se/hotorgshallen/"
+    "https://kajsasfisk.se/hotorgshallen/", "식사"
   ],
   [
     "피카 대안 · 베테카텐 갈레리안",
     "Hamngatan 37",
     "점심 식당 맞은편에 있는 지점이에요.",
     "Vete-Katten Gallerian Stockholm",
-    "https://www.gallerian.se/restaurang-cafe/vete-katten/"
+    "https://www.gallerian.se/restaurang-cafe/vete-katten/", "카페"
   ]
 ],
   '22':[
-    ['점심 대안 · 외스테르말름 시장','Östermalmstorg','가르니소넨 도착이 늦어질 때. 시장 안에 레바논식 요리나 가벼운 점심을 파는 곳도 있어요. 12/24~26 휴무.','Östermalms Saluhall Stockholm','https://ostermalmshallen.se/besok-oss/'],
-    ['오전 · Fenix Outdoor 스웨덴 오피스 외관','Solna Strandväg 128B, Solna','피엘라벤 모회사 오피스. T-Centralen에서 파란색 10호선으로 Solna strand까지.','Fenix Outdoor Solna Strandväg 128B','https://fenixoutdoor.com/fenix-outdoor-international/'],
-    ['11:45 전후 · K-märkt Solna Strand','Elektrogatan 2, Solna','오피스 지구의 평일 뷔페 점심과 피카. 정규 점심 11:00~13:30. 12/22 연휴 예외 영업 미확인.','K-märkt Solna Strand Elektrogatan 2','https://www.kmarkt.se/solna-strand/']
+    ['점심 대안 · 외스테르말름 시장','Östermalmstorg','가르니소넨 도착이 늦어질 때. 시장 안에 레바논식 요리나 가벼운 점심을 파는 곳도 있어요. 12/24~26 휴무.','Östermalms Saluhall Stockholm','https://ostermalmshallen.se/besok-oss/', '시장'],
+    ['오전 · Fenix Outdoor 스웨덴 오피스 외관','Solna Strandväg 128B, Solna','피엘라벤 모회사 오피스. T-Centralen에서 파란색 10호선으로 Solna strand까지.','Fenix Outdoor Solna Strandväg 128B','https://fenixoutdoor.com/fenix-outdoor-international/', '오피스'],
+    ['11:45 전후 · K-märkt Solna Strand','Elektrogatan 2, Solna','오피스 지구의 평일 뷔페 점심과 피카. 정규 점심 11:00~13:30. 12/22 연휴 예외 영업 미확인.','K-märkt Solna Strand Elektrogatan 2','https://www.kmarkt.se/solna-strand/', '식사']
   ]
 };
 const cultureOptions={
   '21':[
-    ['Kulturhuset 도서관','Sergels torg','H&M 본사에서 갈레리안으로 가는 길에 들를 수 있어요. 예술 도서관과 만화·그래픽노블 전문 Serieteket.','Kulturhuset Stadsteatern Sergels torg','https://kulturhusetstadsteatern.se/sergels-torg/oppettider']
+    ['Kulturhuset 도서관','Sergels torg','H&M 본사에서 갈레리안으로 가는 길에 들를 수 있어요. 예술 도서관과 만화·그래픽노블 전문 Serieteket.','Kulturhuset Stadsteatern Sergels torg','https://kulturhusetstadsteatern.se/sergels-torg/oppettider', '도서관']
   ],
-  '22':[['로센달 정원','Rosendalsvägen 38','정원 산책을 원하면 바사 박물관 뒤에 들러요. 정원 카페는 12/22까지 11:00~15:00.','Rosendals Trädgård Stockholm','https://www.rosendalstradgard.se/oppettider/']],
-  '23':[['셉스홀멘 산책과 ArkDes','Exercisplan 4','솔나 일정으로 22일에 못 갔다면 이날 오후 선택. 진저브레드 집 전시와 건축 컬렉션, 무료 입장.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/visit/visitor-information/']]
+  '22':[['로센달 정원','Rosendalsvägen 38','정원 산책을 원하면 바사 박물관 뒤에 들러요. 정원 카페는 12/22까지 11:00~15:00.','Rosendals Trädgård Stockholm','https://www.rosendalstradgard.se/oppettider/', '공원']],
+  '23':[['셉스홀멘 산책과 ArkDes','Exercisplan 4','솔나 일정으로 22일에 못 갔다면 이날 오후 선택. 진저브레드 집 전시와 건축 컬렉션, 무료 입장.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/visit/visitor-information/', '전시']]
 };
 function optionCards(options){
-  return options?.map(([name,address,note,query,source])=>{const image={'Hötorgshallen · Sergelgatan 29':'fish','Hamngatan 37':'vetegal','Elektrogatan 2, Solna':'solna','Rosendalsvägen 38':'rose','Östermalmstorg':'saluhall'}[address];return `<article class="stop">${photoFigure(pictures[image])}<div class="body"><h3>${name}</h3>${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`}).join('');
+  return options?.map(([name,address,note,query,source,category])=>{const image={'Hötorgshallen · Sergelgatan 29':'fish','Hamngatan 37':'vetegal','Elektrogatan 2, Solna':'solna','Rosendalsvägen 38':'rose','Östermalmstorg':'saluhall'}[address];return `<article class="stop">${photoFigure(pictures[image])}<div class="body">${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`}).join('');
 }
 
+const placeHeading=(name,category)=>`<div class="place-heading"><h3>${name}</h3><span class="place-category" data-category="${category}">${category}</span></div>`;
 const localRecommendation='<span class="badge local-recommendation">스웨덴 현지 추천</span>';
 const localRecommendationImages=new Set(['market','palace','fika','svedjan','stora','astoria','ark','skeppsbro','saluhall']);
 const recommendationFor=image=>localRecommendationImages.has(image)?localRecommendation:'';
 const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" referrerpolicy="no-referrer" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
-function indexCard(day,name,address,query,source,image){
-  return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p><h3>${name}</h3>${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
+function indexCard(day,name,address,query,source,image,category){
+  return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p>${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
 }
 for(const card of document.querySelectorAll('[data-photo]')){
   card.insertAdjacentHTML('afterbegin',photoFigure(pictures[card.dataset.photo]));
-  if(card.hasAttribute('data-local-recommendation'))card.querySelector('h4').insertAdjacentHTML('afterend',localRecommendation);
+  if(card.hasAttribute('data-local-recommendation'))card.querySelector('.place-heading').insertAdjacentHTML('afterend',localRecommendation);
 }
 const walks={
   '20':[[1,3,4]],
@@ -1373,17 +1453,17 @@ for(const [day,weekday,title,note,stops] of days){
     const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','마리아토리에트 → 빈티지숍과 빵집'],'22':['점심 → 바사 박물관','바사 박물관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
-  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
+  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
   const officeCards=optionCards(officeOptions[day]);
   const cultureCards=optionCards(cultureOptions[day]);
   const officeNote=day==='22'?'<p>솔나 점심은 사우나에 가지 않는 경우의 대안이에요. 솔나에 다녀오면 오후에는 바사 박물관과 스벤스크 텐 중 한 곳을 골라요.</p>':'';
   for(const [title,content] of [['점심과 오피스',officeCards],['산책·전시·도서관',cultureCards],['다른 식당',alternatives]]){
     if(content) document.querySelector('#options').insertAdjacentHTML('beforeend','<details><summary>12/'+day+' · '+title+'</summary>'+(content===officeCards?officeNote:'')+content+'</details>');
   }
-  const cards=stops.map(([time,name,query,address,why,segment,mode,source,image],i)=>{
+  const cards=stops.map(([time,name,query,address,why,segment,mode,source,image,category],i)=>{
     const index=fikaImages.has(image)?'#fika-index':dinnerImages.has(image)?'#dining-index':null;
     if(index){
-      document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image));
+      document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image,category));
     }
     const details=visitDetails[query];
     const near=/숙소|체크아웃/.test(name);
@@ -1398,7 +1478,7 @@ for(const [day,weekday,title,note,stops] of days){
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),image==='madam'?'A · 도보 경로':transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
-    <td><div class="place">${thumb}<div><h3>${name}</h3>${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
+    <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
     ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
     <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B · 도보 경로'):''}</td></tr>`;
