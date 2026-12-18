@@ -225,6 +225,11 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
+  "stadsmission": [
+    "https://www.stadsmissionen.se/sites/default/files/styles/799x799/public/2026-02/mariatorget.jpg?h=57024e64&itok=VZBet_yE",
+    "https://www.stadsmissionen.se/butiker/second-hand-sodermalm-mariatorget-hornsgatan",
+    "마리아토리에트점의 원단과 소품 · Stockholms Stadsmission"
+  ],
   "astoria": ["https://www.brasserieastoria.se/wp/wp-content/uploads/2026/11/DSC_6461-819x1024.jpg","https://www.brasserieastoria.se/en/","브라세리 아스토리아 · Brasserie Astoria"],
   "panem": ["https://panem.se/img/kafe.jpg","https://panem.se/","Panem 카페 · Panem"],
   "jn": ["https://johanochnystrom.se/cdn/shop/files/Johan_Nystrom_Swedenborgsgatan_1.jpg?v=1738476951","https://johanochnystrom.se/pages/vara-kaffebarer","Johan & Nyström 쇠데르말름점 · Johan & Nyström"],
@@ -279,9 +284,9 @@ const pictures = {
     "펠리칸 내부 · Lunch.se"
   ],
   "meatballs": [
-    "https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/MI7A5244-CMSTemplate.jpg",
-    "https://visitsweden.nl/te-doen/eten-drinken/zweedse-eetcultuur/beste-zweedse-gehaktballen/",
-    "미트볼스 포 더 피플 · Visit Sweden"
+    "https://static.thatsup.website/308/23970/DSCF0673.jpg?v=1696949221",
+    "https://meatball.se/",
+    "미트볼 포 더 피플 · Meatballs for the People"
   ],
   "tyge": [
     "https://s3-eu-north-1.amazonaws.com/py3.visitsweden.com/original_images/TygeampSessil-MathiasNordgren_CMSTemplate.jpg",
@@ -759,7 +764,7 @@ const days = [
         "스웨덴 왕립도서관 · Kungliga biblioteket",
         "Kungliga biblioteket Humlegårdsgatan 26 Stockholm",
         "Humlegårdsgatan 26",
-        "무료 입장. 입구 오른쪽 무료 사물함에 외투와 가방을 맡기세요. 이용증 없이 공개 서가의 참고자료와 잡지를 읽을 수 있어요. 대열람실 좌석은 소장자료 열람자가 우선이에요. 짧게 둘러본다면 입구 전시와 별관의 중세 필사본 코덱스 기가스를 추천해요.",
+        "예약 없이 무료 입장. 입구 오른쪽 무료 사물함에 외투와 가방을 맡기세요. 이용증 없이 공개 서가의 참고자료와 잡지를 읽을 수 있어요. 대열람실 좌석은 소장자료 열람자가 우선이에요. 짧게 둘러본다면 입구 전시와 별관의 중세 필사본 코덱스 기가스를 추천해요.",
         "도보 2–5분｜공원 남쪽 입구 → 도서관 정문",
         "walking",
         "https://www.kb.se/besok-oss/oppettider.html",
@@ -799,24 +804,35 @@ const days = [
         "thrift"
       ],
       [
-        "16:30 전후 · 택 1",
+        "16:30 전후",
+        "스타드스미숀 세컨드핸드 · Mariatorget",
+        "Stockholms Stadsmission Second Hand Hornsgatan 58 Stockholm",
+        "Hornsgatan 58",
+        "기부받은 옷과 디자인 소품, 생활용품을 둘러봐요. 월요일 10:00~19:00. 24·25일 휴무.",
+        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장 · SL 7일권 사용",
+        "transit",
+        "https://www.stadsmissionen.se/butiker/second-hand-sodermalm-mariatorget-hornsgatan",
+        "stadsmission"
+      ],
+      [
+        "스타드스미숀 후 · 택 1",
         "브로드웨이 앤 선즈",
         "Broadway & Sons Hornsgatan 64b",
         "Hornsgatan 64b",
         "밀리터리 재킷, 데님, 워크웨어. 월요일 정규 영업 11:00~18:00.",
-        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen 녹색선, Mariatorget까지 빨간선 한 정거장 · SL 7일권 사용",
-        "transit",
+        "도보 2–4분｜스타드스미숀에서 Hornsgatan 64b로",
+        "walking",
         "https://www.broadwayandsons.com/pages/stores",
         "broadway"
       ],
       [
-        "16:30 전후 · 택 1",
+        "스타드스미숀 후 · 택 1",
         "유디츠 세컨드핸드",
         "Judits Second Hand Hornsgatan 75",
         "Hornsgatan 75",
         "디자이너 세컨드핸드와 액세서리.",
-        "지하철과 도보 25–35분｜S:t Eriksplan → Slussen에서 빨간선 환승 → Mariatorget 하차. 두 매장 사이는 도보 2–4분 · SL 7일권 사용",
-        "transit",
+        "도보 3–6분｜스타드스미숀에서 Hornsgatan 75로",
+        "walking",
         "https://www.judits.se/kontakta-oss",
         "vintage"
       ],
@@ -1194,15 +1210,15 @@ const days = [
         "fika"
       ],
       [
-        "17:00 이후",
-        "벨고바렌 저녁",
-        "Belgobaren Stockholm",
-        "Bryggargatan 12",
-        "벨기에식 소고기 맥주 스튜나 버거를 먹을 수 있어요. 25일 17:00~22:00 영업. 예약 권장.",
-        "도보 5–10분｜베테카텐 본점에서. 포토그라피스카에서 바로 오면 도보와 지하철 25–35분",
-        "walking",
-        "https://www.belgobaren.se/en/news/christmas-and-new-year",
-        "belgo"
+        "17:00 전후",
+        "미트볼 포 더 피플 · Meatballs for the People",
+        "Meatballs for the People Nytorgsgatan 30 Stockholm",
+        "Nytorgsgatan 30",
+        "소고기, 돼지고기, 무스 등 여러 미트볼을 고를 수 있어요. 25일 17:00~22:00 영업, 주방 21:00 마감. 저녁 2인 예약 권장.",
+        "지하철과 도보 25–35분｜T-Centralen → Medborgarplatsen 녹색선 · SL 7일권 사용. 사진 미술관에서 바로 가면 도보 20–30분",
+        "transit",
+        "https://meatball.se/book-a-table",
+        "meatballs"
       ]
     ]
   ],
@@ -1254,7 +1270,7 @@ const visitDetails={
   Hornstullsbastun:{duration:'90분',booking:'예약 완료'},
   'Stockholm City Hall':{booking:'예약 완료'},
   'Grand Hôtel Verandan Stockholm':{booking:'예약 후보'},
-  'Belgobaren Stockholm':{booking:'예약 권장'},
+  'Meatballs for the People Nytorgsgatan 30 Stockholm':{booking:'예약 권장'},
   'Brasserie Astoria Nybrogatan 15 Stockholm':{booking:'예약 권장'},
   'Restaurang Tradition Österlånggatan 1':{booking:'예약 후보'},
   'Pelikan Blekingegatan 40 Stockholm':{booking:'예약 후보'},
@@ -1288,12 +1304,12 @@ const dishes={
 };
 const menu=image=>dishes[image]?'<p class="dish"><strong>'+dishes[image].split(' | ')[0]+'</strong> · '+dishes[image].split(' | ')[1]+'</p>':'';
 const mealAlternatives={
-  '21':[[ 'Meatballs for the People','Nytorgsgatan 30','여러 종류의 미트볼을 비교하고 싶을 때 펠리칸 대신 들러요.','https://meatball.se/','meatballs']],
   '22':[['노포 1988','Valhallavägen 67','브라세리 아스토리아 대신 한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
-  '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']]
+  '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']],
+  '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
 const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro']);
-const dinnerImages=new Set(['garn','lunch','k25','tradition','pelikan','astoria','madam','verandan','belgo']);
+const dinnerImages=new Set(['garn','lunch','k25','tradition','pelikan','astoria','madam','verandan','meatballs']);
 const officeOptions={
   '21':[
   [
@@ -1341,7 +1357,7 @@ for(const card of document.querySelectorAll('[data-photo]')){
 }
 const walks={
   '20':[[1,3,4]],
-  '21':[[3,4,5,6,7,8],[8,9,10,11],[11,12,13,14],[15,16],[19,20]],
+  '21':[[3,4,5,6,7,8],[8,9,10,11],[11,12,13,14],[15,16],[17,18,19,20,21]],
   '22':[[1,2,3],[3,4,5,6,7]],
   '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
   '24':[[1,2,3]],
@@ -1354,7 +1370,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','빈티지숍과 빵집'],'22':['점심 → 바사 박물관','바사 박물관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','마리아토리에트 → 빈티지숍과 빵집'],'22':['점심 → 바사 박물관','바사 박물관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body"><h3>${name}</h3><p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -1378,13 +1394,13 @@ for(const [day,weekday,title,note,stops] of days){
     const [duration,path]=segment.split('｜');
     const transportTypes=duration.match(/공항급행|지하철|트램|버스|페리|통근열차|도보|대중교통/g) || [];
     const transportLabel=[...new Set(transportTypes)].join(' + ');
-    const from=image==='balue'?stops[7][2]:image==='madam'?stops[9][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='thrift')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
+    const from=image==='balue'?stops[7][2]:image==='madam'?stops[9][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='stadsmission')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),image==='madam'?'A · 도보 경로':transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
     <td><div class="place">${thumb}<div><h3>${name}</h3>${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
     ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
-    <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='belgo'?link('https://www.belgobaren.se/en/menus/a-la-carte','저녁 메뉴'):''}</div></td>
+    <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B · 도보 경로'):''}</td></tr>`;
   }).join('');
   itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p></div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
