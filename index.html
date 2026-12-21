@@ -58,6 +58,12 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 .place-category[data-category="카페"]{background:#eee4f5;color:#613f72}
 .place-category[data-category="공원"],.place-category[data-category="산책"]{background:#e4edd9;color:#38542f}
 .place-category[data-category="쇼핑"]{background:#dfeaf7;color:#254a75}
+.place-area{font-size:12px;color:#37625b;margin:4px 0 2px;overflow-wrap:anywhere}
+.area-guide{margin-top:8px}
+.area-guide dl{display:grid;gap:10px;margin:9px 0}
+.area-guide dt{font-size:13px;font-weight:700}
+.area-guide dd{margin:2px 0 0}
+@media print{.area-guide{display:none}}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -235,6 +241,11 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
+  "panda": [
+    "https://i0.wp.com/restaurangpanda.se/wp-content/uploads/2024/04/img_0091.jpeg?resize=2048%2C1366&ssl=1",
+    "https://restaurangpanda.se/",
+    "판다 중식당 · Restaurang Panda"
+  ],
   "stadsmission": [
     "https://www.stadsmissionen.se/sites/default/files/styles/799x799/public/2026-02/mariatorget.jpg?h=57024e64&itok=VZBet_yE",
     "https://www.stadsmissionen.se/butiker/second-hand-sodermalm-mariatorget-hornsgatan",
@@ -558,7 +569,7 @@ const days = [
   [
     "20",
     "일",
-    "감라스탄에서 맞는 첫 저녁",
+    "감라스탄 마켓과 첫 저녁",
     "입국이 늦어지면 짐부터 맡기고 광장으로 가요. 마켓은 23일에도 들를 수 있어요.",
     [
       [
@@ -571,7 +582,8 @@ const days = [
         "walking",
         "https://www.arlandaexpress.com/plan-your-journey",
         "air",
-        "교통"
+        "교통",
+        "arlanda"
       ],
       [
         "14:30~15:30 목표",
@@ -583,7 +595,8 @@ const days = [
         "transit",
         "https://sl.se/biljetter/sortiment-och-regler/periodbiljetter/7-dagarsbiljett",
         "station",
-        "교통"
+        "교통",
+        "city"
       ],
       [
         "16:00",
@@ -595,7 +608,8 @@ const days = [
         "walking",
         null,
         null,
-        "숙소"
+        "숙소",
+        "city"
       ],
       [
         "체크인 후",
@@ -607,19 +621,21 @@ const days = [
         "walking",
         "https://www.visitstockholm.com/events/christmas-market-in-old-town/next/",
         "market",
-        "시장"
+        "시장",
+        "gamla"
       ],
       [
         "저녁",
-        "트라디숀 · Tradition",
-        "Restaurang Tradition Österlånggatan 1",
-        "Österlånggatan 1",
-        "마켓을 둘러본 뒤 따뜻한 저녁을 먹어요.",
-        "도보 3–6분｜광장 → 외스테르롱가탄",
+        "판다 · Restaurang Panda",
+        "Restaurang Panda Vasagatan 12 Stockholm",
+        "Vasagatan 12",
+        "12/20에 실제로 들른 쉐라톤 근처 중식당이에요.",
+        "도보 3–5분｜쉐라톤에서 바사가탄 쪽으로",
         "walking",
-        "https://www.restaurangtradition.se/en/",
-        "tradition",
-        "식사"
+        "https://restaurangpanda.se/",
+        "panda",
+        "식사",
+        "city"
       ],
       [
         "저녁 후 · 선택",
@@ -631,7 +647,8 @@ const days = [
         "walking",
         null,
         null,
-        "운동"
+        "운동",
+        "city"
       ]
     ]
   ],
@@ -651,7 +668,8 @@ const days = [
         "walking",
         null,
         null,
-        "숙소"
+        "숙소",
+        "city"
       ],
       [
         "오전",
@@ -663,7 +681,8 @@ const days = [
         "transit",
         null,
         null,
-        "숙소"
+        "숙소",
+        "slussen"
       ],
       [
         "09:30 · 선택",
@@ -675,7 +694,8 @@ const days = [
         "transit",
         "https://vetekatten.se/en/",
         "fika",
-        "카페"
+        "카페",
+        "city"
       ],
       [
         "10:00",
@@ -687,7 +707,8 @@ const days = [
         "walking",
         "https://www.arket.com/sv-se/customer-service/store-locator/stockholm-biblioteksgatan/",
         "arket",
-        "쇼핑"
+        "쇼핑",
+        "bibliotek"
       ],
       [
         "11:00 전후",
@@ -699,7 +720,8 @@ const days = [
         "walking",
         "https://toteme.com/blogs/stores/biblioteksgatan-stockholm-1",
         "toteme",
-        "쇼핑"
+        "쇼핑",
+        "bibliotek"
       ],
       [
         "11:10 전후 · 선택",
@@ -711,7 +733,8 @@ const days = [
         "walking",
         "https://www.stoneisland.com/en-se/storelocator/sweden/stockholm",
         null,
-        "쇼핑"
+        "쇼핑",
+        "bibliotek"
       ],
       [
         "11:30 전후",
@@ -723,7 +746,8 @@ const days = [
         "walking",
         "https://www.ourlegacy.com/stores",
         "legacy",
-        "쇼핑"
+        "쇼핑",
+        "bibliotek"
       ],
       [
         "11:45 전후",
@@ -735,7 +759,8 @@ const days = [
         "walking",
         "https://hmgroup.com/about-us/contact-us/",
         "hm",
-        "오피스"
+        "오피스",
+        "city"
       ],
       [
         "12:00",
@@ -747,7 +772,8 @@ const days = [
         "walking",
         "https://www.spotify.com/se/about-us/contact/",
         "spot",
-        "오피스"
+        "오피스",
+        "city"
       ],
       [
         "12:10~12:45",
@@ -759,7 +785,8 @@ const days = [
         "walking",
         "https://www.gallerian.se/restaurang-cafe/regeringsgatan-21/",
         "lunch",
-        "식사"
+        "식사",
+        "city"
       ],
       [
         "12:50 · 선택",
@@ -771,7 +798,8 @@ const days = [
         "walking",
         "https://www.ikea.com/se/en/stores/stockholm-gallerian/",
         "ikea",
-        "쇼핑"
+        "쇼핑",
+        "city"
       ],
       [
         "13:10 · 피카",
@@ -783,7 +811,8 @@ const days = [
         "walking",
         "https://www.kmarkt.se/bokcafe/",
         "book",
-        "카페"
+        "카페",
+        "city"
       ],
       [
         "13:35",
@@ -795,7 +824,8 @@ const days = [
         "walking",
         "https://www.visitstockholm.com/o/humlegarden/",
         "parkKB",
-        "공원"
+        "공원",
+        "ostermalm"
       ],
       [
         "13:40~14:00",
@@ -807,7 +837,8 @@ const days = [
         "walking",
         "https://www.kb.se/besok-oss/oppettider.html",
         "library",
-        "도서관"
+        "도서관",
+        "ostermalm"
       ],
       [
         "14:10~14:55",
@@ -819,7 +850,8 @@ const days = [
         "walking",
         "https://www.morjas.com/se/casa-morjas/",
         "loaf",
-        "쇼핑"
+        "쇼핑",
+        "ostermalm"
       ],
       [
         "15:25 전후",
@@ -831,7 +863,8 @@ const days = [
         "transit",
         "https://www.acnestudios.com/se/en/stores/torsgatan",
         "archive",
-        "쇼핑"
+        "쇼핑",
+        "vasastan"
       ],
       [
         "15:45 · 선택",
@@ -843,7 +876,8 @@ const days = [
         "walking",
         "https://www.visitstockholm.com/o/thriftin/",
         "thrift",
-        "쇼핑"
+        "쇼핑",
+        "vasastan"
       ],
       [
         "16:30 전후",
@@ -855,7 +889,8 @@ const days = [
         "transit",
         "https://www.stadsmissionen.se/butiker/second-hand-sodermalm-mariatorget-hornsgatan",
         "stadsmission",
-        "쇼핑"
+        "쇼핑",
+        "mariatorget"
       ],
       [
         "스타드스미숀 후 · 택 1",
@@ -867,7 +902,8 @@ const days = [
         "walking",
         "https://www.broadwayandsons.com/pages/stores",
         "broadway",
-        "쇼핑"
+        "쇼핑",
+        "mariatorget"
       ],
       [
         "스타드스미숀 후 · 택 1",
@@ -879,7 +915,8 @@ const days = [
         "walking",
         "https://www.judits.se/kontakta-oss",
         "vintage",
-        "쇼핑"
+        "쇼핑",
+        "mariatorget"
       ],
       [
         "오후 · 선택",
@@ -891,7 +928,8 @@ const days = [
         "walking",
         "https://shop.beyondretro.com/pages/sv-kontakt",
         "beyond",
-        "쇼핑"
+        "쇼핑",
+        "zinkensdamm"
       ],
       [
         "오후 · 선택",
@@ -903,7 +941,8 @@ const days = [
         "walking",
         "https://svedjanbageri.se/kontakt",
         "svedjan",
-        "카페"
+        "카페",
+        "zinkensdamm"
       ],
       [
         "저녁",
@@ -915,7 +954,8 @@ const days = [
         "transit",
         "https://pelikan.se/en/",
         "pelikan",
-        "식사"
+        "식사",
+        "skanstull"
       ]
     ]
   ],
@@ -935,7 +975,8 @@ const days = [
         "transit",
         "https://parker.stockholm/bastu",
         "sauna",
-        "사우나"
+        "사우나",
+        "hornstull"
       ],
       [
         "12:20~13:15",
@@ -947,7 +988,8 @@ const days = [
         "transit",
         "https://www.kmarkt.se/garnisonen/",
         "garn",
-        "식사"
+        "식사",
+        "ostermalm"
       ],
       [
         "13:35 전후",
@@ -959,7 +1001,8 @@ const days = [
         "walking",
         null,
         "bridge",
-        "산책"
+        "산책",
+        "djurgarden"
       ],
       [
         "13:50~15:20",
@@ -971,7 +1014,8 @@ const days = [
         "walking",
         "https://www.vasamuseet.se/en/visit/getting-here",
         "vasa",
-        "전시"
+        "전시",
+        "djurgarden"
       ],
       [
         "15:45~16:25",
@@ -983,7 +1027,8 @@ const days = [
         "walking",
         "https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/",
         "design",
-        "쇼핑"
+        "쇼핑",
+        "ostermalm"
       ],
       [
         "16:25",
@@ -995,7 +1040,8 @@ const days = [
         "walking",
         "https://storabageriet.com/pages/menu",
         "stora",
-        "카페"
+        "카페",
+        "ostermalm"
       ],
       [
         "17:15 전후",
@@ -1007,7 +1053,8 @@ const days = [
         "walking",
         "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
         "ark",
-        "전시"
+        "전시",
+        "skeppsholmen"
       ],
       [
         "18:45 전후",
@@ -1019,7 +1066,8 @@ const days = [
         "walking",
         "https://www.brasserieastoria.se/en/",
         "astoria",
-        "식사"
+        "식사",
+        "ostermalm"
       ]
     ]
   ],
@@ -1039,7 +1087,8 @@ const days = [
         "transit",
         "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
         "hall",
-        "관광"
+        "관광",
+        "kungsholmen"
       ],
       [
         "11:30 전후",
@@ -1051,7 +1100,8 @@ const days = [
         "walking",
         "https://www.patagonia.com/stores/se/stockholm/kungsgatan-1/store_stockholm.html",
         "pat",
-        "쇼핑"
+        "쇼핑",
+        "kungsgatan"
       ],
       [
         "12:00 전후",
@@ -1063,7 +1113,8 @@ const days = [
         "walking",
         "https://www.haglofs.com/de/stores/stockholm",
         "haglofs",
-        "쇼핑"
+        "쇼핑",
+        "kungsgatan"
       ],
       [
         "12:15~12:45",
@@ -1075,7 +1126,8 @@ const days = [
         "walking",
         "https://www.naturkompaniet.se/butiker/stockholm-kungsgatan-26/",
         "outdoor",
-        "쇼핑"
+        "쇼핑",
+        "kungsgatan"
       ],
       [
         "12:50",
@@ -1087,7 +1139,8 @@ const days = [
         "walking",
         "https://houdinisportswear.com/en-na/pages/shops",
         "houdini",
-        "쇼핑"
+        "쇼핑",
+        "kungsgatan"
       ],
       [
         "12:25 또는 13:00",
@@ -1099,7 +1152,8 @@ const days = [
         "walking",
         "https://k25.nu/en/oppet/k25-oppettider/",
         "k25",
-        "식사"
+        "식사",
+        "kungsgatan"
       ],
       [
         "13:30~14:25 · 선택",
@@ -1111,7 +1165,8 @@ const days = [
         "walking",
         "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html",
         "palace",
-        "관광"
+        "관광",
+        "gamla"
       ],
       [
         "14:30",
@@ -1123,7 +1178,8 @@ const days = [
         "walking",
         "https://www.systembolaget.se/butiker-ombud/oppettider-helgdagar/",
         "market",
-        "시장"
+        "시장",
+        "gamla"
       ],
       [
         "A · 마켓 후",
@@ -1135,7 +1191,8 @@ const days = [
         "walking",
         "https://www.skeppsbrobageri.com/",
         "skeppsbro",
-        "카페"
+        "카페",
+        "gamla"
       ],
       [
         "A · 16:00",
@@ -1147,7 +1204,8 @@ const days = [
         "walking",
         "https://artikel2.se/second-hand-slussen/",
         "art",
-        "쇼핑"
+        "쇼핑",
+        "slussen"
       ],
       [
         "B · 15:50~16:50",
@@ -1159,7 +1217,8 @@ const days = [
         "transit",
         "https://www.instagram.com/baluestockholm/",
         "balue",
-        "카페"
+        "카페",
+        "soderEast"
       ],
       [
         "17:30 전후",
@@ -1171,7 +1230,8 @@ const days = [
         "walking",
         "https://madamsthlm.se/",
         "madam",
-        "식사"
+        "식사",
+        "medis"
       ]
     ]
   ],
@@ -1191,7 +1251,8 @@ const days = [
         "transit",
         "https://www.skansen.se/se-och-gora/hogtider-traditioner/julafton/",
         "christmas",
-        "관광"
+        "관광",
+        "djurgarden"
       ],
       [
         "15:00 전후",
@@ -1203,7 +1264,8 @@ const days = [
         "transit",
         "https://stockholmsjul.se/english",
         "park",
-        "공원"
+        "공원",
+        "kungstradgarden"
       ],
       [
         "15:30 · 선택",
@@ -1215,7 +1277,8 @@ const days = [
         "walking",
         "https://www.volvocars.com/se/l/studios/stockholm/",
         "volvo",
-        "전시"
+        "전시",
+        "kungstradgarden"
       ],
       [
         "19:30",
@@ -1227,7 +1290,8 @@ const days = [
         "walking",
         "https://grandhotel.se/en/christmas-buffet-veranda",
         "verandan",
-        "식사"
+        "식사",
+        "blasieholmen"
       ]
     ]
   ],
@@ -1247,7 +1311,8 @@ const days = [
         "walking",
         "https://www.visitstockholm.com/o/ivar-los-park/",
         "ivar",
-        "공원"
+        "공원",
+        "mariaberget"
       ],
       [
         "공원에서 이어서",
@@ -1259,7 +1324,8 @@ const days = [
         "walking",
         "https://www.visitstockholm.com/o/monteliusvagen/",
         "view",
-        "산책"
+        "산책",
+        "mariaberget"
       ],
       [
         "11:00 이후",
@@ -1271,7 +1337,8 @@ const days = [
         "walking",
         "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
         "photo",
-        "전시"
+        "전시",
+        "stadsgard"
       ],
       [
         "15:30 전후 · 선택",
@@ -1283,7 +1350,8 @@ const days = [
         "transit",
         "https://vetekatten.se/butiker-konditorier/",
         "fika",
-        "카페"
+        "카페",
+        "city"
       ],
       [
         "17:00 전후",
@@ -1295,7 +1363,8 @@ const days = [
         "transit",
         "https://meatball.se/book-a-table",
         "meatballs",
-        "식사"
+        "식사",
+        "nytorget"
       ]
     ]
   ],
@@ -1315,7 +1384,8 @@ const days = [
         "walking",
         null,
         null,
-        "숙소"
+        "숙소",
+        "slussen"
       ],
       [
         "11:10~11:35",
@@ -1327,7 +1397,8 @@ const days = [
         "transit",
         "https://www.arlandaexpress.com/plan-your-journey",
         "station",
-        "교통"
+        "교통",
+        "city"
       ],
       [
         "11:30~12:00 목표",
@@ -1339,7 +1410,8 @@ const days = [
         "transit",
         "https://www.swedavia.com/arlanda/when-should-i-be-at-the-airport/",
         "air",
-        "교통"
+        "교통",
+        "arlanda"
       ]
     ]
   ]
@@ -1359,6 +1431,7 @@ const visitDetails={
   'Madam Tjärhovsgatan 5 Stockholm':{booking:'예약 후보'}
 };
 const dishes={
+ panda:'중식 | 만두와 볶음 요리',
  tradition:'스웨덴 가정식 | 미트볼과 감자 퓌레, 링곤베리 잼',
  fika:'스웨덴 제과점 | 카다멈 번, 시나몬 번과 커피',
  lunch:'유럽식 비스트로 | 해산물 스튜, 미트볼, 그날의 점심 정식',
@@ -1386,12 +1459,13 @@ const dishes={
 };
 const menu=image=>dishes[image]?'<p class="dish"><strong>'+dishes[image].split(' | ')[0]+'</strong> · '+dishes[image].split(' | ')[1]+'</p>':'';
 const mealAlternatives={
+  '20':[['트라디숀 · Tradition','Österlånggatan 1','감라스탄의 스웨덴 가정식 식당. 미트볼과 감자 퓌레가 대표 메뉴예요.','https://www.restaurangtradition.se/en/','tradition']],
   '22':[['노포 1988','Valhallavägen 67','브라세리 아스토리아 대신 한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
   '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']],
   '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
 const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro']);
-const dinnerImages=new Set(['garn','lunch','k25','tradition','pelikan','astoria','madam','verandan','meatballs']);
+const dinnerImages=new Set(['garn','lunch','k25','panda','pelikan','astoria','madam','verandan','meatballs']);
 const officeOptions={
   '21':[
   [
@@ -1426,20 +1500,139 @@ function optionCards(options){
   return options?.map(([name,address,note,query,source,category])=>{const image={'Hötorgshallen · Sergelgatan 29':'fish','Hamngatan 37':'vetegal','Elektrogatan 2, Solna':'solna','Rosendalsvägen 38':'rose','Östermalmstorg':'saluhall'}[address];return `<article class="stop">${photoFigure(pictures[image])}<div class="body">${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`}).join('');
 }
 
+const areas = {
+  "arlanda": [
+    "알란다",
+    "Arlanda",
+    "여기는 스톡홀름으로 들어오는 관문인 알란다 공항이에요."
+  ],
+  "city": [
+    "노르말름 도심",
+    "Norrmalm · City",
+    "여기는 스톡홀름 중심가인 노르말름이에요. 중앙역과 백화점, 회사 사무실이 가까이 모여 있어요."
+  ],
+  "gamla": [
+    "감라스탄",
+    "Gamla stan",
+    "여기는 스톡홀름 구시가지예요. 좁은 돌길을 따라 걷다 보면 왕궁과 오래된 광장, 작은 가게들이 나와요."
+  ],
+  "slussen": [
+    "쇠데르말름 · 슬루센·모세바케",
+    "Södermalm · Slussen · Mosebacke",
+    "여기는 구시가지에서 다리를 건너 쇠데르말름으로 들어오는 슬루센 쪽이에요. 언덕을 오르면 모세바케 광장과 물가 전망이 나와요."
+  ],
+  "bibliotek": [
+    "비블리오테크스탄",
+    "Bibliotekstan",
+    "여기는 스투레플란과 노르말름스토리 사이 쇼핑 구역이에요. 아르켓과 토템처럼 스웨덴 패션 브랜드가 몇 블록 안에 모여 있어요."
+  ],
+  "ostermalm": [
+    "외스테르말름",
+    "Östermalm",
+    "여기는 외스테르말름이에요. 훔레고르덴 공원과 왕립도서관, 디자인 매장과 오래된 식품 시장이 있는 동네예요."
+  ],
+  "vasastan": [
+    "바사스탄 · 상트 에릭스플란",
+    "Vasastan · S:t Eriksplan",
+    "여기는 도심 북쪽 주거 동네 바사스탄이에요. 상트 에릭스플란역 주변 로르스트란스가탄에 작은 카페와 가게들이 이어져요."
+  ],
+  "mariatorget": [
+    "쇠데르말름 · 마리아토리에트",
+    "Södermalm · Mariatorget",
+    "여기는 쇠데르말름의 마리아토리에트 쪽이에요. 혼스가탄을 따라 동네 세컨드핸드 가게들을 걸어서 둘러볼 수 있어요."
+  ],
+  "zinkensdamm": [
+    "쇠데르말름 · 진켄스담",
+    "Södermalm · Zinkensdamm",
+    "여기는 혼스가탄 서쪽의 진켄스담 쪽이에요. 골목 안에서 빈티지숍과 동네 빵집을 같이 만날 수 있어요."
+  ],
+  "skanstull": [
+    "쇠데르말름 · 스칸스툴",
+    "Södermalm · Skanstull",
+    "여기는 쇠데르말름 남쪽 스칸스툴 쪽이에요. 주택가 골목에 펠리칸 같은 오래된 동네 식당이 있어요."
+  ],
+  "hornstull": [
+    "쇠데르말름 · 혼스툴",
+    "Södermalm · Hornstull",
+    "여기는 쇠데르말름 서쪽 혼스툴이에요. 물가 산책길을 따라 걷다 보면 수상 사우나가 나와요."
+  ],
+  "djurgarden": [
+    "유르고르덴",
+    "Djurgården",
+    "여기는 공원과 박물관이 모여 있는 유르고르덴 섬이에요. 바사호 박물관과 스칸센이 같은 섬에 있어요."
+  ],
+  "skeppsholmen": [
+    "셉스홀멘",
+    "Skeppsholmen",
+    "여기는 도심에서 다리 하나를 건너오는 셉스홀멘 섬이에요. 현대미술관과 건축·디자인 전시 공간 ArkDes가 나란히 있어요."
+  ],
+  "kungsholmen": [
+    "쿵스홀멘",
+    "Kungsholmen",
+    "여기는 도심 서쪽 쿵스홀멘이에요. 섬 동쪽 끝 물가에 노벨상 만찬이 열리는 시청사가 있어요."
+  ],
+  "kungsgatan": [
+    "쿵스가탄",
+    "Kungsgatan",
+    "여기는 도심을 가로지르는 쿵스가탄이에요. 우리가 들르는 구간에는 아웃도어 매장과 푸드홀이 걸어서 갈 만한 거리에 있어요."
+  ],
+  "soderEast": [
+    "쇠데르말름 동쪽",
+    "Östra Södermalm",
+    "여기는 쇠데르말름 동쪽 주택가예요. 골목 안쪽에 벨류처럼 조용히 쉬기 좋은 작은 카페들이 있어요."
+  ],
+  "medis": [
+    "쇠데르말름 · 메드보리아르플라첸",
+    "Södermalm · Medborgarplatsen",
+    "여기는 쇠데르말름의 메드보리아르플라첸 주변이에요. 광장에서 골목으로 들어가면 식당들이 이어져요."
+  ],
+  "kungstradgarden": [
+    "노르말름 · 쿵스트레드고르덴",
+    "Norrmalm · Kungsträdgården",
+    "여기는 도심 한가운데 있는 ‘왕의 정원’이에요. 겨울엔 스케이트장과 크리스마스 조명을 같이 볼 수 있어요."
+  ],
+  "blasieholmen": [
+    "노르말름 · 블라시에홀멘",
+    "Norrmalm · Blasieholmen",
+    "여기는 그랜드 호텔과 국립미술관이 있는 블라시에홀멘 물가예요. 맞은편으로 감라스탄과 왕궁이 보여요."
+  ],
+  "mariaberget": [
+    "쇠데르말름 · 마리아베리에트",
+    "Södermalm · Mariaberget",
+    "여기는 쇠데르말름 북쪽 언덕이에요. 몬텔리우스베겐 전망길에서 시청사와 구시가지를 한눈에 볼 수 있어요."
+  ],
+  "stadsgard": [
+    "쇠데르말름 · 스타스고르스함넨",
+    "Södermalm · Stadsgårdshamnen",
+    "여기는 쇠데르말름 북쪽 항구예요. 물가의 옛 세관 건물에 사진 미술관 포토그라피스카가 있어요."
+  ],
+  "nytorget": [
+    "쇠데르말름 · 니토리에트",
+    "Södermalm · Nytorget",
+    "여기는 쇠데르말름의 니토리에트 광장 근처예요. 소포(SoFo)라고 부르는 구역으로, 작은 식당과 카페, 빈티지 가게가 모여 있어요."
+  ]
+};
+const areaName=([name,swedish])=>`${name} <span lang="sv">(${swedish})</span>`;
+const placeArea=key=>`<p class="place-area">${areaName(areas[key])}</p>`;
+function filmingNotes(stops){
+  const areaKeys=[...new Set(stops.map(row=>row[10]))];
+  const lines=areaKeys.map(key=>`<div><dt>${areaName(areas[key])}</dt><dd>${areas[key][2]}</dd></div>`).join('');
+  return `<details class="area-guide"><summary>촬영용 동네 소개</summary><dl>${lines}</dl><a href="https://www.visitstockholm.com/stockholms-districts/" target="_blank" rel="noopener noreferrer">스톡홀름 관광청 동네 안내 ↗</a></details>`;
+}
 const placeHeading=(name,category)=>`<div class="place-heading"><h3>${name}</h3><span class="place-category" data-category="${category}">${category}</span></div>`;
 const localRecommendation='<span class="badge local-recommendation">스웨덴 현지 추천</span>';
 const localRecommendationImages=new Set(['market','palace','fika','svedjan','stora','astoria','ark','skeppsbro','saluhall']);
 const recommendationFor=image=>localRecommendationImages.has(image)?localRecommendation:'';
 const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" referrerpolicy="no-referrer" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
-function indexCard(day,name,address,query,source,image,category){
-  return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p>${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
+function indexCard(day,name,address,query,source,image,category,area){
+  return `<article class="stop">${photoFigure(pictures[image],source||pin(query))}<div class="body"><p class="time">12/${day}</p>${placeHeading(name,category)}${placeArea(area)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`;
 }
 for(const card of document.querySelectorAll('[data-photo]')){
   card.insertAdjacentHTML('afterbegin',photoFigure(pictures[card.dataset.photo]));
   if(card.hasAttribute('data-local-recommendation'))card.querySelector('.place-heading').insertAdjacentHTML('afterend',localRecommendation);
 }
 const walks={
-  '20':[[1,3,4]],
+  '20':[[2,3,4]],
   '21':[[3,4,5,6,7,8],[8,9,10,11],[11,12,13,14],[15,16],[17,18,19,20,21]],
   '22':[[1,2,3],[3,4,5,6,7]],
   '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
@@ -1453,7 +1646,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['중앙역 → 감라스탄'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','마리아토리에트 → 빈티지숍과 빵집'],'22':['점심 → 바사 박물관','바사 박물관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['패션 매장','점심 → 서점','공원 → 왕립도서관 → 로퍼','바사스탄','마리아토리에트 → 빈티지숍과 빵집'],'22':['점심 → 바사 박물관','바사 박물관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -1463,10 +1656,10 @@ for(const [day,weekday,title,note,stops] of days){
   for(const [title,content] of [['점심과 오피스',officeCards],['산책·전시·도서관',cultureCards],['다른 식당',alternatives]]){
     if(content) document.querySelector('#options').insertAdjacentHTML('beforeend','<details><summary>12/'+day+' · '+title+'</summary>'+(content===officeCards?officeNote:'')+content+'</details>');
   }
-  const cards=stops.map(([time,name,query,address,why,segment,mode,source,image,category],i)=>{
+  const cards=stops.map(([time,name,query,address,why,segment,mode,source,image,category,area],i)=>{
     const index=fikaImages.has(image)?'#fika-index':dinnerImages.has(image)?'#dining-index':null;
     if(index){
-      document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image,category));
+      document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image,category,area));
     }
     const details=visitDetails[query];
     const near=name==='숙소 헬스장';
@@ -1477,16 +1670,16 @@ for(const [day,weekday,title,note,stops] of days){
     const [duration,path]=segment.split('｜');
     const transportTypes=duration.match(/공항급행|지하철|트램|버스|페리|통근열차|도보|대중교통/g) || [];
     const transportLabel=[...new Set(transportTypes)].join(' + ');
-    const from=image==='balue'?stops[7][2]:image==='madam'?stops[9][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='stadsmission')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
+    const from=image==='panda'?stops[2][2]:image==='balue'?stops[7][2]:image==='madam'?stops[9][2]:image==='archive'?'Myrqvist Jakobsbergsgatan 17 Stockholm':day==='21'&&image==='vintage'?stops.find(row=>row[8]==='stadsmission')[2]:i?stops[i-1][2]:['22','23','24','25'].includes(day)?'Slussen Stockholm':null;
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),image==='madam'?'A · 도보 경로':transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
-    <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
+    <td><div class="place">${thumb}<div>${placeHeading(name,category)}${placeArea(area)}${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
     ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
     <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${name==='쇠데르말름 숙소 이동'?link(directions(query,'walking','Slussen tunnelbana Götgatan Hökens gata, Stockholm'),'Slussen 출구에서 도보'):''}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B · 도보 경로'):''}</td></tr>`;
   }).join('');
-  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p></div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
+  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p>${filmingNotes(stops)}</div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
 }
 const buttons=[...nav.querySelectorAll('button')];
 const one=document.querySelector('#one'),all=document.querySelector('#all');
