@@ -64,6 +64,13 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 .area-guide dt{font-size:13px;font-weight:700}
 .area-guide dd{margin:2px 0 0}
 @media print{.area-guide{display:none}}
+#itinerary .area-row th{width:auto;background:#e1ece7;color:#214952;padding:10px 16px;font-size:14px;overflow-wrap:anywhere}
+#itinerary .area-row span{font-weight:500;color:#45645d}
+@media(max-width:700px){
+  #itinerary .area-row{display:block;margin:18px 0 6px;border:0;border-radius:7px}
+  #itinerary .area-row th{display:block;padding:8px 11px}
+  #itinerary .area-row + tr{margin-top:7px}
+}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -106,7 +113,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <aside><h2>동네 위치</h2><dl><dt>북쪽 · 노르말름과 외스테르말름</dt><dd>중앙역, 아르켓, 아웃도어 거리, 로퍼</dd><dt>가운데 · 감라스탄</dt><dd>구시가지와 크리스마스 마켓</dd><dt>남쪽 · 쇠데르말름</dt><dd>빈티지 거리, 수상 사우나, 사진 미술관</dd><dt>동쪽 · 유르고르덴</dt><dd>바사 박물관과 스칸센</dd></dl><a href="https://www.openstreetmap.org/#map=14/59.3228/18.0750">실제 지도 크게 열기</a></aside></section>
 </section>
 <section class="day" id="stay-guide" role="tabpanel" hidden><header class="dayhead"><div><h2>숙소와 장보기</h2><p class="muted">12/20 체크인 · 12/26 체크아웃 · 두 명 · 6박</p></div></header>
-<article class="stop no-photo"><div class="body">
+<article class="stop" data-photo="sheraton"><div class="body">
 <p class="time">12/20 · 알란다 공항 → 쉐라톤</p>
 <div class="place-heading"><h3>Sheraton Stockholm Hotel</h3><span class="place-category" data-category="숙소">숙소</span></div>
 <p class="muted">Tegelbacken 6, 101 23 Stockholm · 체크인 16:00</p>
@@ -242,9 +249,14 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 <script>
 const pictures = {
   "panda": [
-    "https://i0.wp.com/restaurangpanda.se/wp-content/uploads/2024/04/img_0091.jpeg?resize=2048%2C1366&ssl=1",
-    "https://restaurangpanda.se/",
-    "판다 중식당 · Restaurang Panda"
+    "assets/photos/panda-dinner-2026-12-20.jpg",
+    "assets/photos/panda-dinner-2026-12-20.jpg",
+    "판다에서 먹은 저녁 · 여행 사진"
+  ],
+  "sheraton": [
+    "assets/photos/sheraton-stockholm-2026-12-20.jpg",
+    "assets/photos/sheraton-stockholm-2026-12-20.jpg",
+    "쉐라톤 스톡홀름 호텔 외관 · 여행 사진"
   ],
   "stadsmission": [
     "https://www.stadsmissionen.se/sites/default/files/styles/799x799/public/2026-02/mariatorget.jpg?h=57024e64&itok=VZBet_yE",
@@ -607,7 +619,7 @@ const days = [
         "도보 5–15분｜중앙역에서 숙소까지",
         "walking",
         null,
-        null,
+        "sheraton",
         "숙소",
         "city"
       ],
@@ -667,7 +679,7 @@ const days = [
         "숙소에서 시작",
         "walking",
         null,
-        null,
+        "sheraton",
         "숙소",
         "city"
       ],
@@ -1504,120 +1516,120 @@ const areas = {
   "arlanda": [
     "알란다",
     "Arlanda",
-    "여기는 스톡홀름으로 들어오는 관문인 알란다 공항이에요."
+    "스톡홀름으로 들어오는 국제공항."
   ],
   "city": [
     "노르말름 도심",
     "Norrmalm · City",
-    "여기는 스톡홀름 중심가인 노르말름이에요. 중앙역과 백화점, 회사 사무실이 가까이 모여 있어요."
+    "스톡홀름 중앙역, 백화점과 회사 사무실이 모인 도심."
   ],
   "gamla": [
     "감라스탄",
     "Gamla stan",
-    "여기는 스톡홀름 구시가지예요. 좁은 돌길을 따라 걷다 보면 왕궁과 오래된 광장, 작은 가게들이 나와요."
+    "왕궁과 오래된 광장, 돌길 골목이 이어지는 스톡홀름 구시가지."
   ],
   "slussen": [
     "쇠데르말름 · 슬루센·모세바케",
     "Södermalm · Slussen · Mosebacke",
-    "여기는 구시가지에서 다리를 건너 쇠데르말름으로 들어오는 슬루센 쪽이에요. 언덕을 오르면 모세바케 광장과 물가 전망이 나와요."
+    "구시가지와 쇠데르말름을 잇는 교통 거점. 언덕 위에 모세바케 광장이 있어요."
   ],
   "bibliotek": [
     "비블리오테크스탄",
     "Bibliotekstan",
-    "여기는 스투레플란과 노르말름스토리 사이 쇼핑 구역이에요. 아르켓과 토템처럼 스웨덴 패션 브랜드가 몇 블록 안에 모여 있어요."
+    "스투레플란과 노르말름스토리 사이에 아르켓과 토템 등 스웨덴 패션 매장이 모여 있어요."
   ],
   "ostermalm": [
     "외스테르말름",
     "Östermalm",
-    "여기는 외스테르말름이에요. 훔레고르덴 공원과 왕립도서관, 디자인 매장과 오래된 식품 시장이 있는 동네예요."
+    "훔레고르덴 공원, 왕립도서관, 디자인 매장과 오래된 식품 시장이 있는 동네."
   ],
   "vasastan": [
     "바사스탄 · 상트 에릭스플란",
     "Vasastan · S:t Eriksplan",
-    "여기는 도심 북쪽 주거 동네 바사스탄이에요. 상트 에릭스플란역 주변 로르스트란스가탄에 작은 카페와 가게들이 이어져요."
+    "도심 북쪽 주거 지역. 상트 에릭스플란역 주변 로르스트란스가탄에 작은 카페와 가게들이 이어져요."
   ],
   "mariatorget": [
     "쇠데르말름 · 마리아토리에트",
     "Södermalm · Mariatorget",
-    "여기는 쇠데르말름의 마리아토리에트 쪽이에요. 혼스가탄을 따라 동네 세컨드핸드 가게들을 걸어서 둘러볼 수 있어요."
+    "마리아토리에트에서 혼스가탄을 따라 여러 세컨드핸드 가게를 걸어서 둘러볼 수 있어요."
   ],
   "zinkensdamm": [
     "쇠데르말름 · 진켄스담",
     "Södermalm · Zinkensdamm",
-    "여기는 혼스가탄 서쪽의 진켄스담 쪽이에요. 골목 안에서 빈티지숍과 동네 빵집을 같이 만날 수 있어요."
+    "혼스가탄 서쪽의 주거 지역. 골목에 빈티지숍과 동네 빵집이 있어요."
   ],
   "skanstull": [
     "쇠데르말름 · 스칸스툴",
     "Södermalm · Skanstull",
-    "여기는 쇠데르말름 남쪽 스칸스툴 쪽이에요. 주택가 골목에 펠리칸 같은 오래된 동네 식당이 있어요."
+    "쇠데르말름 남쪽의 주거·상업 지역. 펠리칸 같은 오래된 동네 식당이 있어요."
   ],
   "hornstull": [
     "쇠데르말름 · 혼스툴",
     "Södermalm · Hornstull",
-    "여기는 쇠데르말름 서쪽 혼스툴이에요. 물가 산책길을 따라 걷다 보면 수상 사우나가 나와요."
+    "쇠데르말름 서쪽의 물가 산책길과 수상 사우나가 있는 동네."
   ],
   "djurgarden": [
     "유르고르덴",
     "Djurgården",
-    "여기는 공원과 박물관이 모여 있는 유르고르덴 섬이에요. 바사호 박물관과 스칸센이 같은 섬에 있어요."
+    "공원과 박물관이 모인 섬. 바사 박물관과 스칸센이 여기에 있어요."
   ],
   "skeppsholmen": [
     "셉스홀멘",
     "Skeppsholmen",
-    "여기는 도심에서 다리 하나를 건너오는 셉스홀멘 섬이에요. 현대미술관과 건축·디자인 전시 공간 ArkDes가 나란히 있어요."
+    "현대미술관과 건축·디자인 전시 공간 ArkDes가 나란히 있는 섬."
   ],
   "kungsholmen": [
     "쿵스홀멘",
     "Kungsholmen",
-    "여기는 도심 서쪽 쿵스홀멘이에요. 섬 동쪽 끝 물가에 노벨상 만찬이 열리는 시청사가 있어요."
+    "스톡홀름 도심 서쪽의 섬. 동쪽 끝 물가에 노벨상 만찬이 열리는 시청사가 있어요."
   ],
   "kungsgatan": [
     "쿵스가탄",
     "Kungsgatan",
-    "여기는 도심을 가로지르는 쿵스가탄이에요. 우리가 들르는 구간에는 아웃도어 매장과 푸드홀이 걸어서 갈 만한 거리에 있어요."
+    "스톡홀름 도심을 가로지르는 거리. 아웃도어 매장과 푸드홀을 걸어서 둘러보기 좋아요."
   ],
   "soderEast": [
     "쇠데르말름 동쪽",
     "Östra Södermalm",
-    "여기는 쇠데르말름 동쪽 주택가예요. 골목 안쪽에 벨류처럼 조용히 쉬기 좋은 작은 카페들이 있어요."
+    "쇠데르말름 동쪽 주택가. 골목 안쪽에 벨류 같은 작은 카페가 있어요."
   ],
   "medis": [
     "쇠데르말름 · 메드보리아르플라첸",
     "Södermalm · Medborgarplatsen",
-    "여기는 쇠데르말름의 메드보리아르플라첸 주변이에요. 광장에서 골목으로 들어가면 식당들이 이어져요."
+    "쇠데르말름의 메드보리아르플라첸 광장 주변. 광장에서 골목으로 들어가면 식당들이 이어져요."
   ],
   "kungstradgarden": [
     "노르말름 · 쿵스트레드고르덴",
     "Norrmalm · Kungsträdgården",
-    "여기는 도심 한가운데 있는 ‘왕의 정원’이에요. 겨울엔 스케이트장과 크리스마스 조명을 같이 볼 수 있어요."
+    "도심 한가운데 있는 ‘왕의 정원’. 겨울에는 스케이트장과 크리스마스 조명을 볼 수 있어요."
   ],
   "blasieholmen": [
     "노르말름 · 블라시에홀멘",
     "Norrmalm · Blasieholmen",
-    "여기는 그랜드 호텔과 국립미술관이 있는 블라시에홀멘 물가예요. 맞은편으로 감라스탄과 왕궁이 보여요."
+    "그랜드 호텔과 국립미술관이 있는 물가. 맞은편으로 감라스탄과 왕궁이 보여요."
   ],
   "mariaberget": [
     "쇠데르말름 · 마리아베리에트",
     "Södermalm · Mariaberget",
-    "여기는 쇠데르말름 북쪽 언덕이에요. 몬텔리우스베겐 전망길에서 시청사와 구시가지를 한눈에 볼 수 있어요."
+    "쇠데르말름 북쪽 언덕. 몬텔리우스베겐 전망길에서 시청사와 구시가지를 볼 수 있어요."
   ],
   "stadsgard": [
     "쇠데르말름 · 스타스고르스함넨",
     "Södermalm · Stadsgårdshamnen",
-    "여기는 쇠데르말름 북쪽 항구예요. 물가의 옛 세관 건물에 사진 미술관 포토그라피스카가 있어요."
+    "쇠데르말름 북쪽 항구. 옛 세관 건물에 사진 미술관 포토그라피스카가 있어요."
   ],
   "nytorget": [
     "쇠데르말름 · 니토리에트",
     "Södermalm · Nytorget",
-    "여기는 쇠데르말름의 니토리에트 광장 근처예요. 소포(SoFo)라고 부르는 구역으로, 작은 식당과 카페, 빈티지 가게가 모여 있어요."
+    "소포(SoFo)의 니토리에트 광장 주변. 작은 식당과 카페, 빈티지 가게가 모여 있어요."
   ]
 };
 const areaName=([name,swedish])=>`${name} <span lang="sv">(${swedish})</span>`;
 const placeArea=key=>`<p class="place-area">${areaName(areas[key])}</p>`;
-function filmingNotes(stops){
+function neighborhoodGuide(stops){
   const areaKeys=[...new Set(stops.map(row=>row[10]))];
   const lines=areaKeys.map(key=>`<div><dt>${areaName(areas[key])}</dt><dd>${areas[key][2]}</dd></div>`).join('');
-  return `<details class="area-guide"><summary>촬영용 동네 소개</summary><dl>${lines}</dl><a href="https://www.visitstockholm.com/stockholms-districts/" target="_blank" rel="noopener noreferrer">스톡홀름 관광청 동네 안내 ↗</a></details>`;
+  return `<details class="area-guide"><summary>동네 안내</summary><dl>${lines}</dl><a href="https://www.visitstockholm.com/stockholms-districts/" target="_blank" rel="noopener noreferrer">스톡홀름 관광청 동네 안내 ↗</a></details>`;
 }
 const placeHeading=(name,category)=>`<div class="place-heading"><h3>${name}</h3><span class="place-category" data-category="${category}">${category}</span></div>`;
 const localRecommendation='<span class="badge local-recommendation">스웨덴 현지 추천</span>';
@@ -1674,12 +1686,19 @@ for(const [day,weekday,title,note,stops] of days){
     const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),image==='madam'?'A · 도보 경로':transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
-    <td><div class="place">${thumb}<div>${placeHeading(name,category)}${placeArea(area)}${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
+    <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(pin(query),label+' ↗','address')}${recommendationFor(image)}</div></div>
     ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
     <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(pin(query),near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${name==='쇠데르말름 숙소 이동'?link(directions(query,'walking','Slussen tunnelbana Götgatan Hökens gata, Stockholm'),'Slussen 출구에서 도보'):''}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B · 도보 경로'):''}</td></tr>`;
-  }).join('');
-  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p>${filmingNotes(stops)}</div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead><tbody>${cards}</tbody></table></section>`);
+  });
+  const groups=[];
+  for(const [index,stop] of stops.entries()){
+    const area=stop[10];
+    if(groups.at(-1)?.area!==area)groups.push({area,rows:[]});
+    groups.at(-1).rows.push(cards[index]);
+  }
+  const groupedCards=groups.map(({area,rows})=>`<tbody class="itinerary-area"><tr class="area-row"><th scope="rowgroup" colspan="3">${areaName(areas[area])}</th></tr>${rows.join('')}</tbody>`).join('');
+  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p>${neighborhoodGuide(stops)}</div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead>${groupedCards}</table></section>`);
 }
 const buttons=[...nav.querySelectorAll('button')];
 const one=document.querySelector('#one'),all=document.querySelector('#all');
