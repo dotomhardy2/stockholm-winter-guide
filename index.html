@@ -71,6 +71,18 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
   #itinerary .area-row th{display:block;padding:8px 11px}
   #itinerary .area-row + tr{margin-top:7px}
 }
+.area-map-panel{margin-top:8px}
+#itinerary .area-row th{scroll-margin-top:var(--bar,150px)}
+.area-map-panel[open]{margin-bottom:10px}
+.area-map-view{height:clamp(240px,44vh,380px);margin-top:10px;background:#e6eeeb;border-radius:8px}
+.area-map-legend{display:flex;flex-wrap:wrap;gap:6px 12px;padding:0;list-style:none;margin:11px 0}
+.area-map-legend a{display:inline-flex;align-items:baseline;gap:4px;text-decoration:none}
+.area-map-legend a:hover{text-decoration:underline}
+.area-number{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;padding:1px 5px;margin-right:5px;border-radius:6px;background:#245c52;color:white;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.area-map-pin{background:#245c52;color:#fff;border:2px solid white;border-radius:15px;text-align:center;line-height:24px;font-size:12px;font-weight:700;box-shadow:0 1px 4px #18352e8a;white-space:nowrap;box-sizing:border-box}
+.area-map-panel .area-map-view .leaflet-popup-content a{display:inline-block;margin:4px 8px 0 0}
+.area-map-panel .area-map-view button{background:white;color:#214952;padding:5px 8px;box-shadow:0 1px 4px #18352e55}
+@media print{.area-map-panel{display:none}}
 </style></head><body>
 <header class="hero">
   <div class="hero-inner">
@@ -80,7 +92,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
       <p class="hero-flights">스톡홀름에서 보내는 6박 7일</p>
 
     </section>
-    <figure><a class="photo-link hero-photo-link" href="#trip-plan"><img alt="스톡홀름 시청사와 겨울 물가 · 일정 보기" src="https://start.stockholm/optimized/large/globalassets/start/stadshuset-stockholm-vinter.jpg" fetchpriority="high"></a><figcaption><a href="https://start.stockholm/">사진 · 스톡홀름시</a></figcaption></figure>
+    <figure><a class="photo-link hero-photo-link" href="#trip-plan"><img alt="해 질 무렵 스톡홀름 바사브론에서 바라본 거리 · 일정 보기" src="assets/photos/stockholm-vasabron-cover.jpg" fetchpriority="high"></a><figcaption>스톡홀름 바사브론 (Vasabron) · 여행 사진</figcaption></figure>
   </div>
 </header>
 <dialog aria-label="장소 사진"><button aria-label="닫기">×</button><img referrerpolicy="no-referrer" alt=""><a target="_blank" rel="noopener"></a></dialog><main class="wrap">
@@ -1625,6 +1637,186 @@ const areas = {
   ]
 };
 const areaName=([name,swedish])=>`${name} <span lang="sv">(${swedish})</span>`;
+
+const areaCoordinates = {
+  "arlanda": [
+    59.649,
+    17.929
+  ],
+  "city": [
+    59.331,
+    18.061
+  ],
+  "gamla": [
+    59.325,
+    18.071
+  ],
+  "slussen": [
+    59.319,
+    18.071
+  ],
+  "bibliotek": [
+    59.334,
+    18.073
+  ],
+  "ostermalm": [
+    59.337,
+    18.079
+  ],
+  "vasastan": [
+    59.34,
+    18.035
+  ],
+  "mariatorget": [
+    59.318,
+    18.063
+  ],
+  "zinkensdamm": [
+    59.317,
+    18.051
+  ],
+  "skanstull": [
+    59.309,
+    18.076
+  ],
+  "hornstull": [
+    59.316,
+    18.034
+  ],
+  "djurgarden": [
+    59.327,
+    18.096
+  ],
+  "skeppsholmen": [
+    59.326,
+    18.084
+  ],
+  "kungsholmen": [
+    59.327,
+    18.054
+  ],
+  "kungsgatan": [
+    59.336,
+    18.066
+  ],
+  "soderEast": [
+    59.313,
+    18.1
+  ],
+  "medis": [
+    59.314,
+    18.073
+  ],
+  "kungstradgarden": [
+    59.331,
+    18.073
+  ],
+  "blasieholmen": [
+    59.329,
+    18.078
+  ],
+  "mariaberget": [
+    59.32,
+    18.062
+  ],
+  "stadsgard": [
+    59.318,
+    18.085
+  ],
+  "nytorget": [
+    59.312,
+    18.083
+  ]
+};
+const areaNumber=index=>`<span class="area-number">${index+1}</span>`;
+const areaId=(day,index)=>`area-${day}-${index+1}`;
+const areaLink=(day,index)=>`<a class="area-jump" href="#${areaId(day,index)}">${areaNumber(index)}</a>`;
+function areaMapPanel(day,groups){
+  const legend=groups.map(({area},i)=>`<li><a class="area-jump" href="#${areaId(day,i)}">${areaNumber(i)}${areaName(areas[area])}</a></li>`).join('');
+  return `<details class="area-map-panel"><summary>구역 지도 · 방문 순서</summary><p class="muted">지도 번호와 일정표 번호가 같아요. 같은 동네를 다시 지날 때는 지도에 번호를 함께 표시해요.</p><div class="area-map-view" role="region" aria-label="12월 ${day}일 방문 구역 지도"></div><p class="map-status muted" role="status" hidden></p><ol class="area-map-legend">${legend}</ol></details>`;
+}
+let leafletReady;
+function loadLeaflet(){
+  if(!leafletReady){
+    const files=[
+      ['link','leaflet.css','sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY='],
+      ['script','leaflet.js','sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=']
+    ];
+    leafletReady=Promise.all(files.map(([tag,file,integrity])=>new Promise((resolve,reject)=>{
+      const element=document.createElement(tag);
+      const url='https://unpkg.com/leaflet@1.9.4/dist/'+file;
+      if(tag==='link'){element.rel='stylesheet';element.href=url}
+      else element.src=url;
+      element.integrity=integrity;
+      element.crossOrigin='anonymous';
+      element.onload=resolve;
+      element.onerror=reject;
+      document.head.append(element);
+    }))).then(()=>window.L);
+  }
+  return leafletReady;
+}
+function activateAreaMap(details,day,groups){
+  const frame=details.querySelector('.area-map-view');
+  const status=details.querySelector('.map-status');
+  let map;
+  details.addEventListener('toggle',async()=>{
+    if(!details.open)return;
+    if(map){map.invalidateSize();return;}
+    status.textContent='지도 불러오는 중…';
+    status.hidden=false;
+    try{
+      const L=await loadLeaflet();
+      if(!details.open||map)return;
+      map=L.map(frame,{scrollWheelZoom:false,attributionControl:true});
+      const tileLayer=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+        maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+      }).addTo(map);
+      tileLayer.on('tileerror',()=>{
+        status.textContent='배경 지도가 늦으면 아래 구역 목록으로 이동할 수 있어요.';
+        status.hidden=false;
+      });
+      const indexes=new Map();
+      groups.forEach(({area},i)=>{
+        if(!indexes.has(area))indexes.set(area,[]);
+        indexes.get(area).push(i);
+      });
+      for(const [area,positions] of indexes){
+        const label=positions.map(i=>i+1).join('·');
+        const width=Math.max(28,label.length*9+10);
+        const icon=L.divIcon({className:'area-map-pin',html:label,iconSize:[width,28],iconAnchor:[width/2,14]});
+        L.marker(areaCoordinates[area],{icon,title:areas[area][0],alt:areas[area][0]})
+          .addTo(map).bindPopup('<strong>'+areaName(areas[area])+'</strong><br>'+positions.map(i=>areaLink(day,i)).join(''));
+      }
+      const cityPoints=[...indexes.keys()].filter(area=>area!=='arlanda').map(area=>areaCoordinates[area]);
+      const allPoints=[...indexes.keys()].map(area=>areaCoordinates[area]);
+      const fit=points=>map.fitBounds(points,{padding:[28,28],maxZoom:14});
+      fit(cityPoints.length?cityPoints:allPoints);
+      if(indexes.has('arlanda')&&cityPoints.length){
+        const control=L.control({position:'topright'});
+        control.onAdd=()=>{
+          const button=L.DomUtil.create('button');
+          button.type='button';
+          button.textContent='공항까지 보기';
+          L.DomEvent.disableClickPropagation(button);
+          button.addEventListener('click',()=>{
+            const whole=button.textContent==='공항까지 보기';
+            fit(whole?allPoints:cityPoints);
+            button.textContent=whole?'도심 확대':'공항까지 보기';
+          });
+          return button;
+        };
+        control.addTo(map);
+      }
+      status.hidden=true;
+    }catch{
+      frame.hidden=true;
+      status.textContent='지도를 불러오지 못했어요. 아래 구역 목록에서 각 일정으로 이동할 수 있어요.';
+      status.hidden=false;
+    }
+  });
+}
+
 const placeArea=key=>`<p class="place-area">${areaName(areas[key])}</p>`;
 function neighborhoodGuide(stops){
   const areaKeys=[...new Set(stops.map(row=>row[10]))];
@@ -1697,13 +1889,21 @@ for(const [day,weekday,title,note,stops] of days){
     if(groups.at(-1)?.area!==area)groups.push({area,rows:[]});
     groups.at(-1).rows.push(cards[index]);
   }
-  const groupedCards=groups.map(({area,rows})=>`<tbody class="itinerary-area"><tr class="area-row"><th scope="rowgroup" colspan="3">${areaName(areas[area])}</th></tr>${rows.join('')}</tbody>`).join('');
-  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p>${neighborhoodGuide(stops)}</div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead>${groupedCards}</table></section>`);
+  const groupedCards=groups.map(({area,rows},i)=>`<tbody class="itinerary-area" id="${areaId(day,i)}"><tr class="area-row"><th scope="rowgroup" colspan="3">${areaNumber(i)}${areaName(areas[area])}</th></tr>${rows.join('')}</tbody>`).join('');
+  itinerary.insertAdjacentHTML('beforeend',`<section class="day" id="day-${day}"><header class="dayhead"><div><h2><span class="date">DAY 0${Number(day)-19}　 /　12월 ${day}일 ${weekday}요일</span>${title}</h2><p class="muted">${note}</p>${areaMapPanel(day,groups)}${neighborhoodGuide(stops)}</div>${routes?'<details class="walks"><summary>도보 코스 지도</summary><div class="links">'+routes+'</div></details>':''}</header><table aria-label="12월 ${day}일 일정"><thead><tr><th>현지 시간</th><th>장소와 일정</th><th>도착까지 · 예상</th></tr></thead>${groupedCards}</table></section>`);
+  activateAreaMap(itinerary.lastElementChild.querySelector('.area-map-panel'),day,groups);
 }
 const buttons=[...nav.querySelectorAll('button')];
 const one=document.querySelector('#one'),all=document.querySelector('#all');
 const dialog=document.querySelector('dialog');
 itinerary.onclick=e=>{
+ const areaJump=e.target.closest('a.area-jump');
+ if(areaJump){
+   e.preventDefault();
+   const target=document.getElementById(areaJump.hash.slice(1));
+   target?.querySelector('th')?.scrollIntoView({block:'start'});
+   return;
+ }
  const button=e.target.closest('.thumb');
  if(!button)return;
  const [src,url,caption]=pictures[button.dataset.image];
