@@ -261,16 +261,8 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
-  "paulbageri": [
-    "https://static.thatsup.co/content/img/place/stockholm/s-/856907ba-2551-11e9-8e76-f23c919fea3e/user-photo/a935ab16-thumb.jpg?1777819254",
-    "https://thatsup.se/stockholm/cafe/s-t-paul-bageri-sankt-paulsgatan",
-    "상트 파울 바게리의 크루아상과 커피 · Lisa M. / Thatsup"
-  ],
-  "nittygritty": [
-    "https://au.toa.st/cdn/shop/articles/Nitty_Gritty_resized_6c07f93d-94f8-45f1-b4a1-ae631fe25967.jpg?v=1637922928",
-    "https://au.toa.st/blogs/magazine/nitty-gritty-a-future-facing-shop-in-stockholm",
-    "니티 그리티 매장 · TOAST Magazine"
-  ],
+  "paulbageri": ["assets/photos/st-paul-bageri-2026-12-22.jpg","assets/photos/st-paul-bageri-2026-12-22.jpg","상트 파울 바게리 외관 · 여행 사진"],
+  "nittygritty": ["assets/photos/nitty-gritty-2026-12-22.jpg","assets/photos/nitty-gritty-2026-12-22.jpg","니티 그리티 매장 안 · 여행 사진"],
   "sko-uno": ["assets/photos/sko-uno-2026-12-21.jpg","assets/photos/sko-uno-2026-12-21.jpg","스코 우노 외관 · 여행 사진"],
   "humana-city": ["assets/photos/humana-city-2026-12-21.jpg","assets/photos/humana-city-2026-12-21.jpg","휴마나 City점과 Junkyard 입구 · 여행 사진"],
   "beyond-city": ["assets/photos/beyond-retro-city-2026-12-21.jpg","assets/photos/beyond-retro-city-2026-12-21.jpg","비욘드 레트로 드로트닝가탄점 외관 · 여행 사진"],
@@ -1161,7 +1153,7 @@ const days = [
     "22",
     "화",
     "사우나 · 바사 박물관 · 디자인",
-    "오전 혼스툴 사우나 뒤 니티 그리티와 상트 파울 바게리에 들렀어요. 바사 박물관 뒤, 외스테르말름으로 돌아오면서 왕립도서관에 들러요. 디자인 매장과 피카를 거쳐 ArkDes와 아스토리아로 이어져요.",
+    "혼스툴 사우나 뒤 니티 그리티에 들르고, 상트 파울 바게리에서 점심을 먹었어요. 바사 박물관 뒤, 외스테르말름으로 돌아오면서 왕립도서관에 들러요. 디자인 매장과 피카를 거쳐 ArkDes와 아스토리아로 이어져요.",
     [
       [
         "09:50–11:20",
@@ -1190,11 +1182,11 @@ const days = [
         "zinkensdamm"
       ],
       [
-        "니티 그리티 뒤 · 방문",
+        "점심 · 방문",
         "상트 파울 바게리 · S:t Paul Bageri",
         "S:t Paul Bageri Sankt Paulsgatan 24 Stockholm",
         "Sankt Paulsgatan 24, 118 47 Stockholm",
-        "니티 그리티를 둘러본 뒤 들른 마리아토리에트 근처 동네 빵집이에요.",
+        "니티 그리티 다음에 들러 점심을 먹은 마리아토리에트 근처 동네 빵집이에요.",
         "도보 약 5–10분｜니티 그리티 → Sankt Paulsgatan",
         "walking",
         "https://thatsup.se/stockholm/cafe/s-t-paul-bageri-sankt-paulsgatan",
@@ -1203,26 +1195,13 @@ const days = [
         "mariatorget"
       ],
       [
-        "12:20~13:15",
-        "가르니소넨 · K-märkt",
-        "K-märkt Garnisonen Karlavägen 100 Stockholm",
-        "Karlavägen 100",
-        "오피스 단지의 평일 점심 뷔페. 늦어지면 외스테르말름 시장(Östermalms Saluhall)에서 점심을 먹고 바사 박물관으로 가세요.",
-        "지하철과 도보 30–45분｜상트 파울 바게리 → Mariatorget → Östermalmstorg 빨간선, 하차 후 가르니소넨까지 도보 · SL 7일권 사용",
-        "transit",
-        "https://www.kmarkt.se/garnisonen/",
-        "garn",
-        "식사",
-        "ostermalm"
-      ],
-      [
         "13:35 전후",
         "유르고르덴 다리와 해안",
         "Djurgårdsbron Stockholm",
         "Djurgårdsbron",
-        "유르고르덴 다리를 건너 물가를 따라 바사 박물관으로 가요.",
-        "도보 15–20분｜가르니소넨에서 유르고르덴 다리까지. 시장에서 출발해도 약 15–20분",
-        "walking",
+        "유르고르덴 다리를 건너 물가를 따라 바사 박물관으로 가요. 다리와 해안 산책을 생략하면 빵집에서 박물관으로 바로 길찾기를 열어도 좋아요.",
+        "지하철과 도보 30–40분｜상트 파울 바게리 → Mariatorget → Östermalmstorg 빨간선 → 유르고르덴 다리 · SL 7일권 사용",
+        "transit",
         null,
         "bridge",
         "산책",
@@ -1701,12 +1680,12 @@ const dishes={
 const menu=image=>dishes[image]?'<p class="dish"><strong>'+dishes[image].split(' | ')[0]+'</strong> · '+dishes[image].split(' | ')[1]+'</p>':'';
 const mealAlternatives={
   '20':[['트라디숀 · Tradition','Österlånggatan 1','감라스탄의 스웨덴 가정식 식당. 미트볼과 감자 퓌레가 대표 메뉴예요.','https://www.restaurangtradition.se/en/','tradition']],
-  '22':[['노포 1988','Valhallavägen 67','브라세리 아스토리아 대신 한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
+  '22':[['가르니소넨 · K-märkt','Karlavägen 100','외스테르말름 오피스 단지의 평일 점심 뷔페. 22일 점심 후보였어요.','https://www.kmarkt.se/garnisonen/','garn'],['노포 1988','Valhallavägen 67','브라세리 아스토리아 대신 한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
   '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']],
   '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
 const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro','paulbageri']);
-const dinnerImages=new Set(['garn','lunch','k25','panda','pelikan','astoria','madam','verandan','meatballs']);
+const dinnerImages=new Set(['lunch','k25','panda','pelikan','astoria','madam','verandan','meatballs']);
 const officeOptions={
   '21':[
   [
@@ -2062,7 +2041,7 @@ originalMonday.innerHTML=`<h3>${oldTitle}</h3><p class="muted">${oldNote}</p>`+o
 const walks={
   '20':[[2,3,4]],
   '21':[[4,5,6,7],[7,8]],
-  '22':[[0,1,2],[3,4,5],[5,6,7,8,9,10]],
+  '22':[[0,1,2],[3,4],[4,5,6,7,8,9]],
   '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
   '24':[[1,2,3]],
   '25':[[0,1,2]]
@@ -2074,7 +2053,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','점심 → 바사 박물관','바사 박물관 → 왕립도서관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','유르고르덴 다리 → 바사 박물관','바사 박물관 → 왕립도서관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -2105,7 +2084,7 @@ for(const [day,weekday,title,note,stops] of days){
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
     <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(mapPin,label+' ↗','address')}${recommendationFor(image)}</div></div>
     ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
-    <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(mapPin,near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${name==='쇠데르말름 숙소 이동'?link(directions(query,'walking','Slussen tunnelbana Götgatan Hökens gata, Stockholm'),'Slussen 출구에서 도보'):''}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
+    <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(mapPin,near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${name==='쇠데르말름 숙소 이동'?link(directions(query,'walking','Slussen tunnelbana Götgatan Hökens gata, Stockholm'),'Slussen 출구에서 도보'):''}${image==='paulbageri'?link(directions('Vasa Museum Stockholm','transit',query),'바사 박물관까지 길찾기'):''}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}${image==='madam'?link(directions(query,'walking',stops[10][2]),'B · 도보 경로'):''}</td></tr>`;
   });
   const groups=[];
