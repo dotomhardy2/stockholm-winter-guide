@@ -1152,8 +1152,8 @@ const days = [
   [
     "22",
     "화",
-    "사우나 · 바사 박물관 · 디자인",
-    "오전에는 혼스툴 사우나와 니티 그리티를 다녀오고 상트 파울 바게리에서 점심을 먹었어요. 오후는 스톤아일랜드 → 왕립도서관 → 바사 박물관 순서예요. ArkDes는 아카이브에 22일 오후 대안으로 넣었어요.",
+    "혼스툴 사우나 · 왕립도서관 · 프린센",
+    "오전에는 혼스툴 사우나와 니티 그리티를 다녀오고 상트 파울 바게리에서 점심을 먹었어요. 오후에는 스톤아일랜드와 왕립도서관을 둘러보고 프린센에서 이른 저녁을 먹어요.",
     [
       [
         "09:50–11:20",
@@ -1221,69 +1221,17 @@ const days = [
         "ostermalm"
       ],
       [
-        "16:05 전후",
-        "유르고르덴 다리와 해안",
-        "Djurgårdsbron Stockholm",
-        "Djurgårdsbron",
-        "스트란드베겐 물가를 따라 유르고르덴 다리를 건너 바사 박물관으로 가요.",
-        "도보 15–20분｜왕립도서관 → 유르고르덴 다리",
+        "17:00~17:30 전후",
+        "프린센 저녁 · Restaurang Prinsen",
+        "Restaurang Prinsen Mäster Samuelsgatan 4 Stockholm",
+        "Mäster Samuelsgatan 4",
+        "쉐라톤 컨시어지가 추천한 1897년 문 연 식당. 미트볼과 비프 리드베리 같은 스웨덴 전통 음식을 먹을 수 있어요. 공식 화요일 영업 11:30~23:30.",
+        "도보 약 7–10분｜왕립도서관 → 스투레플란 → Mäster Samuelsgatan 4",
         "walking",
-        null,
-        "bridge",
-        "산책",
-        "djurgarden"
-      ],
-      [
-        "16:15~17:00",
-        "바사 박물관",
-        "Vasa Museum Stockholm",
-        "Galärvarvsvägen 14",
-        "오늘은 17:00 폐관. 입장하면 낮은 층에서 바사호 전체를 먼저 보고, 위층에서 선미 조각을 살펴보세요.",
-        "도보 8–11분｜유르고르덴 다리에서 해안길을 따라 박물관까지",
-        "walking",
-        "https://www.vasamuseet.se/en/visit/getting-here",
-        "vasa",
-        "전시",
-        "djurgarden"
-      ],
-      [
-        "17:25~17:40",
-        "스벤스크 텐",
-        "Svenskt Tenn Strandvägen 5",
-        "Strandvägen 5",
-        "요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.",
-        "도보 20–25분｜바사 박물관 → 유르고르덴 다리 → 스트란드베겐",
-        "walking",
-        "https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/",
-        "design",
-        "쇼핑",
-        "ostermalm"
-      ],
-      [
-        "17:45 전후 · 선택",
-        "스토라 바게리엣 · Stora Bageriet",
-        "Stora Bageriet Sibyllegatan 2 Stockholm",
-        "Sibyllegatan 2",
-        "정규 영업 18:00까지. 시간이 맞으면 빵과 커피를 포장하고 저녁 식당으로 가요.",
-        "도보 5–10분｜스벤스크 텐에서 외스테르말름점으로",
-        "walking",
-        "https://storabageriet.com/pages/menu",
-        "stora",
-        "카페",
-        "ostermalm"
-      ],
-      [
-        "18:45 전후",
-        "브라세리 아스토리아 · Brasserie Astoria",
-        "Brasserie Astoria Nybrogatan 15 Stockholm",
-        "Nybrogatan 15",
-        "스테이크 프리트나 매콤한 송아지 미트볼 리가토니를 먹을 수 있어요. 저녁 2인 테이블은 미리 확인하세요.",
-        "도보 5–10분｜스토라 바게리엣에서 니브로가탄으로",
-        "walking",
-        "https://www.brasserieastoria.se/en/",
-        "astoria",
+        "https://www.restaurangprinsen.se/en",
+        "prinsen",
         "식사",
-        "ostermalm"
+        "bibliotek"
       ]
     ]
   ],
@@ -1636,7 +1584,10 @@ const q = name => encodeURIComponent(name + (/Stockholm|Arlanda/i.test(name)?', 
 const pin = name => 'https://www.google.com/maps/search/?api=1&query=' + q(name);
 const venueMapPins={
   nittygritty:'https://maps.google.com/?cid=4925841894468363468',
-  paulbageri:'https://maps.google.com/?cid=14750971494328651441'
+  paulbageri:'https://maps.google.com/?cid=14750971494328651441',
+  prinsen:'https://maps.google.com/?cid=13435509699186139216',
+  sturehof:'https://maps.google.com/?cid=3014023531843165908',
+  astoria:'https://maps.google.com/?cid=11833764306716826368'
 };
 const directions=(to,mode,from)=>'https://www.google.com/maps/dir/?api=1&destination='+q(to)+'&travelmode='+mode+(from?'&origin='+q(from):'');
 const link = (href,label,cls='') => `<a class="${cls}" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
@@ -1644,6 +1595,7 @@ const visitDetails={
   Hornstullsbastun:{duration:'90분',booking:'예약 완료'},
   'Stockholm City Hall':{booking:'예약 완료'},
   'Grand Hôtel Verandan Stockholm':{booking:'예약 후보'},
+  'Restaurang Prinsen Mäster Samuelsgatan 4 Stockholm':{booking:'예약 권장'},
   'Meatballs for the People Nytorgsgatan 30 Stockholm':{booking:'예약 권장'},
   'Brasserie Astoria Nybrogatan 15 Stockholm':{booking:'예약 권장'},
   'Restaurang Tradition Österlånggatan 1':{booking:'예약 후보'},
@@ -1651,6 +1603,7 @@ const visitDetails={
   'Madam Tjärhovsgatan 5 Stockholm':{booking:'예약 후보'}
 };
 const dishes={
+ prinsen:'스웨덴 전통식 | 미트볼과 비프 리드베리',
  panda:'중식 | 만두와 볶음 요리',
  tradition:'스웨덴 가정식 | 미트볼과 감자 퓌레, 링곤베리 잼',
  fika:'스웨덴 제과점 | 카다멈 번, 시나몬 번과 커피',
@@ -1680,12 +1633,12 @@ const dishes={
 const menu=image=>dishes[image]?'<p class="dish"><strong>'+dishes[image].split(' | ')[0]+'</strong> · '+dishes[image].split(' | ')[1]+'</p>':'';
 const mealAlternatives={
   '20':[['트라디숀 · Tradition','Österlånggatan 1','감라스탄의 스웨덴 가정식 식당. 미트볼과 감자 퓌레가 대표 메뉴예요.','https://www.restaurangtradition.se/en/','tradition']],
-  '22':[['가르니소넨 · K-märkt','Karlavägen 100','외스테르말름 오피스 단지의 평일 점심 뷔페. 22일 점심 후보였어요.','https://www.kmarkt.se/garnisonen/','garn'],['노포 1988','Valhallavägen 67','브라세리 아스토리아 대신 한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
+  '22':[['브라세리 아스토리아','Nybrogatan 15','쉐라톤이 추천한 브라세리. 스테이크 프리트와 송아지 미트볼 리가토니.','https://www.brasserieastoria.se/en/','astoria'],['스투레호프 · Sturehof','Stureplan 2','쉐라톤이 추천한 해산물 중심 브라세리. 왕립도서관에서 걸어서 갈 수 있어요.','https://sturehof.com/en/','sturehof'],['가르니소넨 · K-märkt','Karlavägen 100','외스테르말름 오피스 단지의 평일 점심 뷔페. 22일 점심 후보였어요.','https://www.kmarkt.se/garnisonen/','garn'],['노포 1988','Valhallavägen 67','한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
   '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']],
   '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
 const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro','paulbageri']);
-const dinnerImages=new Set(['lunch','k25','panda','pelikan','astoria','madam','verandan','meatballs']);
+const dinnerImages=new Set(['lunch','k25','panda','pelikan','prinsen','astoria','madam','verandan','meatballs']);
 const officeOptions={
   '21':[
   [
@@ -1713,11 +1666,11 @@ const cultureOptions={
   '21':[
     ['Kulturhuset 도서관','Sergels torg','H&M 본사에서 갈레리안으로 가는 길에 들를 수 있어요. 예술 도서관과 만화·그래픽노블 전문 Serieteket.','Kulturhuset Stadsteatern Sergels torg','https://kulturhusetstadsteatern.se/sergels-torg/oppettider', '도서관']
   ],
-  '22':[['셉스홀멘 산책과 ArkDes','Exercisplan 4','바사 박물관 뒤에 스벤스크 텐과 피카 일정을 바꿔 전시를 보고 싶을 때. 진저브레드 집 전시는 화요일 20:00까지.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/exhibitions/gingerbread-house-2026/'],['로센달 정원','Rosendalsvägen 38','정원 산책을 원하면 바사 박물관 뒤에 들러요. 정원 카페는 12/22까지 11:00~15:00.','Rosendals Trädgård Stockholm','https://www.rosendalstradgard.se/oppettider/', '공원']],
+  '22':[["유르고르덴 다리와 해안","Djurgårdsbron","스트란드베겐 물가를 따라 유르고르덴 다리를 건너 바사 박물관으로 가요.","Djurgårdsbron Stockholm","https://www.visitstockholm.com/stockholms-districts/djurgarden/","산책","bridge"],["바사 박물관","Galärvarvsvägen 14","오늘은 17:00 폐관. 입장하면 낮은 층에서 바사호 전체를 먼저 보고, 위층에서 선미 조각을 살펴보세요.","Vasa Museum Stockholm","https://www.vasamuseet.se/en/visit/getting-here","전시","vasa"],["스벤스크 텐","Strandvägen 5","요세프 프랑크의 패턴과 색을 가구·직물·조명으로 보는 디자인 매장.","Svenskt Tenn Strandvägen 5","https://www.svenskttenn.com/se/en/svenskt-tenn/the-store/","쇼핑","design"],["스토라 바게리엣 · Stora Bageriet","Sibyllegatan 2","정규 영업 18:00까지. 시간이 맞으면 빵과 커피를 포장하고 저녁 식당으로 가요.","Stora Bageriet Sibyllegatan 2 Stockholm","https://storabageriet.com/pages/menu","카페","stora"],['셉스홀멘 산책과 ArkDes','Exercisplan 4','바사 박물관 뒤에 스벤스크 텐과 피카 일정을 바꿔 전시를 보고 싶을 때. 진저브레드 집 전시는 화요일 20:00까지.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/exhibitions/gingerbread-house-2026/'],['로센달 정원','Rosendalsvägen 38','정원 산책을 원하면 바사 박물관 뒤에 들러요. 정원 카페는 12/22까지 11:00~15:00.','Rosendals Trädgård Stockholm','https://www.rosendalstradgard.se/oppettider/', '공원']],
   '23':[['셉스홀멘 산책과 ArkDes','Exercisplan 4','솔나 일정으로 22일에 못 갔다면 이날 오후 선택. 진저브레드 집 전시와 건축 컬렉션, 무료 입장.','ArkDes Exercisplan 4 Stockholm','https://arkdes.se/en/visit/visitor-information/', '전시']]
 };
 function optionCards(options){
-  return options?.map(([name,address,note,query,source,category])=>{const image={'Hötorgshallen · Sergelgatan 29':'fish','Hamngatan 37':'vetegal','Elektrogatan 2, Solna':'solna','Rosendalsvägen 38':'rose','Östermalmstorg':'saluhall'}[address];return `<article class="stop">${photoFigure(pictures[image])}<div class="body">${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`}).join('');
+  return options?.map(([name,address,note,query,source,category,photo])=>{const image=photo||{'Hötorgshallen · Sergelgatan 29':'fish','Hamngatan 37':'vetegal','Elektrogatan 2, Solna':'solna','Rosendalsvägen 38':'rose','Östermalmstorg':'saluhall'}[address];return `<article class="stop">${photoFigure(pictures[image])}<div class="body">${placeHeading(name,category)}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(query),'지도 열기')}${link(source,'공식 안내')}</div></div></article>`}).join('');
 }
 
 const areas = {
@@ -2021,7 +1974,7 @@ function neighborhoodGuide(stops){
 }
 const placeHeading=(name,category)=>`<div class="place-heading"><h3>${name}</h3><span class="place-category" data-category="${category}">${category}</span></div>`;
 const localRecommendation='<span class="badge local-recommendation">스웨덴 현지 추천</span>';
-const localRecommendationImages=new Set(['market','palace','fika','svedjan','stora','astoria','ark','skeppsbro','saluhall']);
+const localRecommendationImages=new Set(['market','palace','fika','svedjan','stora','astoria','ark','skeppsbro','saluhall','prinsen','sturehof']);
 const recommendationFor=image=>localRecommendationImages.has(image)?localRecommendation:'';
 const photoFigure=(photo,destination=photo?.[1],className='')=>photo?`<figure class="${className}"><a class="photo-link" href="${destination}" target="_blank" rel="noopener noreferrer"><img src="${photo[0]}" alt="${photo[2]}" referrerpolicy="no-referrer" loading="lazy"></a><figcaption>${link(photo[1],photo[2])}</figcaption></figure>`:'';
 function indexCard(day,name,address,query,source,image,category,area){
@@ -2041,7 +1994,7 @@ originalMonday.innerHTML=`<h3>${oldTitle}</h3><p class="muted">${oldNote}</p>`+o
 const walks={
   '20':[[2,3,4]],
   '21':[[4,5,6,7],[7,8]],
-  '22':[[0,1,2],[3,4,5,6],[6,7,8,9]],
+  '22':[[0,1,2],[3,4,5]],
   '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
   '24':[[1,2,3]],
   '25':[[0,1,2]]
@@ -2053,10 +2006,10 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','스톤아일랜드 → 왕립도서관 → 바사 박물관','바사 박물관 → 스벤스크 텐 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','스톤아일랜드 → 왕립도서관 → 프린센'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
-  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
+  const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(venueMapPins[image]||pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
   const officeCards=optionCards(officeOptions[day]);
   const cultureCards=optionCards(cultureOptions[day]);
   const officeNote=day==='22'?'<p>솔나 점심은 사우나에 가지 않는 경우의 대안이에요. 솔나에 다녀오면 오후에는 바사 박물관과 스벤스크 텐 중 한 곳을 골라요.</p>':'';
