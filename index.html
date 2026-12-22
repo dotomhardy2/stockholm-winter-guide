@@ -261,6 +261,11 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
+  "paulbageri": [
+    "https://static.thatsup.co/content/img/place/stockholm/s-/856907ba-2551-11e9-8e76-f23c919fea3e/user-photo/a935ab16-thumb.jpg?1777819254",
+    "https://thatsup.se/stockholm/cafe/s-t-paul-bageri-sankt-paulsgatan",
+    "상트 파울 바게리의 크루아상과 커피 · Lisa M. / Thatsup"
+  ],
   "nittygritty": [
     "https://au.toa.st/cdn/shop/articles/Nitty_Gritty_resized_6c07f93d-94f8-45f1-b4a1-ae631fe25967.jpg?v=1637922928",
     "https://au.toa.st/blogs/magazine/nitty-gritty-a-future-facing-shop-in-stockholm",
@@ -1156,7 +1161,7 @@ const days = [
     "22",
     "화",
     "사우나 · 바사 박물관 · 디자인",
-    "오전 혼스툴 사우나 뒤 니티 그리티에 들렀어요. 바사 박물관 뒤, 외스테르말름으로 돌아오면서 왕립도서관에 들러요. 디자인 매장과 피카를 거쳐 ArkDes와 아스토리아로 이어져요.",
+    "오전 혼스툴 사우나 뒤 니티 그리티와 상트 파울 바게리에 들렀어요. 바사 박물관 뒤, 외스테르말름으로 돌아오면서 왕립도서관에 들러요. 디자인 매장과 피카를 거쳐 ArkDes와 아스토리아로 이어져요.",
     [
       [
         "09:50–11:20",
@@ -1185,12 +1190,25 @@ const days = [
         "zinkensdamm"
       ],
       [
+        "니티 그리티 뒤 · 방문",
+        "상트 파울 바게리 · S:t Paul Bageri",
+        "S:t Paul Bageri Sankt Paulsgatan 24 Stockholm",
+        "Sankt Paulsgatan 24, 118 47 Stockholm",
+        "니티 그리티를 둘러본 뒤 들른 마리아토리에트 근처 동네 빵집이에요.",
+        "도보 약 5–10분｜니티 그리티 → Sankt Paulsgatan",
+        "walking",
+        "https://thatsup.se/stockholm/cafe/s-t-paul-bageri-sankt-paulsgatan",
+        "paulbageri",
+        "카페",
+        "mariatorget"
+      ],
+      [
         "12:20~13:15",
         "가르니소넨 · K-märkt",
         "K-märkt Garnisonen Karlavägen 100 Stockholm",
         "Karlavägen 100",
         "오피스 단지의 평일 점심 뷔페. 늦어지면 외스테르말름 시장(Östermalms Saluhall)에서 점심을 먹고 바사 박물관으로 가세요.",
-        "지하철과 도보 35–50분｜니티 그리티 → Zinkensdamm → Östermalmstorg 빨간선, 하차 후 가르니소넨까지 도보 · SL 7일권 사용",
+        "지하철과 도보 30–45분｜상트 파울 바게리 → Mariatorget → Östermalmstorg 빨간선, 하차 후 가르니소넨까지 도보 · SL 7일권 사용",
         "transit",
         "https://www.kmarkt.se/garnisonen/",
         "garn",
@@ -1637,6 +1655,10 @@ const days = [
 ];
 const q = name => encodeURIComponent(name + (/Stockholm|Arlanda/i.test(name)?', Sweden':', Stockholm, Sweden'));
 const pin = name => 'https://www.google.com/maps/search/?api=1&query=' + q(name);
+const venueMapPins={
+  nittygritty:'https://maps.google.com/?cid=4925841894468363468',
+  paulbageri:'https://maps.google.com/?cid=14750971494328651441'
+};
 const directions=(to,mode,from)=>'https://www.google.com/maps/dir/?api=1&destination='+q(to)+'&travelmode='+mode+(from?'&origin='+q(from):'');
 const link = (href,label,cls='') => `<a class="${cls}" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const visitDetails={
@@ -1683,7 +1705,7 @@ const mealAlternatives={
   '23':[['Her Name Is Kim','Hantverkargatan 53','시청사와 같은 거리예요. 쿵스가탄으로 넘어가기 전에 점심 영업을 확인하세요.','https://hernameiskim.se/','kim']],
   '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
-const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro']);
+const fikaImages=new Set(['balue','book','fika','svedjan','stora','skeppsbro','paulbageri']);
 const dinnerImages=new Set(['garn','lunch','k25','panda','pelikan','astoria','madam','verandan','meatballs']);
 const officeOptions={
   '21':[
@@ -2040,7 +2062,7 @@ originalMonday.innerHTML=`<h3>${oldTitle}</h3><p class="muted">${oldNote}</p>`+o
 const walks={
   '20':[[2,3,4]],
   '21':[[4,5,6,7],[7,8]],
-  '22':[[0,1],[2,3,4],[4,5,6,7,8,9]],
+  '22':[[0,1,2],[3,4,5],[5,6,7,8,9,10]],
   '23':[[0,1,2,3,4],[5,6,7],[5,7,8,9],[9,11],[10,11]],
   '24':[[1,2,3]],
   '25':[[0,1,2]]
@@ -2052,7 +2074,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티','점심 → 바사 박물관','바사 박물관 → 왕립도서관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','점심 → 바사 박물관','바사 박물관 → 왕립도서관 → 베이커리 → 미술관 → 저녁'],'23':['시청사 → 쿵스가탄','K25 → 왕궁 → 마켓','K25 → 마켓 → 슬루센','A · 슬루센 → 저녁','B · 벨류 → 저녁'],'24':['공원 → 호텔'],'25':['공원 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
@@ -2069,7 +2091,7 @@ for(const [day,weekday,title,note,stops] of days){
     }
     const details=visitDetails[query];
     const near=name==='숙소 헬스장';
-    const mapPin=image==='nittygritty'?'https://maps.google.com/?cid=4925841894468363468':pin(query);
+    const mapPin=venueMapPins[image]||pin(query);
     const place=near?(query.includes('Slussen')?'슬루센역':'중앙역'):address;
     const label=near?address+' · '+place+' 기준':place;
     const pic=pictures[image];
