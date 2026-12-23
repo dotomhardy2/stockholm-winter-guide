@@ -264,6 +264,7 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
+  "stacks": ["https://stacks.nu/images/stacks/facade-terrace.webp","https://stacks.nu/sv","스토르토리에트 광장의 스택스 · Stacks"],
   "paulbageri": ["assets/photos/st-paul-bageri-2026-12-22.jpg","assets/photos/st-paul-bageri-2026-12-22.jpg","상트 파울 바게리 외관 · 여행 사진"],
   "nittygritty": ["assets/photos/nitty-gritty-2026-12-22.jpg","assets/photos/nitty-gritty-2026-12-22.jpg","니티 그리티 매장 안 · 여행 사진"],
   "sko-uno": ["assets/photos/sko-uno-2026-12-21.jpg","assets/photos/sko-uno-2026-12-21.jpg","스코 우노 외관 · 여행 사진"],
@@ -1242,7 +1243,7 @@ const days = [
     "23",
     "수",
     "시청사 · 감라스탄 마켓 · 왕궁",
-    "10시 시청사 영어 투어 뒤 감라스탄 마켓에 먼저 가요. 쉐라톤 추천 비스트로와 왕궁, 파넴을 둘러보고 저녁 재료를 사서 숙소에서 요리해요.",
+    "10시 시청사 영어 투어를 시작으로 감라스탄 마켓에 들렀어요. 점심은 같은 광장의 스택스에서 먹고, 왕궁과 파넴을 둘러본 뒤 장을 봐서 숙소로 돌아가는 일정이에요.",
     [
       [
         "10:00",
@@ -1258,11 +1259,11 @@ const days = [
         "kungsholmen"
       ],
       [
-        "11:10~11:50",
+        "오전 · 방문",
         "감라스탄 마켓 마지막 날",
         "Stortorget Gamla Stan",
         "Stortorget, Gamla Stan",
-        "시청사 투어를 마치고 바로 구시가지로 와요. 12/23은 스토르토리에트 크리스마스 마켓 마지막 날이에요.",
+        "12/23 크리스마스 마켓 마지막 날에 들렀어요.",
         "도보 20–25분｜시청사 → 바사브론 방면 → 스토르토리에트",
         "walking",
         "https://www.visitstockholm.com/events/christmas-market-in-old-town/2026-12-23/",
@@ -1271,15 +1272,15 @@ const days = [
         "gamla"
       ],
       [
-        "12:00~13:05",
-        "비스트로 베스티크 · Bistro Bestick Gamla Stan",
-        "Bistro Bestick Gamla Stan Skeppsbron 10 Stockholm",
-        "Skeppsbron 10",
-        "감라스탄 물가에 있는 쉐라톤 추천 비스트로. 연휴 점심에는 비스트로 클래식 메뉴를 제공해요.",
-        "도보 5–8분｜스토르토리에트 → Skeppsbron",
+        "점심 · 방문",
+        "스택스 · Stacks",
+        "Stacks Stortorget 16 Stockholm",
+        "Stortorget 16",
+        "마켓을 둘러본 뒤 같은 광장의 스택스에 들러 점심을 먹었어요.",
+        "도보 1–2분｜스토르토리에트 크리스마스 마켓에서 광장 16번지로",
         "walking",
-        "https://gamlastan.bistrobestick.se/en/lunch",
-        "bestick",
+        "https://stacks.nu/sv",
+        "stacks",
         "식사",
         "gamla"
       ],
@@ -1289,7 +1290,7 @@ const days = [
         "The Royal Palace Stockholm Kungliga slottet",
         "Slottsbacken · Gamla stan",
         "12/23 개관 10:00~16:00. 짧게 둘러볼 때는 왕실 접견실을 중심으로 보고 파넴으로 가요. 입장 줄이 길면 왕궁 광장을 보고 15시 전에 파넴에 도착하세요.",
-        "도보 4–7분｜비스트로에서 Skeppsbron을 따라 Slottsbacken 방향",
+        "도보 3–5분｜스택스에서 Slottsbacken 왕궁 방향",
         "walking",
         "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html",
         "palace",
@@ -1541,6 +1542,7 @@ const visitDetails={
   'Madam Tjärhovsgatan 5 Stockholm':{booking:'예약 후보'}
 };
 const dishes={
+ stacks:'버거 · 피자 | 스매시버거와 뉴욕식 피자',
  bestick:'비스트로 | 스웨덴식 미트볼 등 클래식 메뉴',
  panem:'베이커리 | 커피와 구운 빵, 페이스트리',
  prinsen:'스웨덴 전통식 | 미트볼과 비프 리드베리',
@@ -1574,11 +1576,11 @@ const menu=image=>dishes[image]?'<p class="dish"><strong>'+dishes[image].split('
 const mealAlternatives={
   '20':[['트라디숀 · Tradition','Österlånggatan 1','감라스탄의 스웨덴 가정식 식당. 미트볼과 감자 퓌레가 대표 메뉴예요.','https://www.restaurangtradition.se/en/','tradition']],
   '22':[['브라세리 아스토리아','Nybrogatan 15','쉐라톤이 추천한 브라세리. 스테이크 프리트와 송아지 미트볼 리가토니.','https://www.brasserieastoria.se/en/','astoria'],['스투레호프 · Sturehof','Stureplan 2','쉐라톤이 추천한 해산물 중심 브라세리. 왕립도서관에서 걸어서 갈 수 있어요.','https://sturehof.com/en/','sturehof'],['가르니소넨 · K-märkt','Karlavägen 100','외스테르말름 오피스 단지의 평일 점심 뷔페. 22일 점심 후보였어요.','https://www.kmarkt.se/garnisonen/','garn'],['노포 1988','Valhallavägen 67','한식이 당길 때. 메인 요리와 반찬은 방문일에 확인하세요.','https://nopo1988.se/','nopo']],
-  '23':[['K25 푸드홀','Kungsgatan 25','쿵스가탄 쇼핑을 할 때 함께 들르기 좋은 푸드홀.','https://k25.nu/en/oppet/k25-oppettider/','k25'],['Her Name Is Kim','Hantverkargatan 53','시청사 근처에서 한식이 당길 때. 점심 영업시간은 방문 전에 확인하세요.','https://hernameiskim.se/','kim']],
+  '23':[['비스트로 베스티크 · Bistro Bestick Gamla Stan','Skeppsbron 10','쉐라톤이 추천한 감라스탄 비스트로이자 23일의 점심 후보였어요.','https://gamlastan.bistrobestick.se/en/lunch','bestick'],['K25 푸드홀','Kungsgatan 25','쿵스가탄 쇼핑을 할 때 함께 들르기 좋은 푸드홀.','https://k25.nu/en/oppet/k25-oppettider/','k25'],['Her Name Is Kim','Hantverkargatan 53','시청사 근처에서 한식이 당길 때. 점심 영업시간은 방문 전에 확인하세요.','https://hernameiskim.se/','kim']],
   '25':[['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
 const fikaImages=new Set(['book','fika','svedjan','stora','paulbageri','panem']);
-const dinnerImages=new Set(['lunch','panda','pelikan','prinsen','bestick','verandan','meatballs']);
+const dinnerImages=new Set(['lunch','panda','pelikan','prinsen','stacks','verandan','meatballs']);
 const officeOptions={
   '21':[
   [
