@@ -264,7 +264,9 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
-  "stacks": ["https://stacks.nu/images/stacks/facade-terrace.webp","https://stacks.nu/sv","스토르토리에트 광장의 스택스 · Stacks"],
+  "market-dec23": ["assets/photos/stortorget-christmas-market-2026-12-23.jpg","assets/photos/stortorget-christmas-market-2026-12-23.jpg","스토르토리에트 크리스마스 마켓 마지막 날 · 여행 사진"],
+  "stacks": ["assets/photos/stacks-gamla-stan-2026-12-23.jpg","assets/photos/stacks-gamla-stan-2026-12-23.jpg","스토르토리에트 광장의 스택스 외관 · 여행 사진"],
+  "slottsbacken-dec23": ["assets/photos/slottsbacken-royal-palace-2026-12-23.jpg","assets/photos/slottsbacken-royal-palace-2026-12-23.jpg","왕궁 옆 슬로츠바켄에서 내려다본 항구 · 여행 사진"],
   "paulbageri": ["assets/photos/st-paul-bageri-2026-12-22.jpg","assets/photos/st-paul-bageri-2026-12-22.jpg","상트 파울 바게리 외관 · 여행 사진"],
   "nittygritty": ["assets/photos/nitty-gritty-2026-12-22.jpg","assets/photos/nitty-gritty-2026-12-22.jpg","니티 그리티 매장 안 · 여행 사진"],
   "sko-uno": ["assets/photos/sko-uno-2026-12-21.jpg","assets/photos/sko-uno-2026-12-21.jpg","스코 우노 외관 · 여행 사진"],
@@ -1267,7 +1269,7 @@ const days = [
         "도보 20–25분｜시청사 → 바사브론 방면 → 스토르토리에트",
         "walking",
         "https://www.visitstockholm.com/events/christmas-market-in-old-town/2026-12-23/",
-        "market",
+        "market-dec23",
         "시장",
         "gamla"
       ],
@@ -1293,7 +1295,7 @@ const days = [
         "도보 3–5분｜스택스에서 Slottsbacken 왕궁 방향",
         "walking",
         "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html",
-        "palace",
+        "slottsbacken-dec23",
         "관광",
         "gamla"
       ],
@@ -1978,7 +1980,7 @@ for(const [day,weekday,title,note,stops] of days){
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
     <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(mapPin,label+' ↗','address')}${recommendationFor(image)}</div></div>
-    ${menu(image)}<p>${why}</p>${image==='palace'?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
+    ${menu(image)}<p>${why}</p>${(image==='palace'||image==='slottsbacken-dec23')?'<div class="links"><a href="https://www.kungligaslotten.se/english/royal-palaces-and-sites/admission-charges.html">입장료</a><a href="https://www.kungligaslotten.se/english/image-and-media-gallery/terms-of-photographing-and-filming.html">촬영 규정과 문의</a></div>':''}${image==='library'?'<p class="dish">12/21·22 09–19시 · 23일 09–14시(자료 제공 중단) · 24–26일 휴관</p><a href="https://www.kb.se/besok-oss/visningar-och-studiebesok.html">관람 안내 ↗</a>':''}${details?.duration?'<span class="fact">이용 시간 '+details.duration+'</span>':''}
     <div class="links">${image==='loaf'?link(pin('Myrqvist Jakobsbergsgatan 17 Stockholm'),'미르크비스트 ↗'):image==='arket'?link(pin('Filippa K Biblioteksgatan 2 Stockholm'),'필리파 K ↗'):''}${link(mapPin,near?'인근 역 지도':'Google 지도','pin')}${near?'':link(directions(query,mode),'길찾기')}${name==='쇠데르말름 숙소 이동'?link(directions(query,'walking','Slussen tunnelbana Götgatan Hökens gata, Stockholm'),'Slussen 출구에서 도보'):''}${source?link(source,details?.booking?'예약 안내':'공식 안내'):''}${image==='panem'?link(directions('Skeppsbro Bageri Skeppsbron 21 Stockholm','walking'),'셉스브로 피카 대안'):''}${image==='astoria'?link('https://www.brasserieastoria.se/en/menyn/a-la-carte/','저녁 메뉴'):image==='meatballs'?link('https://meatball.se/menu','저녁 메뉴'):''}</div></td>
     <td class="move">${transportLabel?`<small class="transport-label">${transportLabel}</small>`:''}<strong>${duration}</strong>${path?'<div>'+path+'</div>':''}${leg}</td></tr>`;
   });
