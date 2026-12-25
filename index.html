@@ -1391,15 +1391,28 @@ const days = [
     "25",
     "금",
     "물가의 전망길과 사진 미술관",
-    "길이 얼었다면 전망길은 건너뛰고 슬루센에서 포토그라피스카로 바로 가세요. 전시를 본 뒤 같은 건물에서 피카를 하고, 식사는 현장에서 정해요.",
+    "오전에는 쇠데르말름의 텔린스에서 크리스마스 피카를 했어요. 이어서 전망길과 포토그라피스카를 둘러보는 코스예요. 길이 얼었다면 전망길은 건너뛰고 미술관으로 가세요. 식사는 현장에서 정해요.",
     [
       [
-        "09:30",
+        "오전 · 방문",
+        "텔린스 콘디토리 · Thelins konditori",
+        "Thelins konditori Götgatan 55 Stockholm",
+        "Götgatan 55, 116 21 Stockholm",
+        "메드보리아르플라첸 근처에서 크리스마스 아침 피카를 했어요. 12/25 공식 영업시간은 09:00~17:00이에요.",
+        "도보 약 10–15분｜슬루센에서 Götgatan을 따라 메드보리아르플라첸 방향",
+        "walking",
+        "https://thelinskonditori.se/vara-butiker/",
+        "thelins",
+        "카페",
+        "medis"
+      ],
+      [
+        "아침 피카 후",
         "이바르 로스 공원",
         "Ivar Los Park Stockholm",
         "Bastugatan, Södermalm",
         "붉은 울타리 너머로 시청사와 구시가지가 한눈에 들어와요.",
-        "도보 12–18분｜Slussen에서 Bastugatan 쪽 오르막",
+        "도보 약 15–20분｜텔린스에서 마리아토르게트를 지나 Bastugatan 쪽 오르막",
         "walking",
         "https://www.visitstockholm.com/o/ivar-los-park/",
         "ivar",
@@ -1485,6 +1498,7 @@ const days = [
 const q = name => encodeURIComponent(name + (/Stockholm|Arlanda/i.test(name)?', Sweden':', Stockholm, Sweden'));
 const pin = name => 'https://www.google.com/maps/search/?api=1&query=' + q(name);
 const venueMapPins={
+  thelins:'https://maps.google.com/?cid=15264874977817659760',
   nittygritty:'https://maps.google.com/?cid=4925841894468363468',
   paulbageri:'https://maps.google.com/?cid=14750971494328651441',
   prinsen:'https://maps.google.com/?cid=13435509699186139216',
@@ -1543,7 +1557,7 @@ const mealAlternatives={
   '24':[['그랜드 호텔 베란단 율보르드','Södra Blasieholmshamnen 8','12/24 저녁으로 검토한 스웨덴식 크리스마스 뷔페.','https://grandhotel.se/en/christmas-buffet-veranda','verandan']],
   '25':[['미트볼 포 더 피플','Nytorgsgatan 30','쇠데르말름 저녁 후보. 크리스마스 당일 17:00~22:00, 주방 21:00 마감.','https://meatball.se/book-a-table','meatballs'],['벨고바렌','Bryggargatan 12','중앙역 쪽에서 저녁을 먹고 싶을 때. 소고기 맥주 스튜와 버거. 25일 17:00~22:00 영업.','https://www.belgobaren.se/en/news/christmas-and-new-year','belgo']]
 };
-const fikaImages=new Set(['book','fika','svedjan','stora','paulbageri','panem']);
+const fikaImages=new Set(['book','fika','svedjan','stora','paulbageri','panem','thelins']);
 const dinnerImages=new Set(['lunch','panda','pelikan','prinsen','stacks','verandan','meatballs']);
 const officeOptions={
   '21':[
@@ -1903,7 +1917,7 @@ const walks={
   '22':[[0,1,2],[3,4,5]],
   '23':[[0,1,2,3],[3,4,5]],
   '24':[[0,1]],
-  '25':[[0,1,2]]
+  '25':[[0,1,2,3]]
 };
 const nav=document.querySelector('#days');
 const itinerary=document.querySelector('#itinerary');
@@ -1912,7 +1926,7 @@ for(const [day,weekday,title,note,stops] of days){
   const routes=(walks[day]||[]).map((ids,i)=>{
     const points=ids.map(n=>stops[n][2]);
     const url=directions(points[points.length-1],'walking',points[0])+(points.length>2?'&waypoints='+points.slice(1,-1).map(q).join('%7C'):'');
-    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','스톤아일랜드 → 왕립도서관 → 프린센'],'23':['시청사 → 감라스탄 마켓 → 왕궁','왕궁 → ICA Medis → 숙소'],'24':['NK → 비블리오테크스탄'],'25':['공원 → 사진 미술관']};
+    const labels={'20':['쉐라톤 → 감라스탄 → 판다'],'21':['베테카텐 → 도심 빈티지숍','비욘드 레트로 → 아크네 아카이브'],'22':['혼스툴 사우나 → 니티 그리티 → 상트 파울 바게리','스톤아일랜드 → 왕립도서관 → 프린센'],'23':['시청사 → 감라스탄 마켓 → 왕궁','왕궁 → ICA Medis → 숙소'],'24':['NK → 비블리오테크스탄'],'25':['텔린스 → 전망길 → 사진 미술관']};
     return link(url,labels[day][i]+' ↗');
   }).join('');
   const alternatives=mealAlternatives[day]?.map(([name,address,note,source,image])=>`<article class="stop">${photoFigure(pictures[image],source||pin(address))}<div class="body">${placeHeading(name,'식사')}${recommendationFor(image)}<p class="muted">${address}</p>${menu(image)}<p>${note}</p><div class="links">${link(venueMapPins[image]||pin(address),'지도 열기')}${link(source,'운영시간 · 예약')}</div></div></article>`).join('');
