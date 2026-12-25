@@ -264,6 +264,8 @@ tbody th:first-child{width:auto;grid-row:2;display:flex;align-items:center;gap:8
 </div></div></section></main>
 <script>
 const pictures = {
+  "waterfront-run-dec24": ["assets/photos/soder-malarstrand-run-2026-12-24.jpg","assets/photos/soder-malarstrand-run-2026-12-24.jpg","아침 러닝 중 본 쇠데르말름 물가 · 여행 사진"],
+  "max-dec24": ["assets/photos/max-takeaway-2026-12-24.jpg","assets/photos/max-takeaway-2026-12-24.jpg","MAX 햄버거 포장 저녁 · 여행 사진"],
   "market-dec23": ["assets/photos/stortorget-christmas-market-2026-12-23.jpg","assets/photos/stortorget-christmas-market-2026-12-23.jpg","스토르토리에트 크리스마스 마켓 마지막 날 · 여행 사진"],
   "stacks": ["assets/photos/stacks-gamla-stan-2026-12-23.jpg","assets/photos/stacks-gamla-stan-2026-12-23.jpg","스토르토리에트 광장의 스택스 외관 · 여행 사진"],
   "slottsbacken-dec23": ["assets/photos/slottsbacken-royal-palace-2026-12-23.jpg","assets/photos/slottsbacken-royal-palace-2026-12-23.jpg","왕궁 옆 슬로츠바켄에서 내려다본 항구 · 여행 사진"],
@@ -1330,11 +1332,24 @@ const days = [
   [
     "24",
     "목",
-    "노르말름 쇼핑과 7번 트램으로 스칸센",
-    "오전에는 NK에서 옷을 보고 비블리오테크스탄을 걸어요. 정오 전후 7번 트램으로 스칸센에 갔다가 도심 조명을 봐요. 식사는 시간과 식당을 정해두지 않고 현장에서 골라요.",
+    "쇠데르말름 아침 러닝과 왕의 정원",
+    "오전에는 쇠데르말름 물가를 달렸어요. 쿵스트레드고르덴(왕의 정원)을 구경하고, 저녁은 MAX 햄버거를 포장해서 먹었어요.",
     [
       [
-        "10:00~11:15",
+        "09:09 · 러닝",
+        "쇠데르말름 물가 러닝",
+        "Söder Mälarstrand Stockholm",
+        "Söder Mälarstrand · Södermalm",
+        "쇠데르말름의 물가를 따라 달리고 동네 안쪽 길로 돌아왔어요. 5.24km, 41분 4초.",
+        "러닝 41분｜쇠데르말름 물가와 동네를 한 바퀴",
+        "walking",
+        null,
+        "waterfront-run-dec24",
+        "러닝",
+        "mariaberget"
+      ],
+      [
+        "10:00 이후 · 계획",
         "NK 백화점 · Paul & Friends",
         "NK Stockholm Hamngatan 18",
         "Hamngatan 18–20",
@@ -1347,7 +1362,7 @@ const days = [
         "city"
       ],
       [
-        "11:15 전후",
+        "오전 · 계획",
         "비블리오테크스탄 쇼핑 거리",
         "Norrmalmstorg Stockholm",
         "Norrmalmstorg · Biblioteksgatan",
@@ -1360,7 +1375,7 @@ const days = [
         "bibliotek"
       ],
       [
-        "11:30~12:00 출발",
+        "11:30~12:00 출발 · 계획",
         "스칸센 전통 가옥",
         "Skansen Stockholm",
         "Djurgårdsslätten 49–51",
@@ -1373,17 +1388,30 @@ const days = [
         "djurgarden"
       ],
       [
-        "15:00 전후",
-        "쿵스트레드고르덴과 도심 조명",
+        "오후 · 방문",
+        "쿵스트레드고르덴 · 왕의 정원",
         "Kungsträdgården Stockholm",
         "Jussi Björlings allé",
-        "해가 진 뒤 조명 산책. 너무 추우면 파란 노선 지하철역 벽화 관람.",
-        "트램과 도보 20–30분｜Skansen에서 7번 T-Centralen 방향 → Kungsträdgården 하차 · SL 7일권 사용",
+        "노르말름 도심의 쿵스트레드고르덴 공원을 둘러봤어요.",
+        "트램과 도보 20–30분｜스칸센에서 올 경우 7번 T-Centralen 방향 → Kungsträdgården 하차 · SL 7일권 사용",
         "transit",
         "https://stockholmsjul.se/english",
         "park",
         "공원",
         "kungstradgarden"
+      ],
+      [
+        "저녁 · 포장",
+        "MAX 햄버거",
+        "Slussen Stockholm",
+        "쇠데르말름",
+        "MAX에서 햄버거를 포장해 저녁으로 먹었어요.",
+        "포장 저녁",
+        "walking",
+        null,
+        "max-dec24",
+        "식사",
+        "slussen"
       ]
     ]
   ],
@@ -1916,7 +1944,7 @@ const walks={
   '21':[[4,5,6,7],[7,8]],
   '22':[[0,1,2],[3,4,5]],
   '23':[[0,1,2,3],[3,4,5]],
-  '24':[[0,1]],
+  '24':[[1,2]],
   '25':[[0,1,2,3]]
 };
 const nav=document.querySelector('#days');
@@ -1942,7 +1970,7 @@ for(const [day,weekday,title,note,stops] of days){
       document.querySelector(index).insertAdjacentHTML('beforeend',indexCard(day,name,address,query,source,image,category,area));
     }
     const details=visitDetails[query];
-    const near=name==='숙소 헬스장';
+    const near=name==='숙소 헬스장'||image==='max-dec24';
     const mapPin=venueMapPins[image]||pin(query);
     const place=near?(query.includes('Slussen')?'슬루센역':'중앙역'):address;
     const label=near?address+' · '+place+' 기준':place;
@@ -1951,8 +1979,8 @@ for(const [day,weekday,title,note,stops] of days){
     const [duration,path]=segment.split('｜');
     const transportTypes=duration.match(/공항급행|지하철|트램|버스|페리|통근열차|도보|대중교통/g) || [];
     const transportLabel=[...new Set(transportTypes)].join(' + ');
-    const from=day==='22'&&name.startsWith('스톤아일랜드')?'Urvädersgränd 6B, 116 46 Stockholm':image==='panda'?stops[2][2]:i?stops[i-1][2]:day==='23'?'Urvädersgränd 6B, 116 46 Stockholm':['22','24','25'].includes(day)?'Slussen Stockholm':null;
-    const leg=from&&from!==query&&image!=='tencafe'?link(directions(query,mode,from),transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
+    const from=day==='24'&&image==='nk'?'Slussen Stockholm':day==='22'&&name.startsWith('스톤아일랜드')?'Urvädersgränd 6B, 116 46 Stockholm':image==='panda'?stops[2][2]:i?stops[i-1][2]:day==='23'?'Urvädersgränd 6B, 116 46 Stockholm':['22','24','25'].includes(day)?'Slussen Stockholm':null;
+    const leg=from&&from!==query&&image!=='tencafe'&&image!=='max-dec24'&&image!=='waterfront-run-dec24'?link(directions(query,mode,from),transportLabel?transportLabel+' 경로':near?'인근 역까지':'구간 경로'):'';
     const thumb=pic?`<button class="thumb" data-image="${image}" aria-label="${name} 사진 확대"><img loading="lazy" referrerpolicy="no-referrer" src="${pic[0]}" alt="${pic[2]}"></button>`:'';
     return `<tr><th scope="row">${time.replace(' · 선택','').replace(/(\d\d:\d\d)~/,'$1–<wbr>')}${tag?'<span class="badge">'+tag+'</span>':''}</th>
     <td><div class="place">${thumb}<div>${placeHeading(name,category)}${link(mapPin,label+' ↗','address')}${recommendationFor(image)}</div></div>
